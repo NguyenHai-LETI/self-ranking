@@ -1,0 +1,7 @@
+{
+  "url": "https://api-dev-ranking.ntq.solutions/api/signin/ssoLoginAuthorize?scope=profile%2Bemail&redirect_uri=https:%2F%2Franking.ntq.solutions%2Flogin-google-success&response_type=code",
+  "method": "GET",
+  "status": 200,
+  "requestBody": null,
+  "data": "https://accounts.google.com/o/oauth2/auth?scope=profile+email&redirect_uri=https://ranking.ntq.solutions/login-google-success&response_type=code&client_id=57763622842-koecego3vrij3blmiho9dpuumago69kk.apps.googleusercontent.com&approval_prompt=force"
+}

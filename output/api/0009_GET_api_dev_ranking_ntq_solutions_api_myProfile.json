@@ -1,0 +1,23 @@
+{
+  "url": "https://api-dev-ranking.ntq.solutions/api/myProfile",
+  "method": "GET",
+  "status": 200,
+  "requestBody": null,
+  "data": {
+    "id": 3512917,
+    "opmsEmployeeId": 7452,
+    "name": "Nguyễn Sỹ Hải",
+    "email": "hai.nguyen12@ntq-solution.com.vn",
+    "department": "DUG / DU11 / DG2",
+    "job": null,
+    "level": "SE01 (1.2)",
+    "role": "Developer",
+    "userRole": "USER",
+    "directManager": "Trịnh Quốc Trung",
+    "startWorkDate": "2025-08-14T00:00:00.000+0000",
+    "createdDate": "2026-12-13T18:00:08.000+0000",
+    "modifiedDate": "2026-12-13T18:00:08.000+0000",
+    "avatar": null,
+    "isDepartmentManager": false
+  }
+}

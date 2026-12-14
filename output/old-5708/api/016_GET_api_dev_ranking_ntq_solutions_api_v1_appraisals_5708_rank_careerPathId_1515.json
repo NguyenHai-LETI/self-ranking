@@ -1,0 +1,14 @@
+{
+  "url": "https://api-dev-ranking.ntq.solutions/api/v1/appraisals/5708/rank?careerPathId=1515",
+  "method": "GET",
+  "status": 200,
+  "requestBody": null,
+  "data": {
+    "id": 5708,
+    "name": "SE01 (1.2)",
+    "title": "1.2",
+    "originRank": "SE01 (1.2)",
+    "choosePathId": 1515,
+    "chooseRankId": 2799
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://api-dev-ranking.ntq.solutions/api/v1/gaps/simulate",
+  "method": "POST",
+  "status": 200,
+  "requestBody": "{\"uapId\":5708,\"roles\":[\"DEV\"],\"careerPathId\":1515}",
+  "data": {
+    "statusCode": 200,
+    "message": "Success",
+    "data": {
+      "id": 5708,
+      "name": "SE02 (2.2)",
+      "title": "2.2",
+      "originRank": null,
+      "choosePathId": null,
+      "chooseRankId": null
+    }
+  }
+}

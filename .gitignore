@@ -7,6 +7,6 @@ node_modules/
 /playwright/.cache/
 /playwright/.auth/
 
-# Phiên đăng nhập và dữ liệu crawl (chứa token/thông tin cá nhân)
+# Phiên đăng nhập (chứa token) - KHÔNG commit
 .auth/
-output/
+output/storageState.json

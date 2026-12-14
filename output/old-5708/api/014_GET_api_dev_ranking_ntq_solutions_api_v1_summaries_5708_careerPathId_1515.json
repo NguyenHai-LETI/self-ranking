@@ -1,0 +1,119 @@
+{
+  "url": "https://api-dev-ranking.ntq.solutions/api/v1/summaries/5708?careerPathId=1515",
+  "method": "GET",
+  "status": 200,
+  "requestBody": null,
+  "data": [
+    {
+      "name": "Task Execution",
+      "point": 12.45,
+      "contents": [
+        {
+          "criteria": "Proposal",
+          "assessmentPoint": 0,
+          "rankPoint": 0,
+          "nextRankPoint": 0,
+          "defaultScore": false
+        },
+        {
+          "criteria": "Specification",
+          "assessmentPoint": 0,
+          "rankPoint": 0,
+          "nextRankPoint": 0,
+          "defaultScore": false
+        },
+        {
+          "criteria": "Design",
+          "assessmentPoint": 0,
+          "rankPoint": 0,
+          "nextRankPoint": 0,
+          "defaultScore": false
+        },
+        {
+          "criteria": "Code",
+          "assessmentPoint": 8.05,
+          "rankPoint": 14.95,
+          "nextRankPoint": 18.4,
+          "defaultScore": false
+        },
+        {
+          "criteria": "Test",
+          "assessmentPoint": 0.9,
+          "rankPoint": 0.9,
+          "nextRankPoint": 1.8,
+          "defaultScore": false
+        },
+        {
+          "criteria": "Technical issue",
+          "assessmentPoint": 3.5,
+          "rankPoint": 0,
+          "nextRankPoint": 0,
+          "defaultScore": false
+        },
+        {
+          "criteria": "Setup Environment",
+          "assessmentPoint": 0,
+          "rankPoint": 0,
+          "nextRankPoint": 0,
+          "defaultScore": false
+        },
+        {
+          "criteria": "Other Tasks",
+          "assessmentPoint": 0,
+          "rankPoint": 0,
+          "nextRankPoint": 0,
+          "defaultScore": false
+        }
+      ],
+      "minConversion": 0,
+      "maxConversion": 5,
+      "rank": "SE01 (1.2)",
+      "nextRank": "SE02 (2.1)"
+    },
+    {
+      "name": "Skill Proficiency",
+      "point": 128.37,
+      "contents": [
+        {
+          "criteria": "Methodology",
+          "assessmentPoint": 49.28,
+          "rankPoint": 6.72,
+          "nextRankPoint": 8.4,
+          "defaultScore": false
+        },
+        {
+          "criteria": "Technology",
+          "assessmentPoint": 58.09,
+          "rankPoint": 54.02,
+          "nextRankPoint": 70.67,
+          "defaultScore": false
+        },
+        {
+          "criteria": "Soft Skill",
+          "assessmentPoint": 21,
+          "rankPoint": 17.1,
+          "nextRankPoint": 17.1,
+          "defaultScore": false
+        },
+        {
+          "criteria": "Cetification",
+          "assessmentPoint": 0,
+          "rankPoint": 0,
+          "nextRankPoint": 0,
+          "defaultScore": false
+        },
+        {
+          "criteria": "Year of Experiences",
+          "assessmentPoint": 0,
+          "rankPoint": 10,
+          "nextRankPoint": 10,
+          "defaultScore": false
+        }
+      ],
+      "minConversion": 0,
+      "maxConversion": 5,
+      "rank": "",
+      "nextRank": ""
+    }
+  ]
+}

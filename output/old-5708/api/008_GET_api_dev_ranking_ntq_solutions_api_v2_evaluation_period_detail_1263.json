@@ -1,0 +1,40 @@
+{
+  "url": "https://api-dev-ranking.ntq.solutions/api/v2/evaluation-period/detail/1263",
+  "method": "GET",
+  "status": 200,
+  "requestBody": null,
+  "data": {
+    "status": "M002",
+    "message": "Successful!",
+    "data": {
+      "id": 1263,
+      "term": "Tự đánh giá năng lực",
+      "year": 2025,
+      "startDate": "2025-12-24T00:00:00.000+0000",
+      "endDate": "2026-06-24T00:00:00.000+0000",
+      "totalParticipants": null,
+      "status": "DONE",
+      "role": "Developer",
+      "hasManagerPermission": false,
+      "devStartDateDeadline": null,
+      "devEndDateDeadline": null,
+      "auStartDateDeadline": null,
+      "auEndDateDeadline": null,
+      "interviewStartDateDeadline": null,
+      "interviewEndDateDeadline": null,
+      "managerStartDateDeadline": null,
+      "managerEndDateDeadline": null,
+      "isAllPm": false,
+      "isAllDev": false,
+      "otherEmails": [
+        "hai.nguyen12@ntq-solution.com.vn"
+      ],
+      "isOptional": false,
+      "registrationStartDate": "2025-12-24T00:00:00.000+0000",
+      "registrationEndDate": "2025-12-24T00:00:00.000+0000",
+      "excludeDepartmentIds": [],
+      "excludeLevels": [],
+      "excludeEmails": []
+    }
+  }
+}

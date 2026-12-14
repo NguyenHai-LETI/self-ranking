@@ -1,0 +1,88 @@
+[
+  {
+    "title": "Appraisals | RANKING TOOLS",
+    "url": "https://ranking.ntq.solutions/appraisal",
+    "headings": [
+      "Self Assessment List"
+    ],
+    "text": "DashboardMy AppraisalMy To-dos\nNguyễn Sỹ Hải\nhai.nguyen12@ntq-solution.com.vn\nDUG / DU11 / DG2\nSelf Assessment List\nSelf Ranking\nRole\nStatus\nTotal records: 2\nNo.\tYear\tTerm\tRole\tStart Date\tEnd Date\tStatus\tDeadline Status\tAction\n\n1\n\t\n2026\n\t\nTự đánh giá năng lực\n\t\nDeveloper\n\t\n10/12/2026\n\t\n10/06/2027\n\t\nNew\n\t\nMember Ontime\n\t\nDelete\n\n\n2\n\t\n2025\n\t\nTự đánh giá năng lực\n\t\nDeveloper\n\t\n24/12/2025\n\t\n24/06/2026\n\t\nFinal\n\t\nOD Ontime\n\t\n1\n20 / page",
+    "tables": [
+      [
+        [
+          "No.",
+          "Year",
+          "Term",
+          "Role",
+          "Start Date",
+          "End Date",
+          "Status",
+          "Deadline Status",
+          "Action"
+        ],
+        [
+          "1",
+          "2026",
+          "Tự đánh giá năng lực",
+          "Developer",
+          "10/12/2026",
+          "10/06/2027",
+          "New",
+          "Member Ontime",
+          "Delete"
+        ],
+        [
+          "2",
+          "2025",
+          "Tự đánh giá năng lực",
+          "Developer",
+          "24/12/2025",
+          "24/06/2026",
+          "Final",
+          "OD Ontime",
+          ""
+        ]
+      ]
+    ],
+    "inputs": [
+      {
+        "name": "term",
+        "type": "text",
+        "value": ""
+      },
+      {
+        "name": "role",
+        "type": "search",
+        "value": ""
+      },
+      {
+        "name": "status",
+        "type": "search",
+        "value": ""
+      },
+      {
+        "name": "year",
+        "type": "text",
+        "value": ""
+      },
+      {
+        "name": "rc_select_2",
+        "type": "search",
+        "value": ""
+      }
+    ],
+    "links": [
+      {
+        "text": "",
+        "href": "https://ranking.ntq.solutions/"
+      },
+      {
+        "text": "Dashboard",
+        "href": "https://ranking.ntq.solutions/"
+      },
+      {
+        "text": "My Appraisal",
+        "href": "https://ranking.ntq.solutions/appraisal"
+      }
+    ]
+  }
+]

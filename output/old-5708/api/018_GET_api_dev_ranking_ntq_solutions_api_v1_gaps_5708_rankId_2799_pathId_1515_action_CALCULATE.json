@@ -1,0 +1,244 @@
+{
+  "url": "https://api-dev-ranking.ntq.solutions/api/v1/gaps/5708?rankId=2799&pathId=1515&action=CALCULATE",
+  "method": "GET",
+  "status": 200,
+  "requestBody": null,
+  "data": [
+    {
+      "id": 1706,
+      "name": "Skill Proficiency",
+      "level": 0,
+      "achieved": null,
+      "requirement": null,
+      "gap": null,
+      "note": {
+        "type": null,
+        "total": null,
+        "required": null,
+        "params": null
+      },
+      "parentGroup": null,
+      "listChildGroup": [
+        {
+          "id": 1716,
+          "name": "Technology",
+          "level": 1,
+          "achieved": null,
+          "requirement": null,
+          "gap": null,
+          "note": {
+            "type": null,
+            "total": null,
+            "required": null,
+            "params": null
+          },
+          "parentGroup": 1706,
+          "listChildGroup": [
+            {
+              "id": 1729,
+              "name": "Software Technology",
+              "level": 2,
+              "achieved": null,
+              "requirement": null,
+              "gap": null,
+              "note": {
+                "type": null,
+                "total": null,
+                "required": null,
+                "params": null
+              },
+              "parentGroup": 1716,
+              "listChildGroup": [],
+              "itemGapContents": [
+                {
+                  "id": 2143,
+                  "name": "Front-end Technology (Markup Languages (UI - HTML))",
+                  "achieved": 1,
+                  "requirement": 2,
+                  "gap": 1,
+                  "simulatePoint": 2,
+                  "answerSimulateId": 1891,
+                  "required": true
+                },
+                {
+                  "id": 2144,
+                  "name": "Front-end Technology (UI Framework/Front-end Pattern)",
+                  "achieved": 1,
+                  "requirement": 2,
+                  "gap": 1,
+                  "simulatePoint": 1,
+                  "answerSimulateId": 1890,
+                  "required": true
+                },
+                {
+                  "id": 2145,
+                  "name": "Front-end Technology (State management)",
+                  "achieved": 1,
+                  "requirement": 2,
+                  "gap": 1,
+                  "simulatePoint": 1,
+                  "answerSimulateId": 1890,
+                  "required": true
+                },
+                {
+                  "id": 2151,
+                  "name": "Front-end Technology (SEO)",
+                  "achieved": 0,
+                  "requirement": 2,
+                  "gap": 2,
+                  "simulatePoint": 0,
+                  "answerSimulateId": 1889,
+                  "required": true
+                },
+                {
+                  "id": 2152,
+                  "name": "Front-end Technology (Documentation)",
+                  "achieved": 1,
+                  "requirement": 2,
+                  "gap": 1,
+                  "simulatePoint": 1,
+                  "answerSimulateId": 1890,
+                  "required": true
+                },
+                {
+                  "id": 2156,
+                  "name": "Development Tools (Configuration management tools)",
+                  "achieved": 1,
+                  "requirement": 2,
+                  "gap": 1,
+                  "simulatePoint": 1,
+                  "answerSimulateId": 1890,
+                  "required": true
+                }
+              ]
+            }
+          ],
+          "itemGapContents": []
+        },
+        {
+          "id": 1717,
+          "name": "Soft Skill",
+          "level": 1,
+          "achieved": null,
+          "requirement": null,
+          "gap": null,
+          "note": {
+            "type": null,
+            "total": null,
+            "required": null,
+            "params": null
+          },
+          "parentGroup": 1706,
+          "listChildGroup": [
+            {
+              "id": 1730,
+              "name": "Personal Skills",
+              "level": 2,
+              "achieved": null,
+              "requirement": null,
+              "gap": null,
+              "note": {
+                "type": null,
+                "total": null,
+                "required": null,
+                "params": null
+              },
+              "parentGroup": 1717,
+              "listChildGroup": [],
+              "itemGapContents": [
+                {
+                  "id": 2166,
+                  "name": "Communication (Effective communication)",
+                  "achieved": 1,
+                  "requirement": 2,
+                  "gap": 1,
+                  "simulatePoint": 3,
+                  "answerSimulateId": 1892,
+                  "required": true
+                },
+                {
+                  "id": 2167,
+                  "name": "Management (Task & Time management)",
+                  "achieved": 1,
+                  "requirement": 2,
+                  "gap": 1,
+                  "simulatePoint": 3,
+                  "answerSimulateId": 1892,
+                  "required": true
+                },
+                {
+                  "id": 2168,
+                  "name": "Problem solving",
+                  "achieved": 1,
+                  "requirement": 2,
+                  "gap": 1,
+                  "simulatePoint": 3,
+                  "answerSimulateId": 1892,
+                  "required": true
+                },
+                {
+                  "id": 2169,
+                  "name": "Teamwork",
+                  "achieved": 1,
+                  "requirement": 2,
+                  "gap": 1,
+                  "simulatePoint": 3,
+                  "answerSimulateId": 1892,
+                  "required": true
+                }
+              ]
+            }
+          ],
+          "itemGapContents": []
+        },
+        {
+          "id": 1719,
+          "name": "Year of Experiences",
+          "level": 1,
+          "achieved": null,
+          "requirement": null,
+          "gap": null,
+          "note": {
+            "type": null,
+            "total": null,
+            "required": null,
+            "params": null
+          },
+          "parentGroup": 1706,
+          "listChildGroup": [
+            {
+              "id": 1733,
+              "name": "Year of Experiences",
+              "level": 2,
+              "achieved": null,
+              "requirement": null,
+              "gap": null,
+              "note": {
+                "type": null,
+                "total": null,
+                "required": null,
+                "params": null
+              },
+              "parentGroup": 1719,
+              "listChildGroup": [],
+              "itemGapContents": [
+                {
+                  "id": 2174,
+                  "name": "Year of Experiences",
+                  "achieved": 0,
+                  "requirement": 1,
+                  "gap": 1,
+                  "simulatePoint": 0,
+                  "answerSimulateId": 1906,
+                  "required": true
+                }
+              ]
+            }
+          ],
+          "itemGapContents": []
+        }
+      ],
+      "itemGapContents": []
+    }
+  ]
+}
