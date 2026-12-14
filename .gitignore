@@ -1,0 +1,12 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Phiên đăng nhập và dữ liệu crawl (chứa token/thông tin cá nhân)
+.auth/
+output/
