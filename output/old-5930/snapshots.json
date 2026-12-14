@@ -1,0 +1,1651 @@
+[
+  {
+    "label": "initial",
+    "url": "https://ranking.ntq.solutions/appraisal/5930",
+    "title": "Appraisals Template | RANKING TOOLS",
+    "text": "DashboardMy AppraisalMy To-dos\nNguyễn Sỹ Hải\nhai.nguyen12@ntq-solution.com.vn\nDUG / DU11 / DG2\n\nI. Definition\n\nII. Project\n\nIII. Task Execution\n\n1. Proposal\n2. Specification\n3. Design\n4. Code\n5. Test\n6. Technical issue\n7. Setup Environment\n8. Other Tasks\n\nIV. Skill Proficiency\n\n1. Methodology\n2. Technology\n3. Soft Skill\n4. Cetification\n5. Year of Experiences\nV. Summary\nVI. Skill Gap Analysis\nVII. Assessment History\nI. Definition\nGeneral Information\n1. Project size\nType\tPoint\tDescription\tDetail\n0\t0\tChưa thực hiện\t\nA\t8\t5. Dự án/ Function 250MM trở lên\t\nB\t5\t4. Dự án/ Function 150MM trở lên\t\nC\t3\t3. Dự án/ Function 50MM trở lên\t\nD\t2\t2. Dự án/ Function 20MM trở lên\t\nE\t1\t1. Dự án/ Function 5MM trở lên\t\n2. Yes/No\nType\tPoint\tDescription\tDetail\n1\t1\tCó thực hiện\t\n0\t0\tKhông thực hiện\t\n3. Task level\nType\tPoint\tDescription\tDetail\nNo\t0\t0. Chưa thực hiện\t\nL1\t1\tL1. CRUD (Tạo, Đọc, Cập nhật, Xóa)\tThực hiện các công việc liên quan đến các hoạt động cơ bản của việc tạo, đọc, cập nhật và xóa dữ liệu. Điều này thường bao gồm việc xây dựng một giao diện người dùng cơ bản để thực hiện các thao tác này. e.g: website giới thiệu sản phẩm, task lvl hiển thị danh sách tiêu đề sản phẩm dạng bảng trên website, front-end: call api trả về danh sách sản phẩm, backend: viết api query danh sách sản phẩm từ database và trả về, viết unit test cho phần code này.\nL2\t2\tL2. Các Task liên kết với nhau\tCác công việc ở cấp độ này có mối quan hệ chặt chẽ hơn, chẳng hạn như kết hợp dữ liệu từ nhiều nguồn, thiết lập mối quan hệ giữa các đối tượng và thực hiện các tương tác phức tạp hơn giữa chúng. e.g: task lvl2 từ danh sách tên sản phẩm, tạo link để có thể popup ra màn hình edit/update/approve sản phẩm, viết tính năng trên màn hình detail sản phẩm này (update, approval)\nL3\t3\tL3. Quy trình kinh doanh/Mô-đun\tThực hiện các công việc tích hợp các quy trình kinh doanh phức tạp hơn vào hệ thống, thường thông qua quản lý quy trình công việc và quản lý trạng thái. e.g: task lvl3, viết module quản lý sản phẩm, tương tác giữa nhân viên đăng tin sản phẩm, bộ phận sales kiểm tra thông tin, nhận sét, chuyển trạng thái để delivery manager duyệt đăng sản phẩm với giá, các chương trình khuyến mãi đi kèm sản phẩm,...\nL4\t5\tL4. Tích hợp hệ thống\tThực hiện liên kết hệ thống với nhiều hệ thống khác, cả bên ngoài hoặc bên trong tổ chức. Điều này liên quan đến việc tích hợp dữ liệu và giao tiếp thông qua các API và giao thức khác nhau. e.g: task lvl4, tích hợp với cổng thanh toán bên ngoài, như google pay, gatepay, visas.... để thực hiện thanh toán order sản phẩm. Cần viết và tích hợp thuật toán xác thực chữ ký điện tử cho mỗi giao dịch thanh toán (RSA, ..), tuân thủ các security compliance khi viết tích hợp thanh toán như PCI DSS.\nL5\t8\tL5. Tối ưu hóa hiệu suất\tThực hiện tối ưu hóa hiệu suất của hệ thống. Điều này có thể bao gồm tối ưu hóa cơ sở dữ liệu, tăng tốc ứng dụng và quản lý tải. e.g: task lvl5, hệ thống phục vụ cho 1tr khách hàng, peak time 400.000 CCU trong mùa cao điểm black-friday năm trước. Hệ thống gặp vấn đề về tải và hiệu suất. Nhiệm vụ đặt ra là tối ưu hiệu xuất của cả hệ thống nhằm đáp ứng nhu cầu mua sắm trong năm nay, dự đoán peak sẽ chừng 600.000 CCU với lượng transactions cần giao tiếp với các hệ thống payments ngoài cao gấp 20 lần so với trung bình.\nL6\t13\tL6. Tự động hóa và Trí tuệ nhân tạo (AI)\tCấp độ cao nhất liên quan đến việc sử dụng tự động hóa và trí tuệ nhân tạo để cải thiện quy trình và đưa ra quyết định thông minh. Điều này có thể bao gồm tự động hóa quy trình kinh doanh, dự đoán và phân tích dữ liệu bằng AI. e.g: task lvl6, với dữ liệu 3 năm trước, cần dự đoán được nhu cầu mua sắm và chuẩn bị trước các mặt hàng cho mùa mua sắm black-friday trong năm nay. Với phương châm tối ưu profit, phục vụ nhu cầu khách hàng tối đa, và tối ưu quy trình delivery các order được đặt trong SLA tối đa 10 ngày (theo số liệu năm ngoái, lượng order tăng gấp 20 lần so với trung bình).\n4. Task Level (cắt giao diện)\nType\tPoint\tDescription\tDetail\n0\t0\t0. Chưa thực hiện\t\nL1\t1\tL1. CRUD (Tạo, Đọc, Cập nhật, Xóa)\tCut cơ bản, dùng photoshop vạch các slides và export nó ra html/css/image/...\nL2\t2\tL2. Các Task liên kết với nhau\tCó thể tái sử dụng: cái này hiểu là nếu cut từ file mockup, file draw design,... nó có các background, các line có thể định nghĩa bằng css. Thì với mức này, DEV đã biết quy hoạch hóa thành các component để tái tận dụng và giảm static resource khi chuyển đổi từ UI design -> html/css code\nL3\t3\tL3. Quy trình kinh doanh/Mô-đun\tÁp dụng pattern, chuyên biệt cho pattern: MVP, MVVM, Atomic Design,... mức cao hơn. Khi bạn làm mức này, thì việc tăng trải nghiệm người dùng. Tái tận dụng, sử dụng linh hoạt, và gần như tái tổ hợp cấu trúc code cho phần static resource của dự án (front-end resources). Và lúc đó, các bạn junior, middle chỉ việc dùng\nL4\t5\tL4. Tích hợp hệ thống\tTối ưu hiệu suất: giữa một hình là một cái table, nhiều người dùng luôn table, nhiều người dùng div, ul, li, lo (danh sách) kết hợp với css/js, hay front-end framework để chuyển đổi. Tăng tốc độ Xử lý, mượt mà hơn, trải nghiệm tốt hơn. Nó lại là một đẳng cấp khác\n5. Đào tạo cấp dưới\nType\tPoint\tDescription\tDetail\n0\t0\tChưa đào tạo\t\nA\t8\tĐào tạo Solution Architect\t\nB\t5\tĐào tạo cho Software Architect\t\nC\t3\tĐào tạo cho Senior\t\nD\t2\tĐào tạo Junior, Middle\t\nE\t1\tĐối tượng Đào tạo fresher\t\n6. Đào tạo dev\nType\tPoint\tDescription\tDetail\n0\t0\tChưa đào tạo\t\nA\t8\tĐào tạo 2 DEV05 lên DEV06\t\nB\t5\tĐào tạo 2 DEV04 lên DEV05\t\nC\t3\tĐào tạo 2 DEV03 lên DEV04\t\nD\t2\tĐào tạo 2 DEV02 lên DEV03\t\nE\t1\tĐào tạo 2 DEV01 lên DEV02\t\n7. Skill level\nType\tPoint\tDescription\tDetail\n0\t0\t0. No knowledge\tKhông có kiến thức\n1\t1\t1. Fundamental awareness\tCó kiến thức chung hoặc một số hiểu biết về phương pháp kỹ thuật cơ bản và các khái niệm lý thuyết.\n2\t2\t2. Limited Experience\tCó đủ kiến thức hiểu biết để có thể thảo luận về các thuật ngữ, khái niệm, nguyên tắc và các vấn đề liên quan. Thực hiện các công việc đơn giản & cần hỗ trợ trong quá trình thực hiện.\n3\t3\t3. Intermediate\tCó đủ kiến thức để có thể thảo luận về cách áp dụng và tác động của những thay đổi đối với các quy trình, chính sách trong từng lĩnh vực. Hoặc: Có chứng chỉ chuyên môn Fundametal hoặc tương đương (theo danh sách chứng chỉ công ty đã define).\n4\t5\t4. Advanced\t- Có đủ kiến thức để cung cấp các ý tưởng và quan điểm thực tế có liên quan về cải tiến quy trình để dễ dàng áp dụng trong thực tế. - Được công nhận trong tổ chức là \"chuyên gia trả lời/một người để hỏi\" khi những câu hỏi khó phát sinh liên quan đến kỹ năng này. Hoặc: Có chứng chỉ chuyên môn Associate hoặc level tương đương (theo danh sách chứng chỉ công ty đã define) - Có khả năng thực hiện thành công các công việc trong phạm vi năng lực. - Thực hiện công việc độc lập mà không cần có sự giúp đỡ quá nhiều. - Có khả năng thực hiện công việc trong một số trường hợp khó khăn.\n5\t8\t5. Expert\tĐược biết đến như một chuyên gia trong lĩnh vực này. - Có thể lập sơ đồ hoặc giải thích quy trình, các vấn đề liên quan một cách đầy đủ, chi tiết trong các cuộc thảo luận/thuyết trình để tăng cường sự hiểu biết giữa các thành viên. hoặc: Có chứng chỉ chuyên môn Profressional hoặc level tương đương (theo danh sách chứng chỉ công ty đã define) - đã thể hiện sự xuất sắc trong việc áp dụng năng lực này trên nhiều dự án hoặc trong tổ chức. - Có khả năng áp dụng năng lực trong các trường hợp khó khăn đáng kể. - Có thể cung cấp hướng dẫn, khắc phục sự cố và trả lời các câu hỏi liên quan đến lĩnh vực chuyên môn mà các kỹ năng Được sử dụng.\n8. Certification\nType\tPoint\tDescription\tDetail\n0\t0\tChưa có chứng chỉ\t\n1\t1\tCó 1 chứng chỉ level 1\t\n2\t2\tCó 1 chứng chỉ level 2\t\n3\t5\tCó từ 2 chứng chỉ level 2 hoặc 1 chứng chỉ level 3\t\n4\t8\tCó từ 2 chứng chỉ level 3 hoặc 1 chứng chỉ level 4\t\n9. Language Proficiency\nType\tPoint\tDescription\tDetail\n0\t0\t0. No Practical Proficiency\tKhông giao tiếp được\n1\t1\t1. Elementary Proficiency\tCó thể giao tiếp cơ bản thuộc chủ đề quen thuộc như giới thiệu bản thân, giới thiệu về gia đình, công việc. Tương đương chứng chỉ: N5/ Topik 1-2/ Toeic <250/ IELTS <3.5\n2\t2\t2. Limited working proficiency\tCó thể giao tiếp các chủ đề khác nhau tuy nhiên trao đổi, thảo luận trong công việc còn hạn chế. Tương đương chứng chỉ: N4/ Topik 3/ Toeic 255 - 400/ IELTS 3.5 - 5.0\n3\t3\t3. General Professional Proficiency\tCó thể dễ dàng thảo luận về một loạt các chủ đề và gần như hoàn toàn hiểu những gì người khác đang trao đổi, thảo luận. Tương đương chứng chỉ: N3/ Topik 4/ Toeic 405 - 600/ IELTS 5.5 - 6.5\n4\t5\t4. Full Professional Proficiency\tCó thể tham gia vào tất cả các cuộc hội thoại một cách dễ dàng. Tương đương chứng chỉ: N2/ Topik 5/ Toeic 605 - 900/ IELTS 7.0 - 8.5\n5\t8\t5. Native or Bilingual Proficiency\tCó thể sử dụng ngôn ngữ như người bản xứ. Tương đương chứng chỉ: N1/ Topik 6/ Toeic >900/ IELTS >=9.0\n10. Years of experience\nType\tPoint\tDescription\tDetail\n0\t0\tChưa có kinh nghiệm\t\n1\t1\t~1 yr (có từ 1 đến dưới 2 năm kinh nghiệm)\t\n2\t2\t2-3 yrs (có từ 2 đến dưới 4 năm kinh nghiệm)\t\n3\t3\t4-6 yrs (có từ 4 đến dưới 7 năm kinh nghiệm)\t\n4\t5\t7-8 yrs (có từ 7 đến dưới 8 năm kinh nghiệm)\t\n5\t8\t8+ (Có từ 8 năm kinh nghiệm trở lên)\t\n11. Cống hiến (5)\nType\tPoint\tDescription\tDetail\n1\t5\tCó thực hiện/ tham gia\t\n0\t0\tKhông thực hiện/ tham gia\t\n12. Cống hiến (2)\nType\tPoint\tDescription\tDetail\n1\t2\tCó thực hiện/ tham gia\t\n0\t0\tKhông thực hiện/ tham gia\t\nBack\nEdit",
+    "tables": [
+      [
+        [
+          "Type",
+          "Point",
+          "Description",
+          "Detail"
+        ],
+        [
+          "0",
+          "0",
+          "Chưa thực hiện",
+          ""
+        ],
+        [
+          "A",
+          "8",
+          "5. Dự án/ Function 250MM trở lên",
+          ""
+        ],
+        [
+          "B",
+          "5",
+          "4. Dự án/ Function 150MM trở lên",
+          ""
+        ],
+        [
+          "C",
+          "3",
+          "3. Dự án/ Function 50MM trở lên",
+          ""
+        ],
+        [
+          "D",
+          "2",
+          "2. Dự án/ Function 20MM trở lên",
+          ""
+        ],
+        [
+          "E",
+          "1",
+          "1. Dự án/ Function 5MM trở lên",
+          ""
+        ]
+      ],
+      [
+        [
+          "Type",
+          "Point",
+          "Description",
+          "Detail"
+        ],
+        [
+          "1",
+          "1",
+          "Có thực hiện",
+          ""
+        ],
+        [
+          "0",
+          "0",
+          "Không thực hiện",
+          ""
+        ]
+      ],
+      [
+        [
+          "Type",
+          "Point",
+          "Description",
+          "Detail"
+        ],
+        [
+          "No",
+          "0",
+          "0. Chưa thực hiện",
+          ""
+        ],
+        [
+          "L1",
+          "1",
+          "L1. CRUD (Tạo, Đọc, Cập nhật, Xóa)",
+          "Thực hiện các công việc liên quan đến các hoạt động cơ bản của việc tạo, đọc, cập nhật và xóa dữ liệu. Điều này thường bao gồm việc xây dựng một giao diện người dùng cơ bản để thực hiện các thao tác này. e.g: website giới thiệu sản phẩm, task lvl hiển thị danh sách tiêu đề sản phẩm dạng bảng trên website, front-end: call api trả về danh sách sản phẩm, backend: viết api query danh sách sản phẩm từ database và trả về, viết unit test cho phần code này."
+        ],
+        [
+          "L2",
+          "2",
+          "L2. Các Task liên kết với nhau",
+          "Các công việc ở cấp độ này có mối quan hệ chặt chẽ hơn, chẳng hạn như kết hợp dữ liệu từ nhiều nguồn, thiết lập mối quan hệ giữa các đối tượng và thực hiện các tương tác phức tạp hơn giữa chúng. e.g: task lvl2 từ danh sách tên sản phẩm, tạo link để có thể popup ra màn hình edit/update/approve sản phẩm, viết tính năng trên màn hình detail sản phẩm này (update, approval)"
+        ],
+        [
+          "L3",
+          "3",
+          "L3. Quy trình kinh doanh/Mô-đun",
+          "Thực hiện các công việc tích hợp các quy trình kinh doanh phức tạp hơn vào hệ thống, thường thông qua quản lý quy trình công việc và quản lý trạng thái. e.g: task lvl3, viết module quản lý sản phẩm, tương tác giữa nhân viên đăng tin sản phẩm, bộ phận sales kiểm tra thông tin, nhận sét, chuyển trạng thái để delivery manager duyệt đăng sản phẩm với giá, các chương trình khuyến mãi đi kèm sản phẩm,..."
+        ],
+        [
+          "L4",
+          "5",
+          "L4. Tích hợp hệ thống",
+          "Thực hiện liên kết hệ thống với nhiều hệ thống khác, cả bên ngoài hoặc bên trong tổ chức. Điều này liên quan đến việc tích hợp dữ liệu và giao tiếp thông qua các API và giao thức khác nhau. e.g: task lvl4, tích hợp với cổng thanh toán bên ngoài, như google pay, gatepay, visas.... để thực hiện thanh toán order sản phẩm. Cần viết và tích hợp thuật toán xác thực chữ ký điện tử cho mỗi giao dịch thanh toán (RSA, ..), tuân thủ các security compliance khi viết tích hợp thanh toán như PCI DSS."
+        ],
+        [
+          "L5",
+          "8",
+          "L5. Tối ưu hóa hiệu suất",
+          "Thực hiện tối ưu hóa hiệu suất của hệ thống. Điều này có thể bao gồm tối ưu hóa cơ sở dữ liệu, tăng tốc ứng dụng và quản lý tải. e.g: task lvl5, hệ thống phục vụ cho 1tr khách hàng, peak time 400.000 CCU trong mùa cao điểm black-friday năm trước. Hệ thống gặp vấn đề về tải và hiệu suất. Nhiệm vụ đặt ra là tối ưu hiệu xuất của cả hệ thống nhằm đáp ứng nhu cầu mua sắm trong năm nay, dự đoán peak sẽ chừng 600.000 CCU với lượng transactions cần giao tiếp với các hệ thống payments ngoài cao gấp 20 lần so với trung bình."
+        ],
+        [
+          "L6",
+          "13",
+          "L6. Tự động hóa và Trí tuệ nhân tạo (AI)",
+          "Cấp độ cao nhất liên quan đến việc sử dụng tự động hóa và trí tuệ nhân tạo để cải thiện quy trình và đưa ra quyết định thông minh. Điều này có thể bao gồm tự động hóa quy trình kinh doanh, dự đoán và phân tích dữ liệu bằng AI. e.g: task lvl6, với dữ liệu 3 năm trước, cần dự đoán được nhu cầu mua sắm và chuẩn bị trước các mặt hàng cho mùa mua sắm black-friday trong năm nay. Với phương châm tối ưu profit, phục vụ nhu cầu khách hàng tối đa, và tối ưu quy trình delivery các order được đặt trong SLA tối đa 10 ngày (theo số liệu năm ngoái, lượng order tăng gấp 20 lần so với trung bình)."
+        ]
+      ],
+      [
+        [
+          "Type",
+          "Point",
+          "Description",
+          "Detail"
+        ],
+        [
+          "0",
+          "0",
+          "0. Chưa thực hiện",
+          ""
+        ],
+        [
+          "L1",
+          "1",
+          "L1. CRUD (Tạo, Đọc, Cập nhật, Xóa)",
+          "Cut cơ bản, dùng photoshop vạch các slides và export nó ra html/css/image/..."
+        ],
+        [
+          "L2",
+          "2",
+          "L2. Các Task liên kết với nhau",
+          "Có thể tái sử dụng: cái này hiểu là nếu cut từ file mockup, file draw design,... nó có các background, các line có thể định nghĩa bằng css. Thì với mức này, DEV đã biết quy hoạch hóa thành các component để tái tận dụng và giảm static resource khi chuyển đổi từ UI design -> html/css code"
+        ],
+        [
+          "L3",
+          "3",
+          "L3. Quy trình kinh doanh/Mô-đun",
+          "Áp dụng pattern, chuyên biệt cho pattern: MVP, MVVM, Atomic Design,... mức cao hơn. Khi bạn làm mức này, thì việc tăng trải nghiệm người dùng. Tái tận dụng, sử dụng linh hoạt, và gần như tái tổ hợp cấu trúc code cho phần static resource của dự án (front-end resources). Và lúc đó, các bạn junior, middle chỉ việc dùng"
+        ],
+        [
+          "L4",
+          "5",
+          "L4. Tích hợp hệ thống",
+          "Tối ưu hiệu suất: giữa một hình là một cái table, nhiều người dùng luôn table, nhiều người dùng div, ul, li, lo (danh sách) kết hợp với css/js, hay front-end framework để chuyển đổi. Tăng tốc độ Xử lý, mượt mà hơn, trải nghiệm tốt hơn. Nó lại là một đẳng cấp khác"
+        ]
+      ],
+      [
+        [
+          "Type",
+          "Point",
+          "Description",
+          "Detail"
+        ],
+        [
+          "0",
+          "0",
+          "Chưa đào tạo",
+          ""
+        ],
+        [
+          "A",
+          "8",
+          "Đào tạo Solution Architect",
+          ""
+        ],
+        [
+          "B",
+          "5",
+          "Đào tạo cho Software Architect",
+          ""
+        ],
+        [
+          "C",
+          "3",
+          "Đào tạo cho Senior",
+          ""
+        ],
+        [
+          "D",
+          "2",
+          "Đào tạo Junior, Middle",
+          ""
+        ],
+        [
+          "E",
+          "1",
+          "Đối tượng Đào tạo fresher",
+          ""
+        ]
+      ],
+      [
+        [
+          "Type",
+          "Point",
+          "Description",
+          "Detail"
+        ],
+        [
+          "0",
+          "0",
+          "Chưa đào tạo",
+          ""
+        ],
+        [
+          "A",
+          "8",
+          "Đào tạo 2 DEV05 lên DEV06",
+          ""
+        ],
+        [
+          "B",
+          "5",
+          "Đào tạo 2 DEV04 lên DEV05",
+          ""
+        ],
+        [
+          "C",
+          "3",
+          "Đào tạo 2 DEV03 lên DEV04",
+          ""
+        ],
+        [
+          "D",
+          "2",
+          "Đào tạo 2 DEV02 lên DEV03",
+          ""
+        ],
+        [
+          "E",
+          "1",
+          "Đào tạo 2 DEV01 lên DEV02",
+          ""
+        ]
+      ],
+      [
+        [
+          "Type",
+          "Point",
+          "Description",
+          "Detail"
+        ],
+        [
+          "0",
+          "0",
+          "0. No knowledge",
+          "Không có kiến thức"
+        ],
+        [
+          "1",
+          "1",
+          "1. Fundamental awareness",
+          "Có kiến thức chung hoặc một số hiểu biết về phương pháp kỹ thuật cơ bản và các khái niệm lý thuyết."
+        ],
+        [
+          "2",
+          "2",
+          "2. Limited Experience",
+          "Có đủ kiến thức hiểu biết để có thể thảo luận về các thuật ngữ, khái niệm, nguyên tắc và các vấn đề liên quan. Thực hiện các công việc đơn giản & cần hỗ trợ trong quá trình thực hiện."
+        ],
+        [
+          "3",
+          "3",
+          "3. Intermediate",
+          "Có đủ kiến thức để có thể thảo luận về cách áp dụng và tác động của những thay đổi đối với các quy trình, chính sách trong từng lĩnh vực. Hoặc: Có chứng chỉ chuyên môn Fundametal hoặc tương đương (theo danh sách chứng chỉ công ty đã define)."
+        ],
+        [
+          "4",
+          "5",
+          "4. Advanced",
+          "- Có đủ kiến thức để cung cấp các ý tưởng và quan điểm thực tế có liên quan về cải tiến quy trình để dễ dàng áp dụng trong thực tế. - Được công nhận trong tổ chức là \"chuyên gia trả lời/một người để hỏi\" khi những câu hỏi khó phát sinh liên quan đến kỹ năng này. Hoặc: Có chứng chỉ chuyên môn Associate hoặc level tương đương (theo danh sách chứng chỉ công ty đã define) - Có khả năng thực hiện thành công các công việc trong phạm vi năng lực. - Thực hiện công việc độc lập mà không cần có sự giúp đỡ quá nhiều. - Có khả năng thực hiện công việc trong một số trường hợp khó khăn."
+        ],
+        [
+          "5",
+          "8",
+          "5. Expert",
+          "Được biết đến như một chuyên gia trong lĩnh vực này. - Có thể lập sơ đồ hoặc giải thích quy trình, các vấn đề liên quan một cách đầy đủ, chi tiết trong các cuộc thảo luận/thuyết trình để tăng cường sự hiểu biết giữa các thành viên. hoặc: Có chứng chỉ chuyên môn Profressional hoặc level tương đương (theo danh sách chứng chỉ công ty đã define) - đã thể hiện sự xuất sắc trong việc áp dụng năng lực này trên nhiều dự án hoặc trong tổ chức. - Có khả năng áp dụng năng lực trong các trường hợp khó khăn đáng kể. - Có thể cung cấp hướng dẫn, khắc phục sự cố và trả lời các câu hỏi liên quan đến lĩnh vực chuyên môn mà các kỹ năng Được sử dụng."
+        ]
+      ],
+      [
+        [
+          "Type",
+          "Point",
+          "Description",
+          "Detail"
+        ],
+        [
+          "0",
+          "0",
+          "Chưa có chứng chỉ",
+          ""
+        ],
+        [
+          "1",
+          "1",
+          "Có 1 chứng chỉ level 1",
+          ""
+        ],
+        [
+          "2",
+          "2",
+          "Có 1 chứng chỉ level 2",
+          ""
+        ],
+        [
+          "3",
+          "5",
+          "Có từ 2 chứng chỉ level 2 hoặc 1 chứng chỉ level 3",
+          ""
+        ],
+        [
+          "4",
+          "8",
+          "Có từ 2 chứng chỉ level 3 hoặc 1 chứng chỉ level 4",
+          ""
+        ]
+      ],
+      [
+        [
+          "Type",
+          "Point",
+          "Description",
+          "Detail"
+        ],
+        [
+          "0",
+          "0",
+          "0. No Practical Proficiency",
+          "Không giao tiếp được"
+        ],
+        [
+          "1",
+          "1",
+          "1. Elementary Proficiency",
+          "Có thể giao tiếp cơ bản thuộc chủ đề quen thuộc như giới thiệu bản thân, giới thiệu về gia đình, công việc. Tương đương chứng chỉ: N5/ Topik 1-2/ Toeic <250/ IELTS <3.5"
+        ],
+        [
+          "2",
+          "2",
+          "2. Limited working proficiency",
+          "Có thể giao tiếp các chủ đề khác nhau tuy nhiên trao đổi, thảo luận trong công việc còn hạn chế. Tương đương chứng chỉ: N4/ Topik 3/ Toeic 255 - 400/ IELTS 3.5 - 5.0"
+        ],
+        [
+          "3",
+          "3",
+          "3. General Professional Proficiency",
+          "Có thể dễ dàng thảo luận về một loạt các chủ đề và gần như hoàn toàn hiểu những gì người khác đang trao đổi, thảo luận. Tương đương chứng chỉ: N3/ Topik 4/ Toeic 405 - 600/ IELTS 5.5 - 6.5"
+        ],
+        [
+          "4",
+          "5",
+          "4. Full Professional Proficiency",
+          "Có thể tham gia vào tất cả các cuộc hội thoại một cách dễ dàng. Tương đương chứng chỉ: N2/ Topik 5/ Toeic 605 - 900/ IELTS 7.0 - 8.5"
+        ],
+        [
+          "5",
+          "8",
+          "5. Native or Bilingual Proficiency",
+          "Có thể sử dụng ngôn ngữ như người bản xứ. Tương đương chứng chỉ: N1/ Topik 6/ Toeic >900/ IELTS >=9.0"
+        ]
+      ],
+      [
+        [
+          "Type",
+          "Point",
+          "Description",
+          "Detail"
+        ],
+        [
+          "0",
+          "0",
+          "Chưa có kinh nghiệm",
+          ""
+        ],
+        [
+          "1",
+          "1",
+          "~1 yr (có từ 1 đến dưới 2 năm kinh nghiệm)",
+          ""
+        ],
+        [
+          "2",
+          "2",
+          "2-3 yrs (có từ 2 đến dưới 4 năm kinh nghiệm)",
+          ""
+        ],
+        [
+          "3",
+          "3",
+          "4-6 yrs (có từ 4 đến dưới 7 năm kinh nghiệm)",
+          ""
+        ],
+        [
+          "4",
+          "5",
+          "7-8 yrs (có từ 7 đến dưới 8 năm kinh nghiệm)",
+          ""
+        ],
+        [
+          "5",
+          "8",
+          "8+ (Có từ 8 năm kinh nghiệm trở lên)",
+          ""
+        ]
+      ],
+      [
+        [
+          "Type",
+          "Point",
+          "Description",
+          "Detail"
+        ],
+        [
+          "1",
+          "5",
+          "Có thực hiện/ tham gia",
+          ""
+        ],
+        [
+          "0",
+          "0",
+          "Không thực hiện/ tham gia",
+          ""
+        ]
+      ],
+      [
+        [
+          "Type",
+          "Point",
+          "Description",
+          "Detail"
+        ],
+        [
+          "1",
+          "2",
+          "Có thực hiện/ tham gia",
+          ""
+        ],
+        [
+          "0",
+          "0",
+          "Không thực hiện/ tham gia",
+          ""
+        ]
+      ]
+    ]
+  },
+  {
+    "label": "II. Project",
+    "url": "https://ranking.ntq.solutions/appraisal/5930",
+    "title": "Appraisals Template | RANKING TOOLS",
+    "text": "DashboardMy AppraisalMy To-dos\nNguyễn Sỹ Hải\nhai.nguyen12@ntq-solution.com.vn\nDUG / DU11 / DG2\n\nI. Definition\n\nII. Project\n\nIII. Task Execution\n\n1. Proposal\n2. Specification\n3. Design\n4. Code\n5. Test\n6. Technical issue\n7. Setup Environment\n8. Other Tasks\n\nIV. Skill Proficiency\n\n1. Methodology\n2. Technology\n3. Soft Skill\n4. Cetification\n5. Year of Experiences\nV. Summary\nVI. Skill Gap Analysis\nVII. Assessment History\nSelf Assessment\nInit\n2Member Submit\n3AU & INT Review\n4APV Review\n5OD Review\n6Final\nOverview\nInformation detail\nTerm\nTự đánh giá năng lực\nYear\n2026\nDeadline Status\nMember Ontime\nStatus\nNew\nRole\nDeveloper\nCurrent Rank\nSE01 (1.2)\nSkill\nAuthorize Person\nInterviewer\nApprover\nTrịnh Quốc Trung\nEvaluation Period\nMember's Assessment Deadline\nAuthorized Person’s Assessment Deadline\nInterviewer’s Assessment Deadline\nApprover’s Assessment Deadline\nProject Type\tProject Name\tStart Time\tEnd Time\tTotal Calendar Effort(Man - Month)\tCompany-Department\tDescription\n\nOUTSIDE_NTQ\n\t\nFP_KIT\n\t\n01/08/2026\n\t\n31/12/2026\n\t\n10\n\t\nDU11.DG2\n\t\n\n\nOUTSIDE_NTQ\n\t\nCippo 2026\n\t\n01/01/2026\n\t\n31/03/2026\n\t\n6\n\t\nDU11.DG2\n\t\nBack\nEdit",
+    "tables": [
+      [
+        [
+          "Project Type",
+          "Project Name",
+          "Start Time",
+          "End Time",
+          "Total Calendar Effort(Man - Month)",
+          "Company-Department",
+          "Description"
+        ],
+        [
+          "OUTSIDE_NTQ",
+          "FP_KIT",
+          "01/08/2026",
+          "31/12/2026",
+          "10",
+          "DU11.DG2",
+          ""
+        ],
+        [
+          "OUTSIDE_NTQ",
+          "Cippo 2026",
+          "01/01/2026",
+          "31/03/2026",
+          "6",
+          "DU11.DG2",
+          ""
+        ]
+      ]
+    ]
+  },
+  {
+    "label": "1. Proposal",
+    "url": "https://ranking.ntq.solutions/appraisal/5930",
+    "title": "Appraisals Template | RANKING TOOLS",
+    "text": "DashboardMy AppraisalMy To-dos\nNguyễn Sỹ Hải\nhai.nguyen12@ntq-solution.com.vn\nDUG / DU11 / DG2\n\nI. Definition\n\nII. Project\n\nIII. Task Execution\n\n1. Proposal\n2. Specification\n3. Design\n4. Code\n5. Test\n6. Technical issue\n7. Setup Environment\n8. Other Tasks\n\nIV. Skill Proficiency\n\n1. Methodology\n2. Technology\n3. Soft Skill\n4. Cetification\n5. Year of Experiences\nV. Summary\nVI. Skill Gap Analysis\nVII. Assessment History\nIII. Task Execution\n1. Proposal\nGroup\tSub-Group\tItem\tMember's Answer\tEvidence\tAssessor's Answer\tEvidence\n\nProposal\n\t\t\nNắm bắt yêu cầu sơ bộ của khách hàng\n\t\nChưa thực hiện\n\t\n\t\n\t\n\n\nĐưa ra giải pháp cho proposal\n\t\nChưa thực hiện\n\t\n\t\n\t\n\n\nEstimate khối lượng công việc (Giai đoạn proposal)\n\t\nChưa thực hiện\n\t\n\t\n\t\nBack\nEdit",
+    "tables": [
+      [
+        [
+          "Group",
+          "Sub-Group",
+          "Item",
+          "Member's Answer",
+          "Evidence",
+          "Assessor's Answer",
+          "Evidence"
+        ],
+        [
+          "Proposal",
+          "",
+          "Nắm bắt yêu cầu sơ bộ của khách hàng",
+          "Chưa thực hiện",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Đưa ra giải pháp cho proposal",
+          "Chưa thực hiện",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Estimate khối lượng công việc (Giai đoạn proposal)",
+          "Chưa thực hiện",
+          "",
+          "",
+          ""
+        ]
+      ]
+    ]
+  },
+  {
+    "label": "2. Specification",
+    "url": "https://ranking.ntq.solutions/appraisal/5930",
+    "title": "Appraisals Template | RANKING TOOLS",
+    "text": "DashboardMy AppraisalMy To-dos\nNguyễn Sỹ Hải\nhai.nguyen12@ntq-solution.com.vn\nDUG / DU11 / DG2\n\nI. Definition\n\nII. Project\n\nIII. Task Execution\n\n1. Proposal\n2. Specification\n3. Design\n4. Code\n5. Test\n6. Technical issue\n7. Setup Environment\n8. Other Tasks\n\nIV. Skill Proficiency\n\n1. Methodology\n2. Technology\n3. Soft Skill\n4. Cetification\n5. Year of Experiences\nV. Summary\nVI. Skill Gap Analysis\nVII. Assessment History\nIII. Task Execution\n2. Specification\nGroup\tSub-Group\tItem\tMember's Answer\tEvidence\tAssessor's Answer\tEvidence\n\nSpecification\n\t\t\nTạo User Requirement\n\t\nChưa thực hiện\n\t\n\t\n\t\n\n\nTạo functional spec\n\t\nChưa thực hiện\n\t\n\t\n\t\n\n\nTạo non-functional spec\n\t\nChưa thực hiện\n\t\n\t\n\t\nBack\nEdit",
+    "tables": [
+      [
+        [
+          "Group",
+          "Sub-Group",
+          "Item",
+          "Member's Answer",
+          "Evidence",
+          "Assessor's Answer",
+          "Evidence"
+        ],
+        [
+          "Specification",
+          "",
+          "Tạo User Requirement",
+          "Chưa thực hiện",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Tạo functional spec",
+          "Chưa thực hiện",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Tạo non-functional spec",
+          "Chưa thực hiện",
+          "",
+          "",
+          ""
+        ]
+      ]
+    ]
+  },
+  {
+    "label": "3. Design",
+    "url": "https://ranking.ntq.solutions/appraisal/5930",
+    "title": "Appraisals Template | RANKING TOOLS",
+    "text": "DashboardMy AppraisalMy To-dos\nNguyễn Sỹ Hải\nhai.nguyen12@ntq-solution.com.vn\nDUG / DU11 / DG2\n\nI. Definition\n\nII. Project\n\nIII. Task Execution\n\n1. Proposal\n2. Specification\n3. Design\n4. Code\n5. Test\n6. Technical issue\n7. Setup Environment\n8. Other Tasks\n\nIV. Skill Proficiency\n\n1. Methodology\n2. Technology\n3. Soft Skill\n4. Cetification\n5. Year of Experiences\nV. Summary\nVI. Skill Gap Analysis\nVII. Assessment History\nIII. Task Execution\n3. Design\nGroup\tSub-Group\tItem\tMember's Answer\tEvidence\tAssessor's Answer\tEvidence\n\nDesign\n\t\t\nTạo Architecture Design cho project\n\t\nChưa thực hiện\n\t\n\t\n\t\n\n\nKiểm thử kiến trúc (Architecture Evaluation) cho project\n\t\nChưa thực hiện\n\t\n\t\n\t\n\n\nTạo Basic Design cho function\n\t\n0. Chưa thực hiện\n\t\n\t\n\t\n\n\nDesign UI/UX cho project\n\t\nChưa thực hiện\n\t\n\t\n\t\n\n\nTạo Detail Design cho function\n\t\n0. Chưa thực hiện\n\t\n\t\n\t\n\n\nTạo API design cho function\n\t\n0. Chưa thực hiện\n\t\n\t\n\t\n\n\nTạo Database design cho project/ cho container\n\t\nChưa thực hiện\n\t\n\t\n\t\nBack\nEdit",
+    "tables": [
+      [
+        [
+          "Group",
+          "Sub-Group",
+          "Item",
+          "Member's Answer",
+          "Evidence",
+          "Assessor's Answer",
+          "Evidence"
+        ],
+        [
+          "Design",
+          "",
+          "Tạo Architecture Design cho project",
+          "Chưa thực hiện",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Kiểm thử kiến trúc (Architecture Evaluation) cho project",
+          "Chưa thực hiện",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Tạo Basic Design cho function",
+          "0. Chưa thực hiện",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Design UI/UX cho project",
+          "Chưa thực hiện",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Tạo Detail Design cho function",
+          "0. Chưa thực hiện",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Tạo API design cho function",
+          "0. Chưa thực hiện",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Tạo Database design cho project/ cho container",
+          "Chưa thực hiện",
+          "",
+          "",
+          ""
+        ]
+      ]
+    ]
+  },
+  {
+    "label": "4. Code",
+    "url": "https://ranking.ntq.solutions/appraisal/5930",
+    "title": "Appraisals Template | RANKING TOOLS",
+    "text": "DashboardMy AppraisalMy To-dos\nNguyễn Sỹ Hải\nhai.nguyen12@ntq-solution.com.vn\nDUG / DU11 / DG2\n\nI. Definition\n\nII. Project\n\nIII. Task Execution\n\n1. Proposal\n2. Specification\n3. Design\n4. Code\n5. Test\n6. Technical issue\n7. Setup Environment\n8. Other Tasks\n\nIV. Skill Proficiency\n\n1. Methodology\n2. Technology\n3. Soft Skill\n4. Cetification\n5. Year of Experiences\nV. Summary\nVI. Skill Gap Analysis\nVII. Assessment History\nIII. Task Execution\n4. Code\nGroup\tSub-Group\tItem\tMember's Answer\tEvidence\tAssessor's Answer\tEvidence\n\nCode\n\t\t\nXây dựng Coding Standard\n\t\nKhông thực hiện\n\t\n\t\n\t\n\n\nXây dựng chiến lược implement dự án (sắp xếp thứ tự thực hiện chức năng, sắp xếp nhân sự phù hợp,...)\n\t\nChưa thực hiện\n\t\n\t\n\t\n\n\nDựng khung (cấu trúc) soure code\n\t\nChưa thực hiện\n\t\n\t\n\t\n\n\nEstimate khối lượng công việc (Giai đoạn code)\n\t\nL2. Các Task liên kết với nhau\n\t\n\t\n\t\n\n\nThực hiện code chức năng\n\t\nL4. Tích hợp hệ thống\n\t\n\t\n\t\n\n\nThực hiện cắt giao diện\n\t\n0. Chưa thực hiện\n\t\n\t\n\t\n\n\nUnit test (White box test)\n\t\n0. Chưa thực hiện\n\t\n\t\n\t\n\n\nTest API (Black box test)/ Tích hợp API (đối với FE)\n\t\n0. Chưa thực hiện\n\t\n\t\n\t\n\n\nReview code (cho level dưới hoặc tương đương)\n\t\n0. Chưa thực hiện\n\t\n\t\n\t\n\n\nThực hiện refactor code theo Engineering Process\n\t\nL2. Các Task liên kết với nhau\n\t\n\t\n\t\nBack\nEdit",
+    "tables": [
+      [
+        [
+          "Group",
+          "Sub-Group",
+          "Item",
+          "Member's Answer",
+          "Evidence",
+          "Assessor's Answer",
+          "Evidence"
+        ],
+        [
+          "Code",
+          "",
+          "Xây dựng Coding Standard",
+          "Không thực hiện",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Xây dựng chiến lược implement dự án (sắp xếp thứ tự thực hiện chức năng, sắp xếp nhân sự phù hợp,...)",
+          "Chưa thực hiện",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Dựng khung (cấu trúc) soure code",
+          "Chưa thực hiện",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Estimate khối lượng công việc (Giai đoạn code)",
+          "L2. Các Task liên kết với nhau",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Thực hiện code chức năng",
+          "L4. Tích hợp hệ thống",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Thực hiện cắt giao diện",
+          "0. Chưa thực hiện",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Unit test (White box test)",
+          "0. Chưa thực hiện",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Test API (Black box test)/ Tích hợp API (đối với FE)",
+          "0. Chưa thực hiện",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Review code (cho level dưới hoặc tương đương)",
+          "0. Chưa thực hiện",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Thực hiện refactor code theo Engineering Process",
+          "L2. Các Task liên kết với nhau",
+          "",
+          "",
+          ""
+        ]
+      ]
+    ]
+  },
+  {
+    "label": "5. Test",
+    "url": "https://ranking.ntq.solutions/appraisal/5930",
+    "title": "Appraisals Template | RANKING TOOLS",
+    "text": "DashboardMy AppraisalMy To-dos\nNguyễn Sỹ Hải\nhai.nguyen12@ntq-solution.com.vn\nDUG / DU11 / DG2\n\nI. Definition\n\nII. Project\n\nIII. Task Execution\n\n1. Proposal\n2. Specification\n3. Design\n4. Code\n5. Test\n6. Technical issue\n7. Setup Environment\n8. Other Tasks\n\nIV. Skill Proficiency\n\n1. Methodology\n2. Technology\n3. Soft Skill\n4. Cetification\n5. Year of Experiences\nV. Summary\nVI. Skill Gap Analysis\nVII. Assessment History\nIII. Task Execution\n5. Test\nGroup\tSub-Group\tItem\tMember's Answer\tEvidence\tAssessor's Answer\tEvidence\n\nTest\n\t\t\nThực hiện Non functional tests (load test, security test, stress test, ...)\n\t\nChưa thực hiện\n\t\n\t\n\t\n\n\nThực hiện Functional tests (smoke test, sanity test, integration test, regression test,...)\n\t\nL2. Các Task liên kết với nhau\n\t\n\t\n\t\n\n\nAutomation test\n\t\nL3. Quy trình kinh doanh/Mô-đun\n\t\n\t\n\t\nBack\nEdit",
+    "tables": [
+      [
+        [
+          "Group",
+          "Sub-Group",
+          "Item",
+          "Member's Answer",
+          "Evidence",
+          "Assessor's Answer",
+          "Evidence"
+        ],
+        [
+          "Test",
+          "",
+          "Thực hiện Non functional tests (load test, security test, stress test, ...)",
+          "Chưa thực hiện",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Thực hiện Functional tests (smoke test, sanity test, integration test, regression test,...)",
+          "L2. Các Task liên kết với nhau",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Automation test",
+          "L3. Quy trình kinh doanh/Mô-đun",
+          "",
+          "",
+          ""
+        ]
+      ]
+    ]
+  },
+  {
+    "label": "6. Technical issue",
+    "url": "https://ranking.ntq.solutions/appraisal/5930",
+    "title": "Appraisals Template | RANKING TOOLS",
+    "text": "DashboardMy AppraisalMy To-dos\nNguyễn Sỹ Hải\nhai.nguyen12@ntq-solution.com.vn\nDUG / DU11 / DG2\n\nI. Definition\n\nII. Project\n\nIII. Task Execution\n\n1. Proposal\n2. Specification\n3. Design\n4. Code\n5. Test\n6. Technical issue\n7. Setup Environment\n8. Other Tasks\n\nIV. Skill Proficiency\n\n1. Methodology\n2. Technology\n3. Soft Skill\n4. Cetification\n5. Year of Experiences\nV. Summary\nVI. Skill Gap Analysis\nVII. Assessment History\nIII. Task Execution\n6. Technical issue\nGroup\tSub-Group\tItem\tMember's Answer\tEvidence\tAssessor's Answer\tEvidence\n\nTechnical issue\n\t\t\nTối ưu performance\n\t\nL2. Các Task liên kết với nhau\n\t\n\t\n\t\n\n\nFix bug khó\n\t\nL3. Quy trình kinh doanh/Mô-đun\n\t\n\t\n\t\nBack\nEdit",
+    "tables": [
+      [
+        [
+          "Group",
+          "Sub-Group",
+          "Item",
+          "Member's Answer",
+          "Evidence",
+          "Assessor's Answer",
+          "Evidence"
+        ],
+        [
+          "Technical issue",
+          "",
+          "Tối ưu performance",
+          "L2. Các Task liên kết với nhau",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Fix bug khó",
+          "L3. Quy trình kinh doanh/Mô-đun",
+          "",
+          "",
+          ""
+        ]
+      ]
+    ]
+  },
+  {
+    "label": "7. Setup Environment",
+    "url": "https://ranking.ntq.solutions/appraisal/5930",
+    "title": "Appraisals Template | RANKING TOOLS",
+    "text": "DashboardMy AppraisalMy To-dos\nNguyễn Sỹ Hải\nhai.nguyen12@ntq-solution.com.vn\nDUG / DU11 / DG2\n\nI. Definition\n\nII. Project\n\nIII. Task Execution\n\n1. Proposal\n2. Specification\n3. Design\n4. Code\n5. Test\n6. Technical issue\n7. Setup Environment\n8. Other Tasks\n\nIV. Skill Proficiency\n\n1. Methodology\n2. Technology\n3. Soft Skill\n4. Cetification\n5. Year of Experiences\nV. Summary\nVI. Skill Gap Analysis\nVII. Assessment History\nIII. Task Execution\n7. Setup Environment\nGroup\tSub-Group\tItem\tMember's Answer\tEvidence\tAssessor's Answer\tEvidence\n\nSetup Environment\n\t\t\nSetup Development Environment\n\t\nChưa thực hiện\n\t\n\t\n\t\n\n\nSetup Testing Environment\n\t\nChưa thực hiện\n\t\n\t\n\t\n\n\nSetup Staging Environment\n\t\nChưa thực hiện\n\t\n\t\n\t\n\n\nSetup Production Environment\n\t\nChưa thực hiện\n\t\n\t\n\t\n\n\nDựng CI/CD\n\t\nChưa thực hiện\n\t\n\t\n\t\nBack\nEdit",
+    "tables": [
+      [
+        [
+          "Group",
+          "Sub-Group",
+          "Item",
+          "Member's Answer",
+          "Evidence",
+          "Assessor's Answer",
+          "Evidence"
+        ],
+        [
+          "Setup Environment",
+          "",
+          "Setup Development Environment",
+          "Chưa thực hiện",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Setup Testing Environment",
+          "Chưa thực hiện",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Setup Staging Environment",
+          "Chưa thực hiện",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Setup Production Environment",
+          "Chưa thực hiện",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Dựng CI/CD",
+          "Chưa thực hiện",
+          "",
+          "",
+          ""
+        ]
+      ]
+    ]
+  },
+  {
+    "label": "8. Other Tasks",
+    "url": "https://ranking.ntq.solutions/appraisal/5930",
+    "title": "Appraisals Template | RANKING TOOLS",
+    "text": "DashboardMy AppraisalMy To-dos\nNguyễn Sỹ Hải\nhai.nguyen12@ntq-solution.com.vn\nDUG / DU11 / DG2\n\nI. Definition\n\nII. Project\n\nIII. Task Execution\n\n1. Proposal\n2. Specification\n3. Design\n4. Code\n5. Test\n6. Technical issue\n7. Setup Environment\n8. Other Tasks\n\nIV. Skill Proficiency\n\n1. Methodology\n2. Technology\n3. Soft Skill\n4. Cetification\n5. Year of Experiences\nV. Summary\nVI. Skill Gap Analysis\nVII. Assessment History\nIII. Task Execution\n8. Other Tasks\nGroup\tSub-Group\tItem\tMember's Answer\tEvidence\tAssessor's Answer\tEvidence\n\nTraining (tài liệu, quy chuẩn và engineering process của dự án)\n\t\t\nTraining (tài liệu, quy chuẩn và engineering process của dự án)\n\t\nKhông thực hiện\n\t\n\t\n\t\n\n\nĐào tạo level up cho developer level N-2\n\t\t\nĐào tạo level up cho developer level N-2\n\t\nChưa đào tạo\n\t\n\t\n\t\n\n\nTham gia đào tạo/seminar với vai trò là người phụ trách chính (PIC)\n\t\t\nTham gia các sự kiện công nghệ cấp công ty\n\t\nKhông thực hiện/ tham gia\n\t\n\t\n\t\n\n\nTham gia các Seminar/ Webinar về công nghệ mới\n\t\nKhông thực hiện/ tham gia\n\t\n\t\n\t\n\n\nLà giảng viên đứng lớp các khóa đào tạo trong công ty\n\t\nChưa đào tạo\n\t\n\t\n\t\n\n\nTham gia xây dựng process, xây dựng giáo trình training\n\t\t\nXây dựng 1 bộ giáo trình cho đối tượng từ senior trở lên\n\t\nKhông thực hiện/ tham gia\n\t\n\t\n\t\n\n\nXây dựng 1 bộ giáo trình cho đối tượng từ Intern/Fresher tới Middle\n\t\nKhông thực hiện/ tham gia\n\t\n\t\n\t\n\n\nXây dựng 1 bộ quy trình\n\t\nKhông thực hiện/ tham gia\n\t\n\t\n\t\nBack\nEdit",
+    "tables": [
+      [
+        [
+          "Group",
+          "Sub-Group",
+          "Item",
+          "Member's Answer",
+          "Evidence",
+          "Assessor's Answer",
+          "Evidence"
+        ],
+        [
+          "Training (tài liệu, quy chuẩn và engineering process của dự án)",
+          "",
+          "Training (tài liệu, quy chuẩn và engineering process của dự án)",
+          "Không thực hiện",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Đào tạo level up cho developer level N-2",
+          "",
+          "Đào tạo level up cho developer level N-2",
+          "Chưa đào tạo",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Tham gia đào tạo/seminar với vai trò là người phụ trách chính (PIC)",
+          "",
+          "Tham gia các sự kiện công nghệ cấp công ty",
+          "Không thực hiện/ tham gia",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Tham gia các Seminar/ Webinar về công nghệ mới",
+          "Không thực hiện/ tham gia",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Là giảng viên đứng lớp các khóa đào tạo trong công ty",
+          "Chưa đào tạo",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Tham gia xây dựng process, xây dựng giáo trình training",
+          "",
+          "Xây dựng 1 bộ giáo trình cho đối tượng từ senior trở lên",
+          "Không thực hiện/ tham gia",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Xây dựng 1 bộ giáo trình cho đối tượng từ Intern/Fresher tới Middle",
+          "Không thực hiện/ tham gia",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Xây dựng 1 bộ quy trình",
+          "Không thực hiện/ tham gia",
+          "",
+          "",
+          ""
+        ]
+      ]
+    ]
+  },
+  {
+    "label": "1. Methodology",
+    "url": "https://ranking.ntq.solutions/appraisal/5930",
+    "title": "Appraisals Template | RANKING TOOLS",
+    "text": "DashboardMy AppraisalMy To-dos\nNguyễn Sỹ Hải\nhai.nguyen12@ntq-solution.com.vn\nDUG / DU11 / DG2\n\nI. Definition\n\nII. Project\n\nIII. Task Execution\n\n1. Proposal\n2. Specification\n3. Design\n4. Code\n5. Test\n6. Technical issue\n7. Setup Environment\n8. Other Tasks\n\nIV. Skill Proficiency\n\n1. Methodology\n2. Technology\n3. Soft Skill\n4. Cetification\n5. Year of Experiences\nV. Summary\nVI. Skill Gap Analysis\nVII. Assessment History\nIV. Skill Proficiency\n1. Methodology\nGroup\tSub-Group\tItem\tMember's Answer\tEvidence\tAssessor's Answer\tEvidence\n\nSoftware Design Methods\n\t\t\nDesign Methods (Object Oriented Design)\n\t\n3. Intermediate\n\t\n\t\n\t\n\n\nHigh Level Design (Architecture Design 1)\n\t\n2. Limited Experience\n\t\n\t\n\t\n\n\nHigh Level Design (Architecture Design 2)\n\t\n1. Fundamental awareness\n\t\n\t\n\t\n\n\nPatterns (Architecture Pattern 1)\n\t\n1. Fundamental awareness\n\t\n\t\n\t\n\n\nPatterns (Architecture Pattern 2)\n\t\n0. No knowledge\n\t\n\t\n\t\n\n\nPatterns (Design Pattern 1)\n\t\n0. No knowledge\n\t\n\t\n\t\n\n\nPatterns (Design Pattern 2)\n\t\n0. No knowledge\n\t\n\t\n\t\n\n\nPatterns (Design Pattern 3)\n\t\n0. No knowledge\n\t\n\t\n\t\n\n\nSecurity (Security fundamentals)\n\t\n3. Intermediate\n\t\n\t\n\t\n\n\nSecurity (Network, protocol)\n\t\n3. Intermediate\n\t\n\t\n\t\n\n\nSecurity (Application)\n\t\n3. Intermediate\n\t\n\t\n\t\n\n\nSecurity (DB)\n\t\n3. Intermediate\n\t\n\t\n\t\n\n\nObject oriented Development (Object oriented Analysis and Design process)\n\t\n2. Limited Experience\n\t\n\t\n\t\n\n\nObject oriented Development (UML basics)\n\t\n2. Limited Experience\n\t\n\t\n\t\n\n\nSoftware Development Methods\n\t\t\nSoftware Development Process (Software Development Process 1)\n\t\n3. Intermediate\n\t\n\t\n\t\n\n\nSoftware Development Process (Software Development Process 2)\n\t\n2. Limited Experience\n\t\n\t\n\t\n\n\nSoftware Programming Methods\n\t\t\nCoding\n\t\n3. Intermediate\n\t\n\t\n\t\n\n\nDebugging Methods\n\t\n3. Intermediate\n\t\n\t\n\t\n\n\nRefactoring methods (Code optimization Technique 1)\n\t\n3. Intermediate\n\t\n\t\n\t\n\n\nRefactoring methods (Build optimization Technique)\n\t\n2. Limited Experience\n\t\n\t\n\t\n\n\nOptimization methods (Platform optimization Technique)\n\t\n2. Limited Experience\n\t\n\t\n\t\n\n\nOptimization methods (Database Access optimization Techniques)\n\t\n2. Limited Experience\n\t\n\t\n\t\n\n\nSoftware Requirement Analysis\n\t\t\nRequirements Analysis (Software Requirement Specifications Development\n(Funtioncal Spec))\n\t\n3. Intermediate\n\t\n\t\n\t\n\n\nRequirements Analysis (Software Requirement Specifications Development\n(Non Funtioncal Spec))\n\t\n3. Intermediate\n\t\n\t\n\t\n\n\nEstimation (Work Breakdown Structure)\n\t\n2. Limited Experience\n\t\n\t\n\t\n\n\nEstimation (Estimation Methods)\n\t\n2. Limited Experience\n\t\n\t\n\t\n\n\nSoftware Quality Inspection\n\t\t\nTesting (Testing Techniques)\n\t\n3. Intermediate\n\t\n\t\n\t\n\n\nCoding (Unit Testing)\n\t\n3. Intermediate\n\t\n\t\n\t\n\n\nNon-functional Testing (Performance Testing)\n\t\n3. Intermediate\n\t\n\t\n\t\n\n\nNon-functional Testing (Security testing)\n\t\n2. Limited Experience\n\t\n\t\n\t\n\n\nAutomation testing\n\t\n3. Intermediate\n\t\n\t\n\t\nBack\nEdit",
+    "tables": [
+      [
+        [
+          "Group",
+          "Sub-Group",
+          "Item",
+          "Member's Answer",
+          "Evidence",
+          "Assessor's Answer",
+          "Evidence"
+        ],
+        [
+          "Software Design Methods",
+          "",
+          "Design Methods (Object Oriented Design)",
+          "3. Intermediate",
+          "",
+          "",
+          ""
+        ],
+        [
+          "High Level Design (Architecture Design 1)",
+          "2. Limited Experience",
+          "",
+          "",
+          ""
+        ],
+        [
+          "High Level Design (Architecture Design 2)",
+          "1. Fundamental awareness",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Patterns (Architecture Pattern 1)",
+          "1. Fundamental awareness",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Patterns (Architecture Pattern 2)",
+          "0. No knowledge",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Patterns (Design Pattern 1)",
+          "0. No knowledge",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Patterns (Design Pattern 2)",
+          "0. No knowledge",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Patterns (Design Pattern 3)",
+          "0. No knowledge",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Security (Security fundamentals)",
+          "3. Intermediate",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Security (Network, protocol)",
+          "3. Intermediate",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Security (Application)",
+          "3. Intermediate",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Security (DB)",
+          "3. Intermediate",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Object oriented Development (Object oriented Analysis and Design process)",
+          "2. Limited Experience",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Object oriented Development (UML basics)",
+          "2. Limited Experience",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Software Development Methods",
+          "",
+          "Software Development Process (Software Development Process 1)",
+          "3. Intermediate",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Software Development Process (Software Development Process 2)",
+          "2. Limited Experience",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Software Programming Methods",
+          "",
+          "Coding",
+          "3. Intermediate",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Debugging Methods",
+          "3. Intermediate",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Refactoring methods (Code optimization Technique 1)",
+          "3. Intermediate",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Refactoring methods (Build optimization Technique)",
+          "2. Limited Experience",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Optimization methods (Platform optimization Technique)",
+          "2. Limited Experience",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Optimization methods (Database Access optimization Techniques)",
+          "2. Limited Experience",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Software Requirement Analysis",
+          "",
+          "Requirements Analysis (Software Requirement Specifications Development\n(Funtioncal Spec))",
+          "3. Intermediate",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Requirements Analysis (Software Requirement Specifications Development\n(Non Funtioncal Spec))",
+          "3. Intermediate",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Estimation (Work Breakdown Structure)",
+          "2. Limited Experience",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Estimation (Estimation Methods)",
+          "2. Limited Experience",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Software Quality Inspection",
+          "",
+          "Testing (Testing Techniques)",
+          "3. Intermediate",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Coding (Unit Testing)",
+          "3. Intermediate",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Non-functional Testing (Performance Testing)",
+          "3. Intermediate",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Non-functional Testing (Security testing)",
+          "2. Limited Experience",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Automation testing",
+          "3. Intermediate",
+          "",
+          "",
+          ""
+        ]
+      ]
+    ]
+  },
+  {
+    "label": "2. Technology",
+    "url": "https://ranking.ntq.solutions/appraisal/5930",
+    "title": "Appraisals Template | RANKING TOOLS",
+    "text": "DashboardMy AppraisalMy To-dos\nNguyễn Sỹ Hải\nhai.nguyen12@ntq-solution.com.vn\nDUG / DU11 / DG2\n\nI. Definition\n\nII. Project\n\nIII. Task Execution\n\n1. Proposal\n2. Specification\n3. Design\n4. Code\n5. Test\n6. Technical issue\n7. Setup Environment\n8. Other Tasks\n\nIV. Skill Proficiency\n\n1. Methodology\n2. Technology\n3. Soft Skill\n4. Cetification\n5. Year of Experiences\nV. Summary\nVI. Skill Gap Analysis\nVII. Assessment History\nIV. Skill Proficiency\n2. Technology\nGroup\tSub-Group\tItem\tMember's Answer\tEvidence\tAssessor's Answer\tEvidence\n\nSoftware Technology\n\t\t\nDatabase Technology (Database Design)\n\t\n3. Intermediate\n\t\n\t\n\t\n\n\nDatabase Technology (Database Languages)\n\t\n3. Intermediate\n\t\n\t\n\t\n\n\nDatabase Technology (Database Administration)\n\t\n3. Intermediate\n\t\n\t\n\t\n\n\nLow Level Design (API Design)\n\t\n3. Intermediate\n\t\n\t\n\t\n\n\nProgramming Technology (Programming Languages)\n\t\n3. Intermediate\n\t\n\t\n\t\n\n\nProgramming Technology (Programming Framework)\n\t\n3. Intermediate\n\t\n\t\n\t\n\n\nFront-end Technology (Markup Languages (UI - HTML))\n\t\n2. Limited Experience\n\t\n\t\n\t\n\n\nFront-end Technology (UI Framework/Front-end Pattern)\n\t\n1. Fundamental awareness\n\t\n\t\n\t\n\n\nFront-end Technology (State management)\n\t\n1. Fundamental awareness\n\t\n\t\n\t\n\n\nFront-end Technology (CSS)\n\t\n2. Limited Experience\n\t\n\t\n\t\n\n\nFront-end Technology (Build tool)\n\t\n2. Limited Experience\n\t\n\t\n\t\n\n\nFront-end Technology (Testing)\n\t\n2. Limited Experience\n\t\n\t\n\t\n\n\nFront-end Technology (Performance Optimization)\n\t\n2. Limited Experience\n\t\n\t\n\t\n\n\nFront-end Technology (Web Accessibility)\n\t\n2. Limited Experience\n\t\n\t\n\t\n\n\nFront-end Technology (SEO)\n\t\n0. No knowledge\n\t\n\t\n\t\n\n\nFront-end Technology (Documentation)\n\t\n1. Fundamental awareness\n\t\n\t\n\t\n\n\nFront-end Technology (Debugging and DevTools)\n\t\n2. Limited Experience\n\t\n\t\n\t\n\n\nDevelopment Tools (Integrated Development Environment)\n\t\n3. Intermediate\n\t\n\t\n\t\n\n\nDeployment Tools (Deployment)\n\t\n2. Limited Experience\n\t\n\t\n\t\n\n\nDevelopment Tools (Configuration management tools)\n\t\n2. Limited Experience\n\t\n\t\n\t\n\n\nComputer Fundamentals (Data Structure)\n\t\n3. Intermediate\n\t\n\t\n\t\n\n\nComputer Fundamentals (Algorithm)\n\t\n3. Intermediate\n\t\n\t\n\t\n\n\nCloud Computing Technology (Cloud Foundation)\n\t\n3. Intermediate\n\t\n\t\n\t\n\n\nCloud Computing Technology (Cloud Designing and Developing)\n\t\n2. Limited Experience\n\t\n\t\n\t\n\n\nCloud Computing Technology (Cloud Deployment and Security)\n\t\n3. Intermediate\n\t\n\t\n\t\n\n\nCloud Computing Technology (Debugging Methods)\n\t\n2. Limited Experience\n\t\n\t\n\t\n\n\nOperating System (server)\n\t\n2. Limited Experience\n\t\n\t\n\t\n\n\nMiddleware\n\t\n2. Limited Experience\n\t\n\t\n\t\nBack\nEdit",
+    "tables": [
+      [
+        [
+          "Group",
+          "Sub-Group",
+          "Item",
+          "Member's Answer",
+          "Evidence",
+          "Assessor's Answer",
+          "Evidence"
+        ],
+        [
+          "Software Technology",
+          "",
+          "Database Technology (Database Design)",
+          "3. Intermediate",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Database Technology (Database Languages)",
+          "3. Intermediate",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Database Technology (Database Administration)",
+          "3. Intermediate",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Low Level Design (API Design)",
+          "3. Intermediate",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Programming Technology (Programming Languages)",
+          "3. Intermediate",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Programming Technology (Programming Framework)",
+          "3. Intermediate",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Front-end Technology (Markup Languages (UI - HTML))",
+          "2. Limited Experience",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Front-end Technology (UI Framework/Front-end Pattern)",
+          "1. Fundamental awareness",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Front-end Technology (State management)",
+          "1. Fundamental awareness",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Front-end Technology (CSS)",
+          "2. Limited Experience",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Front-end Technology (Build tool)",
+          "2. Limited Experience",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Front-end Technology (Testing)",
+          "2. Limited Experience",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Front-end Technology (Performance Optimization)",
+          "2. Limited Experience",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Front-end Technology (Web Accessibility)",
+          "2. Limited Experience",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Front-end Technology (SEO)",
+          "0. No knowledge",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Front-end Technology (Documentation)",
+          "1. Fundamental awareness",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Front-end Technology (Debugging and DevTools)",
+          "2. Limited Experience",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Development Tools (Integrated Development Environment)",
+          "3. Intermediate",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Deployment Tools (Deployment)",
+          "2. Limited Experience",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Development Tools (Configuration management tools)",
+          "2. Limited Experience",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Computer Fundamentals (Data Structure)",
+          "3. Intermediate",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Computer Fundamentals (Algorithm)",
+          "3. Intermediate",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Cloud Computing Technology (Cloud Foundation)",
+          "3. Intermediate",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Cloud Computing Technology (Cloud Designing and Developing)",
+          "2. Limited Experience",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Cloud Computing Technology (Cloud Deployment and Security)",
+          "3. Intermediate",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Cloud Computing Technology (Debugging Methods)",
+          "2. Limited Experience",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Operating System (server)",
+          "2. Limited Experience",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Middleware",
+          "2. Limited Experience",
+          "",
+          "",
+          ""
+        ]
+      ]
+    ]
+  },
+  {
+    "label": "3. Soft Skill",
+    "url": "https://ranking.ntq.solutions/appraisal/5930",
+    "title": "Appraisals Template | RANKING TOOLS",
+    "text": "DashboardMy AppraisalMy To-dos\nNguyễn Sỹ Hải\nhai.nguyen12@ntq-solution.com.vn\nDUG / DU11 / DG2\n\nI. Definition\n\nII. Project\n\nIII. Task Execution\n\n1. Proposal\n2. Specification\n3. Design\n4. Code\n5. Test\n6. Technical issue\n7. Setup Environment\n8. Other Tasks\n\nIV. Skill Proficiency\n\n1. Methodology\n2. Technology\n3. Soft Skill\n4. Cetification\n5. Year of Experiences\nV. Summary\nVI. Skill Gap Analysis\nVII. Assessment History\nIV. Skill Proficiency\n3. Soft Skill\nGroup\tSub-Group\tItem\tMember's Answer\tEvidence\tAssessor's Answer\tEvidence\n\nPersonal Skills\n\t\t\nLeadership\n\t\n1. Fundamental awareness\n\t\n\t\n\t\n\n\nCommunication (Effective communication)\n\t\n3. Intermediate\n\t\n\t\n\t\n\n\nManagement (Task & Time management)\n\t\n3. Intermediate\n\t\n\t\n\t\n\n\nProblem solving\n\t\n3. Intermediate\n\t\n\t\n\t\n\n\nTeamwork\n\t\n3. Intermediate\n\t\n\t\n\t\n\n\nDeveloping Other\n\t\n3. Intermediate\n\t\n\t\n\t\n\n\nLanguage Skill\n\t\t\nForeign Language (Reading, Writing)\n\t\n3. General Professional Proficiency\n\t\n\t\n\t\n\n\nForeign Language (Listening, Speaking)\n\t\n3. General Professional Proficiency\n\t\n\t\n\t\nBack\nEdit",
+    "tables": [
+      [
+        [
+          "Group",
+          "Sub-Group",
+          "Item",
+          "Member's Answer",
+          "Evidence",
+          "Assessor's Answer",
+          "Evidence"
+        ],
+        [
+          "Personal Skills",
+          "",
+          "Leadership",
+          "1. Fundamental awareness",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Communication (Effective communication)",
+          "3. Intermediate",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Management (Task & Time management)",
+          "3. Intermediate",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Problem solving",
+          "3. Intermediate",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Teamwork",
+          "3. Intermediate",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Developing Other",
+          "3. Intermediate",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Language Skill",
+          "",
+          "Foreign Language (Reading, Writing)",
+          "3. General Professional Proficiency",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Foreign Language (Listening, Speaking)",
+          "3. General Professional Proficiency",
+          "",
+          "",
+          ""
+        ]
+      ]
+    ]
+  },
+  {
+    "label": "4. Cetification",
+    "url": "https://ranking.ntq.solutions/appraisal/5930",
+    "title": "Appraisals Template | RANKING TOOLS",
+    "text": "DashboardMy AppraisalMy To-dos\nNguyễn Sỹ Hải\nhai.nguyen12@ntq-solution.com.vn\nDUG / DU11 / DG2\n\nI. Definition\n\nII. Project\n\nIII. Task Execution\n\n1. Proposal\n2. Specification\n3. Design\n4. Code\n5. Test\n6. Technical issue\n7. Setup Environment\n8. Other Tasks\n\nIV. Skill Proficiency\n\n1. Methodology\n2. Technology\n3. Soft Skill\n4. Cetification\n5. Year of Experiences\nV. Summary\nVI. Skill Gap Analysis\nVII. Assessment History\nIV. Skill Proficiency\n4. Cetification\nGroup\tSub-Group\tItem\tMember's Answer\tEvidence\tAssessor's Answer\tEvidence\n\nCetification\n\t\t\nCetification\n\t\nCó 1 chứng chỉ level 2\n\t\n\t\n\t\nBack\nEdit",
+    "tables": [
+      [
+        [
+          "Group",
+          "Sub-Group",
+          "Item",
+          "Member's Answer",
+          "Evidence",
+          "Assessor's Answer",
+          "Evidence"
+        ],
+        [
+          "Cetification",
+          "",
+          "Cetification",
+          "Có 1 chứng chỉ level 2",
+          "",
+          "",
+          ""
+        ]
+      ]
+    ]
+  },
+  {
+    "label": "5. Year of Experiences",
+    "url": "https://ranking.ntq.solutions/appraisal/5930",
+    "title": "Appraisals Template | RANKING TOOLS",
+    "text": "DashboardMy AppraisalMy To-dos\nNguyễn Sỹ Hải\nhai.nguyen12@ntq-solution.com.vn\nDUG / DU11 / DG2\n\nI. Definition\n\nII. Project\n\nIII. Task Execution\n\n1. Proposal\n2. Specification\n3. Design\n4. Code\n5. Test\n6. Technical issue\n7. Setup Environment\n8. Other Tasks\n\nIV. Skill Proficiency\n\n1. Methodology\n2. Technology\n3. Soft Skill\n4. Cetification\n5. Year of Experiences\nV. Summary\nVI. Skill Gap Analysis\nVII. Assessment History\nIV. Skill Proficiency\n5. Year of Experiences\nGroup\tSub-Group\tItem\tMember's Answer\tEvidence\tAssessor's Answer\tEvidence\n\nYear of Experiences\n\t\t\nYear of Experiences\n\t\n~1 yr (có từ 1 đến dưới 2 năm kinh nghiệm)\n\t\n\t\n\t\nBack\nEdit",
+    "tables": [
+      [
+        [
+          "Group",
+          "Sub-Group",
+          "Item",
+          "Member's Answer",
+          "Evidence",
+          "Assessor's Answer",
+          "Evidence"
+        ],
+        [
+          "Year of Experiences",
+          "",
+          "Year of Experiences",
+          "~1 yr (có từ 1 đến dưới 2 năm kinh nghiệm)",
+          "",
+          "",
+          ""
+        ]
+      ]
+    ]
+  },
+  {
+    "label": "V. Summary",
+    "url": "https://ranking.ntq.solutions/appraisal/5930",
+    "title": "Appraisals Template | RANKING TOOLS",
+    "text": "DashboardMy AppraisalMy To-dos\nNguyễn Sỹ Hải\nhai.nguyen12@ntq-solution.com.vn\nDUG / DU11 / DG2\n\nI. Definition\n\nII. Project\n\nIII. Task Execution\n\n1. Proposal\n2. Specification\n3. Design\n4. Code\n5. Test\n6. Technical issue\n7. Setup Environment\n8. Other Tasks\n\nIV. Skill Proficiency\n\n1. Methodology\n2. Technology\n3. Soft Skill\n4. Cetification\n5. Year of Experiences\nV. Summary\nVI. Skill Gap Analysis\nVII. Assessment History\nIV. Summary\n1. Overall Point\nCurrent career path: Developer\nBảng quy đổi Job Rank - Job Title của Developer:\nJob Rank\tMember Assessment\tAssessor Assessment\tApprover Assessment\nPoint\tRank\tPoint\tRank\tPoint\tRank\nDeveloper\t95.47\tSE03 (3.1)\t0.00\t\t0.00\t\nBack\nEdit",
+    "tables": [
+      [
+        [
+          "Job Rank",
+          "Member Assessment",
+          "Assessor Assessment",
+          "Approver Assessment"
+        ],
+        [
+          "Point",
+          "Rank",
+          "Point",
+          "Rank",
+          "Point",
+          "Rank"
+        ],
+        [
+          "Developer",
+          "95.47",
+          "SE03 (3.1)",
+          "0.00",
+          "",
+          "0.00",
+          ""
+        ]
+      ]
+    ]
+  },
+  {
+    "label": "VI. Skill Gap Analysis",
+    "url": "https://ranking.ntq.solutions/appraisal/5930",
+    "title": "Appraisals Template | RANKING TOOLS",
+    "text": "DashboardMy AppraisalMy To-dos\nNguyễn Sỹ Hải\nhai.nguyen12@ntq-solution.com.vn\nDUG / DU11 / DG2\n\nI. Definition\n\nII. Project\n\nIII. Task Execution\n\n1. Proposal\n2. Specification\n3. Design\n4. Code\n5. Test\n6. Technical issue\n7. Setup Environment\n8. Other Tasks\n\nIV. Skill Proficiency\n\n1. Methodology\n2. Technology\n3. Soft Skill\n4. Cetification\n5. Year of Experiences\nV. Summary\nVI. Skill Gap Analysis\nVII. Assessment History\nV. Skill Gap Analysis\nDeveloper\nRank: SE03 (3.1)\nSimulated Results\nCategory\tGroup\tSub-Group\tItem\tAchieved\t\nRequired for\nSE03 (3.1)\n\t\nGap with SE03 (3.1)\n\tNote\t\nCategory\n\t\nGroup\n\t\nSub-Group\n\t\nItem\n\t\nAchieved\n\t\nRequired for\nSE03 (3.1)\n\t\nGap with SE03 (3.1)\n\t\nNote\n\n\nSkill Proficiency\t\t\t\t\t\t\n\t\nBack\nEdit",
+    "tables": [
+      [
+        [
+          "Category",
+          "Group",
+          "Sub-Group",
+          "Item",
+          "Achieved",
+          "Required for\nSE03 (3.1)",
+          "Gap with SE03 (3.1)",
+          "Note",
+          ""
+        ]
+      ],
+      [
+        [
+          "Category",
+          "Group",
+          "Sub-Group",
+          "Item",
+          "Achieved",
+          "Required for\nSE03 (3.1)",
+          "Gap with SE03 (3.1)",
+          "Note"
+        ],
+        [
+          "Skill Proficiency",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    ]
+  },
+  {
+    "label": "VII. Assessment History",
+    "url": "https://ranking.ntq.solutions/appraisal/5930",
+    "title": "Appraisals Template | RANKING TOOLS",
+    "text": "DashboardMy AppraisalMy To-dos\nNguyễn Sỹ Hải\nhai.nguyen12@ntq-solution.com.vn\nDUG / DU11 / DG2\n\nI. Definition\n\nII. Project\n\nIII. Task Execution\n\n1. Proposal\n2. Specification\n3. Design\n4. Code\n5. Test\n6. Technical issue\n7. Setup Environment\n8. Other Tasks\n\nIV. Skill Proficiency\n\n1. Methodology\n2. Technology\n3. Soft Skill\n4. Cetification\n5. Year of Experiences\nV. Summary\nVI. Skill Gap Analysis\nVII. Assessment History\nVI. Assessment History\nTime\tUser\tStatus\tNote\n\nNo data\nBack\nEdit",
+    "tables": [
+      [
+        [
+          "Time",
+          "User",
+          "Status",
+          "Note"
+        ],
+        [
+          "No data"
+        ]
+      ]
+    ]
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "url": "https://api-dev-ranking.ntq.solutions/api/v1/summaries/5930/overall",
+  "method": "GET",
+  "status": 200,
+  "requestBody": null,
+  "data": [
+    {
+      "careerPath": "Developer",
+      "roleName": "Developer",
+      "contents": {
+        "SELF": {
+          "point": 95.47,
+          "rank": "SE03 (3.1)"
+        }
+      },
+      "uapId": null
+    }
+  ]
+}

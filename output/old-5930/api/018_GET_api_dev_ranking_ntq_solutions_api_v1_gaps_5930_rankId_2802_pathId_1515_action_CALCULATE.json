@@ -1,0 +1,304 @@
+{
+  "url": "https://api-dev-ranking.ntq.solutions/api/v1/gaps/5930?rankId=2802&pathId=1515&action=CALCULATE",
+  "method": "GET",
+  "status": 200,
+  "requestBody": null,
+  "data": [
+    {
+      "id": 1706,
+      "name": "Skill Proficiency",
+      "level": 0,
+      "achieved": null,
+      "requirement": null,
+      "gap": null,
+      "note": {
+        "type": null,
+        "total": null,
+        "required": null,
+        "params": null
+      },
+      "parentGroup": null,
+      "listChildGroup": [
+        {
+          "id": 1715,
+          "name": "Methodology",
+          "level": 1,
+          "achieved": null,
+          "requirement": null,
+          "gap": null,
+          "note": {
+            "type": null,
+            "total": null,
+            "required": null,
+            "params": null
+          },
+          "parentGroup": 1706,
+          "listChildGroup": [
+            {
+              "id": 1724,
+              "name": "Software Design Methods",
+              "level": 2,
+              "achieved": null,
+              "requirement": null,
+              "gap": null,
+              "note": {
+                "type": null,
+                "total": null,
+                "required": null,
+                "params": null
+              },
+              "parentGroup": 1715,
+              "listChildGroup": [],
+              "itemGapContents": [
+                {
+                  "id": 2111,
+                  "name": "Patterns (Design Pattern 1)",
+                  "achieved": 0,
+                  "requirement": 1,
+                  "gap": 1,
+                  "simulatePoint": null,
+                  "answerSimulateId": null,
+                  "required": true
+                },
+                {
+                  "id": 2112,
+                  "name": "Patterns (Design Pattern 2)",
+                  "achieved": 0,
+                  "requirement": 1,
+                  "gap": 1,
+                  "simulatePoint": null,
+                  "answerSimulateId": null,
+                  "required": true
+                },
+                {
+                  "id": 2113,
+                  "name": "Patterns (Design Pattern 3)",
+                  "achieved": 0,
+                  "requirement": 1,
+                  "gap": 1,
+                  "simulatePoint": null,
+                  "answerSimulateId": null,
+                  "required": true
+                }
+              ]
+            }
+          ],
+          "itemGapContents": []
+        },
+        {
+          "id": 1716,
+          "name": "Technology",
+          "level": 1,
+          "achieved": null,
+          "requirement": null,
+          "gap": null,
+          "note": {
+            "type": null,
+            "total": null,
+            "required": null,
+            "params": null
+          },
+          "parentGroup": 1706,
+          "listChildGroup": [
+            {
+              "id": 1729,
+              "name": "Software Technology",
+              "level": 2,
+              "achieved": null,
+              "requirement": null,
+              "gap": null,
+              "note": {
+                "type": null,
+                "total": null,
+                "required": null,
+                "params": null
+              },
+              "parentGroup": 1716,
+              "listChildGroup": [],
+              "itemGapContents": [
+                {
+                  "id": 2143,
+                  "name": "Front-end Technology (Markup Languages (UI - HTML))",
+                  "achieved": 2,
+                  "requirement": 3,
+                  "gap": 1,
+                  "simulatePoint": null,
+                  "answerSimulateId": null,
+                  "required": true
+                },
+                {
+                  "id": 2144,
+                  "name": "Front-end Technology (UI Framework/Front-end Pattern)",
+                  "achieved": 1,
+                  "requirement": 3,
+                  "gap": 2,
+                  "simulatePoint": null,
+                  "answerSimulateId": null,
+                  "required": true
+                },
+                {
+                  "id": 2145,
+                  "name": "Front-end Technology (State management)",
+                  "achieved": 1,
+                  "requirement": 3,
+                  "gap": 2,
+                  "simulatePoint": null,
+                  "answerSimulateId": null,
+                  "required": true
+                },
+                {
+                  "id": 2146,
+                  "name": "Front-end Technology (CSS)",
+                  "achieved": 2,
+                  "requirement": 3,
+                  "gap": 1,
+                  "simulatePoint": null,
+                  "answerSimulateId": null,
+                  "required": true
+                },
+                {
+                  "id": 2147,
+                  "name": "Front-end Technology (Build tool)",
+                  "achieved": 2,
+                  "requirement": 3,
+                  "gap": 1,
+                  "simulatePoint": null,
+                  "answerSimulateId": null,
+                  "required": true
+                },
+                {
+                  "id": 2148,
+                  "name": "Front-end Technology (Testing)",
+                  "achieved": 2,
+                  "requirement": 3,
+                  "gap": 1,
+                  "simulatePoint": null,
+                  "answerSimulateId": null,
+                  "required": true
+                },
+                {
+                  "id": 2149,
+                  "name": "Front-end Technology (Performance Optimization)",
+                  "achieved": 2,
+                  "requirement": 3,
+                  "gap": 1,
+                  "simulatePoint": null,
+                  "answerSimulateId": null,
+                  "required": true
+                },
+                {
+                  "id": 2150,
+                  "name": "Front-end Technology (Web Accessibility)",
+                  "achieved": 2,
+                  "requirement": 3,
+                  "gap": 1,
+                  "simulatePoint": null,
+                  "answerSimulateId": null,
+                  "required": true
+                },
+                {
+                  "id": 2151,
+                  "name": "Front-end Technology (SEO)",
+                  "achieved": 0,
+                  "requirement": 3,
+                  "gap": 3,
+                  "simulatePoint": null,
+                  "answerSimulateId": null,
+                  "required": true
+                },
+                {
+                  "id": 2152,
+                  "name": "Front-end Technology (Documentation)",
+                  "achieved": 1,
+                  "requirement": 3,
+                  "gap": 2,
+                  "simulatePoint": null,
+                  "answerSimulateId": null,
+                  "required": true
+                },
+                {
+                  "id": 2153,
+                  "name": "Front-end Technology (Debugging and DevTools)",
+                  "achieved": 2,
+                  "requirement": 3,
+                  "gap": 1,
+                  "simulatePoint": null,
+                  "answerSimulateId": null,
+                  "required": true
+                },
+                {
+                  "id": 2155,
+                  "name": "Deployment Tools (Deployment)",
+                  "achieved": 2,
+                  "requirement": 3,
+                  "gap": 1,
+                  "simulatePoint": null,
+                  "answerSimulateId": null,
+                  "required": true
+                },
+                {
+                  "id": 2156,
+                  "name": "Development Tools (Configuration management tools)",
+                  "achieved": 2,
+                  "requirement": 3,
+                  "gap": 1,
+                  "simulatePoint": null,
+                  "answerSimulateId": null,
+                  "required": true
+                }
+              ]
+            }
+          ],
+          "itemGapContents": []
+        },
+        {
+          "id": 1719,
+          "name": "Year of Experiences",
+          "level": 1,
+          "achieved": null,
+          "requirement": null,
+          "gap": null,
+          "note": {
+            "type": null,
+            "total": null,
+            "required": null,
+            "params": null
+          },
+          "parentGroup": 1706,
+          "listChildGroup": [
+            {
+              "id": 1733,
+              "name": "Year of Experiences",
+              "level": 2,
+              "achieved": null,
+              "requirement": null,
+              "gap": null,
+              "note": {
+                "type": null,
+                "total": null,
+                "required": null,
+                "params": null
+              },
+              "parentGroup": 1719,
+              "listChildGroup": [],
+              "itemGapContents": [
+                {
+                  "id": 2174,
+                  "name": "Year of Experiences",
+                  "achieved": 1,
+                  "requirement": 2,
+                  "gap": 1,
+                  "simulatePoint": null,
+                  "answerSimulateId": null,
+                  "required": true
+                }
+              ]
+            }
+          ],
+          "itemGapContents": []
+        }
+      ],
+      "itemGapContents": []
+    }
+  ]
+}

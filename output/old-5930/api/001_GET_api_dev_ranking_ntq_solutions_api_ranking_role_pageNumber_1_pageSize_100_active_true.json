@@ -1,0 +1,89 @@
+{
+  "url": "https://api-dev-ranking.ntq.solutions/api/ranking-role?pageNumber=1&pageSize=100&active=true",
+  "method": "GET",
+  "status": 200,
+  "requestBody": null,
+  "data": {
+    "content": [
+      {
+        "id": 5,
+        "name": "BA",
+        "value": "BA",
+        "isActive": true
+      },
+      {
+        "id": 9,
+        "name": "BrSE (NJP)",
+        "value": "BRSE (NJP)2772",
+        "isActive": true
+      },
+      {
+        "id": 7,
+        "name": "BrSE (nontech)",
+        "value": "BRSE1492",
+        "isActive": true
+      },
+      {
+        "id": 8,
+        "name": "BrSE (Tech)",
+        "value": "BRSE4597",
+        "isActive": true
+      },
+      {
+        "id": 4,
+        "name": "Comtor",
+        "value": "COMTOR",
+        "isActive": true
+      },
+      {
+        "id": 1,
+        "name": "Developer",
+        "value": "DEV",
+        "isActive": true
+      },
+      {
+        "id": 2,
+        "name": "PM",
+        "value": "PM",
+        "isActive": true
+      },
+      {
+        "id": 6,
+        "name": "QA",
+        "value": "QA",
+        "isActive": true
+      },
+      {
+        "id": 3,
+        "name": "Tester",
+        "value": "TESTER",
+        "isActive": true
+      }
+    ],
+    "pageable": {
+      "sort": {
+        "sorted": false,
+        "unsorted": true,
+        "empty": true
+      },
+      "offset": 0,
+      "pageNumber": 0,
+      "pageSize": 100,
+      "paged": true,
+      "unpaged": false
+    },
+    "totalElements": 9,
+    "totalPages": 1,
+    "last": true,
+    "size": 100,
+    "number": 0,
+    "sort": {
+      "sorted": false,
+      "unsorted": true,
+      "empty": true
+    },
+    "first": true,
+    "numberOfElements": 9,
+    "empty": false
+  }
+}

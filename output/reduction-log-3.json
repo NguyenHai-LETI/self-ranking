@@ -1,0 +1,18 @@
+{
+ "log": [
+  {
+   "step": "ban dau",
+   "point": 74.11,
+   "rank": "SE03 (3.1)"
+  },
+  {
+   "step": "8. Thực hiện code chức năng L3 -> L2",
+   "point": 70.66,
+   "rank": "SE02 (2.2)"
+  }
+ ],
+ "writes": [
+  "POST {\"itemId\":2082,\"note\":\"Tích hợp hệ thống thanh toán Fincode vào dự án Wakeatte\",\"type\":\"SELF\",\"answerSelectionId\":1867}",
+  "  -> 200"
+ ]
+}

@@ -1,0 +1,493 @@
+{
+  "url": "https://api-dev-ranking.ntq.solutions/api/v1/answer-types/user-period/5930",
+  "method": "GET",
+  "status": 200,
+  "requestBody": null,
+  "data": [
+    {
+      "id": 1566,
+      "name": "Project size",
+      "answerSelections": [
+        {
+          "id": 1857,
+          "name": "0.0",
+          "point": 0,
+          "description": "Chưa thực hiện",
+          "detail": null
+        },
+        {
+          "id": 1858,
+          "name": "A",
+          "point": 8,
+          "description": "5. Dự án/ Function 250MM trở lên",
+          "detail": null
+        },
+        {
+          "id": 1859,
+          "name": "B",
+          "point": 5,
+          "description": "4. Dự án/ Function 150MM trở lên",
+          "detail": null
+        },
+        {
+          "id": 1860,
+          "name": "C",
+          "point": 3,
+          "description": "3. Dự án/ Function 50MM trở lên",
+          "detail": null
+        },
+        {
+          "id": 1861,
+          "name": "D",
+          "point": 2,
+          "description": "2. Dự án/ Function 20MM trở lên",
+          "detail": null
+        },
+        {
+          "id": 1862,
+          "name": "E",
+          "point": 1,
+          "description": "1. Dự án/ Function 5MM trở lên",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "id": 1567,
+      "name": "Yes/No",
+      "answerSelections": [
+        {
+          "id": 1863,
+          "name": "1.0",
+          "point": 1,
+          "description": "Có thực hiện",
+          "detail": null
+        },
+        {
+          "id": 1864,
+          "name": "0.0",
+          "point": 0,
+          "description": "Không thực hiện",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "id": 1568,
+      "name": "Task level",
+      "answerSelections": [
+        {
+          "id": 1865,
+          "name": "No",
+          "point": 0,
+          "description": "0. Chưa thực hiện",
+          "detail": null
+        },
+        {
+          "id": 1866,
+          "name": "L1",
+          "point": 1,
+          "description": "L1. CRUD (Tạo, Đọc, Cập nhật, Xóa)",
+          "detail": "Thực hiện các công việc liên quan đến các hoạt động cơ bản của việc tạo, đọc, cập nhật và xóa dữ liệu. Điều này thường bao gồm việc xây dựng một giao diện người dùng cơ bản để thực hiện các thao tác này.\n e.g: website giới thiệu sản phẩm, task lvl hiển thị danh sách tiêu đề sản phẩm dạng bảng trên website, front-end: call api trả về danh sách sản phẩm, backend: viết api query danh sách sản phẩm từ database và trả về, viết unit test cho phần code này."
+        },
+        {
+          "id": 1867,
+          "name": "L2",
+          "point": 2,
+          "description": "L2. Các Task liên kết với nhau",
+          "detail": "Các công việc ở cấp độ này có mối quan hệ chặt chẽ hơn, chẳng hạn như kết hợp dữ liệu từ nhiều nguồn, thiết lập mối quan hệ giữa các đối tượng và thực hiện các tương tác phức tạp hơn giữa chúng.\n e.g: task lvl2 từ danh sách tên sản phẩm, tạo link để có thể popup ra màn hình edit/update/approve sản phẩm, viết tính năng trên màn hình detail sản phẩm này (update, approval)"
+        },
+        {
+          "id": 1868,
+          "name": "L3",
+          "point": 3,
+          "description": "L3. Quy trình kinh doanh/Mô-đun",
+          "detail": "Thực hiện các công việc tích hợp các quy trình kinh doanh phức tạp hơn vào hệ thống, thường thông qua quản lý quy trình công việc và quản lý trạng thái.\n e.g: task lvl3, viết module quản lý sản phẩm, tương tác giữa nhân viên đăng tin sản phẩm, bộ phận sales kiểm tra thông tin, nhận sét, chuyển trạng thái để delivery manager duyệt đăng sản phẩm với giá, các chương trình khuyến mãi đi kèm sản phẩm,..."
+        },
+        {
+          "id": 1869,
+          "name": "L4",
+          "point": 5,
+          "description": "L4. Tích hợp hệ thống",
+          "detail": "Thực hiện liên kết hệ thống với nhiều hệ thống khác, cả bên ngoài hoặc bên trong tổ chức. Điều này liên quan đến việc tích hợp dữ liệu và giao tiếp thông qua các API và giao thức khác nhau.\n e.g: task lvl4, tích hợp với cổng thanh toán bên ngoài, như google pay, gatepay, visas.... để thực hiện thanh toán order sản phẩm. Cần viết và tích hợp thuật toán xác thực chữ ký điện tử cho mỗi giao dịch thanh toán (RSA, ..), tuân thủ các security compliance khi viết tích hợp thanh toán như PCI DSS."
+        },
+        {
+          "id": 1870,
+          "name": "L5",
+          "point": 8,
+          "description": "L5. Tối ưu hóa hiệu suất",
+          "detail": "Thực hiện tối ưu hóa hiệu suất của hệ thống. Điều này có thể bao gồm tối ưu hóa cơ sở dữ liệu, tăng tốc ứng dụng và quản lý tải.\n e.g: task lvl5, hệ thống phục vụ cho 1tr khách hàng, peak time 400.000 CCU trong mùa cao điểm black-friday năm trước. Hệ thống gặp vấn đề về tải và hiệu suất. Nhiệm vụ đặt ra là tối ưu hiệu xuất của cả hệ thống nhằm đáp ứng nhu cầu mua sắm trong năm nay, dự đoán peak sẽ chừng 600.000 CCU với lượng transactions cần giao tiếp với các hệ thống payments ngoài cao gấp 20 lần so với trung bình."
+        },
+        {
+          "id": 1871,
+          "name": "L6",
+          "point": 13,
+          "description": "L6. Tự động hóa và Trí tuệ nhân tạo (AI)",
+          "detail": "Cấp độ cao nhất liên quan đến việc sử dụng tự động hóa và trí tuệ nhân tạo để cải thiện quy trình và đưa ra quyết định thông minh. Điều này có thể bao gồm tự động hóa quy trình kinh doanh, dự đoán và phân tích dữ liệu bằng AI.\n e.g: task lvl6, với dữ liệu 3 năm trước, cần dự đoán được nhu cầu mua sắm và chuẩn bị trước các mặt hàng cho mùa mua sắm black-friday trong năm nay. Với phương châm tối ưu profit, phục vụ nhu cầu khách hàng tối đa, và tối ưu quy trình delivery các order được đặt trong SLA tối đa 10 ngày (theo số liệu năm ngoái, lượng order tăng gấp 20 lần so với trung bình)."
+        }
+      ]
+    },
+    {
+      "id": 1569,
+      "name": "Task Level (cắt giao diện)",
+      "answerSelections": [
+        {
+          "id": 1872,
+          "name": "0.0",
+          "point": 0,
+          "description": "0. Chưa thực hiện",
+          "detail": null
+        },
+        {
+          "id": 1873,
+          "name": "L1",
+          "point": 1,
+          "description": "L1. CRUD (Tạo, Đọc, Cập nhật, Xóa)",
+          "detail": "Cut cơ bản, dùng photoshop vạch các slides và export nó ra html/css/image/..."
+        },
+        {
+          "id": 1874,
+          "name": "L2",
+          "point": 2,
+          "description": "L2. Các Task liên kết với nhau",
+          "detail": "Có thể tái sử dụng: cái này hiểu là nếu cut từ file mockup, file draw design,... nó có các background, các line có thể định nghĩa bằng css. Thì với mức này, DEV đã biết quy hoạch hóa thành các component để tái tận dụng và giảm static resource khi chuyển đổi từ UI design -> html/css code"
+        },
+        {
+          "id": 1875,
+          "name": "L3",
+          "point": 3,
+          "description": "L3. Quy trình kinh doanh/Mô-đun",
+          "detail": "Áp dụng pattern, chuyên biệt cho pattern: MVP, MVVM, Atomic Design,... mức cao hơn. Khi bạn làm mức này, thì việc tăng trải nghiệm người dùng. Tái tận dụng, sử dụng linh hoạt, và gần như tái tổ hợp cấu trúc code cho phần static resource của dự án (front-end resources). Và lúc đó, các bạn junior, middle chỉ việc dùng"
+        },
+        {
+          "id": 1876,
+          "name": "L4",
+          "point": 5,
+          "description": "L4. Tích hợp hệ thống",
+          "detail": "Tối ưu hiệu suất: giữa một hình là một cái table, nhiều người dùng luôn table, nhiều người dùng div, ul, li, lo (danh sách) kết hợp với css/js, hay front-end framework để chuyển đổi. Tăng tốc độ Xử lý, mượt mà hơn, trải nghiệm tốt hơn. Nó lại là một đẳng cấp khác"
+        }
+      ]
+    },
+    {
+      "id": 1570,
+      "name": "Đào tạo cấp dưới",
+      "answerSelections": [
+        {
+          "id": 1877,
+          "name": "0.0",
+          "point": 0,
+          "description": "Chưa đào tạo",
+          "detail": null
+        },
+        {
+          "id": 1878,
+          "name": "A",
+          "point": 8,
+          "description": "Đào tạo Solution Architect",
+          "detail": null
+        },
+        {
+          "id": 1879,
+          "name": "B",
+          "point": 5,
+          "description": "Đào tạo cho Software Architect",
+          "detail": null
+        },
+        {
+          "id": 1880,
+          "name": "C",
+          "point": 3,
+          "description": "Đào tạo cho Senior",
+          "detail": null
+        },
+        {
+          "id": 1881,
+          "name": "D",
+          "point": 2,
+          "description": "Đào tạo Junior, Middle",
+          "detail": null
+        },
+        {
+          "id": 1882,
+          "name": "E",
+          "point": 1,
+          "description": "Đối tượng Đào tạo fresher",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "id": 1571,
+      "name": "Đào tạo dev",
+      "answerSelections": [
+        {
+          "id": 1883,
+          "name": "0.0",
+          "point": 0,
+          "description": "Chưa đào tạo",
+          "detail": null
+        },
+        {
+          "id": 1884,
+          "name": "A",
+          "point": 8,
+          "description": "Đào tạo 2 DEV05 lên DEV06",
+          "detail": null
+        },
+        {
+          "id": 1885,
+          "name": "B",
+          "point": 5,
+          "description": "Đào tạo 2 DEV04 lên DEV05",
+          "detail": null
+        },
+        {
+          "id": 1886,
+          "name": "C",
+          "point": 3,
+          "description": "Đào tạo 2 DEV03 lên DEV04",
+          "detail": null
+        },
+        {
+          "id": 1887,
+          "name": "D",
+          "point": 2,
+          "description": "Đào tạo 2 DEV02 lên DEV03",
+          "detail": null
+        },
+        {
+          "id": 1888,
+          "name": "E",
+          "point": 1,
+          "description": "Đào tạo 2 DEV01 lên DEV02",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "id": 1572,
+      "name": "Skill level",
+      "answerSelections": [
+        {
+          "id": 1889,
+          "name": "0.0",
+          "point": 0,
+          "description": "0. No knowledge",
+          "detail": "Không có kiến thức"
+        },
+        {
+          "id": 1890,
+          "name": "1.0",
+          "point": 1,
+          "description": "1. Fundamental awareness",
+          "detail": "Có kiến thức chung hoặc một số hiểu biết về phương pháp kỹ thuật cơ bản và các khái niệm lý thuyết."
+        },
+        {
+          "id": 1891,
+          "name": "2.0",
+          "point": 2,
+          "description": "2. Limited Experience",
+          "detail": "Có đủ kiến thức hiểu biết để có thể thảo luận về các thuật ngữ, khái niệm, nguyên tắc và các vấn đề liên quan.\n Thực hiện các công việc đơn giản & cần hỗ trợ trong quá trình thực hiện."
+        },
+        {
+          "id": 1892,
+          "name": "3.0",
+          "point": 3,
+          "description": "3. Intermediate",
+          "detail": "Có đủ kiến thức để có thể thảo luận về cách áp dụng và tác động của những thay đổi đối với các quy trình, chính sách trong từng lĩnh vực.\n \n Hoặc: Có chứng chỉ chuyên môn Fundametal hoặc tương đương (theo danh sách chứng chỉ công ty đã define)."
+        },
+        {
+          "id": 1893,
+          "name": "4.0",
+          "point": 5,
+          "description": "4. Advanced",
+          "detail": "- Có đủ kiến thức để cung cấp các ý tưởng và quan điểm thực tế có liên quan về cải tiến quy trình để dễ dàng áp dụng trong thực tế.\n - Được công nhận trong tổ chức là \"chuyên gia trả lời/một người để hỏi\" khi những câu hỏi khó phát sinh liên quan đến kỹ năng này.\n \n Hoặc: Có chứng chỉ chuyên môn Associate hoặc level tương đương (theo danh sách chứng chỉ công ty đã define)\n - Có khả năng thực hiện thành công các công việc trong phạm vi năng lực.\n - Thực hiện công việc độc lập mà không cần có sự giúp đỡ quá nhiều.\n - Có khả năng thực hiện công việc trong một số trường hợp khó khăn."
+        },
+        {
+          "id": 1894,
+          "name": "5.0",
+          "point": 8,
+          "description": "5. Expert",
+          "detail": "Được biết đến như một chuyên gia trong lĩnh vực này.\n - Có thể lập sơ đồ hoặc giải thích quy trình, các vấn đề liên quan một cách đầy đủ, chi tiết trong các cuộc thảo luận/thuyết trình để tăng cường sự hiểu biết giữa các thành viên.\n \n  hoặc: Có chứng chỉ chuyên môn Profressional hoặc level tương đương (theo danh sách chứng chỉ công ty đã define)\n - đã thể hiện sự xuất sắc trong việc áp dụng năng lực này trên nhiều dự án hoặc trong tổ chức.\n - Có khả năng áp dụng năng lực trong các trường hợp khó khăn đáng kể.\n - Có thể cung cấp hướng dẫn, khắc phục sự cố và trả lời các câu hỏi liên quan đến lĩnh vực chuyên môn mà các kỹ năng Được sử dụng."
+        }
+      ]
+    },
+    {
+      "id": 1573,
+      "name": "Certification",
+      "answerSelections": [
+        {
+          "id": 1895,
+          "name": "0.0",
+          "point": 0,
+          "description": "Chưa có chứng chỉ",
+          "detail": null
+        },
+        {
+          "id": 1896,
+          "name": "1.0",
+          "point": 1,
+          "description": "Có 1 chứng chỉ level 1",
+          "detail": null
+        },
+        {
+          "id": 1897,
+          "name": "2.0",
+          "point": 2,
+          "description": "Có 1 chứng chỉ level 2",
+          "detail": null
+        },
+        {
+          "id": 1898,
+          "name": "3.0",
+          "point": 5,
+          "description": "Có từ 2 chứng chỉ level 2 hoặc 1 chứng chỉ level 3",
+          "detail": null
+        },
+        {
+          "id": 1899,
+          "name": "4.0",
+          "point": 8,
+          "description": "Có từ 2 chứng chỉ level 3 hoặc 1 chứng chỉ level 4",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "id": 1574,
+      "name": "Language Proficiency",
+      "answerSelections": [
+        {
+          "id": 1900,
+          "name": "0.0",
+          "point": 0,
+          "description": "0. No Practical Proficiency",
+          "detail": "Không giao tiếp được"
+        },
+        {
+          "id": 1901,
+          "name": "1.0",
+          "point": 1,
+          "description": "1. Elementary Proficiency",
+          "detail": "Có thể giao tiếp cơ bản thuộc chủ đề quen thuộc như giới thiệu bản thân, giới thiệu về gia đình, công việc.\nTương đương chứng chỉ: N5/ Topik 1-2/ Toeic <250/ IELTS <3.5"
+        },
+        {
+          "id": 1902,
+          "name": "2.0",
+          "point": 2,
+          "description": "2. Limited working proficiency",
+          "detail": "Có thể giao tiếp các chủ đề khác nhau tuy nhiên trao đổi, thảo luận trong công việc còn hạn chế.\nTương đương chứng chỉ: N4/ Topik 3/ Toeic 255 - 400/ IELTS 3.5 - 5.0"
+        },
+        {
+          "id": 1903,
+          "name": "3.0",
+          "point": 3,
+          "description": "3. General Professional Proficiency",
+          "detail": "Có thể dễ dàng thảo luận về một loạt các chủ đề và gần như hoàn toàn hiểu những gì người khác đang trao đổi, thảo luận.\nTương đương chứng chỉ: N3/ Topik 4/ Toeic 405 - 600/ IELTS 5.5 - 6.5"
+        },
+        {
+          "id": 1904,
+          "name": "4.0",
+          "point": 5,
+          "description": "4. Full Professional Proficiency",
+          "detail": "Có thể tham gia vào tất cả các cuộc hội thoại một cách dễ dàng.\nTương đương chứng chỉ: N2/ Topik 5/ Toeic 605 - 900/ IELTS 7.0 - 8.5"
+        },
+        {
+          "id": 1905,
+          "name": "5.0",
+          "point": 8,
+          "description": "5. Native or Bilingual Proficiency",
+          "detail": "Có thể sử dụng ngôn ngữ như người bản xứ.\nTương đương chứng chỉ: N1/ Topik 6/ Toeic >900/ IELTS >=9.0"
+        }
+      ]
+    },
+    {
+      "id": 1575,
+      "name": "Years of experience",
+      "answerSelections": [
+        {
+          "id": 1906,
+          "name": "0.0",
+          "point": 0,
+          "description": "Chưa có kinh nghiệm",
+          "detail": null
+        },
+        {
+          "id": 1907,
+          "name": "1.0",
+          "point": 1,
+          "description": "~1 yr (có từ 1 đến dưới 2 năm kinh nghiệm)",
+          "detail": null
+        },
+        {
+          "id": 1908,
+          "name": "2.0",
+          "point": 2,
+          "description": "2-3 yrs (có từ 2 đến dưới 4 năm kinh nghiệm)",
+          "detail": null
+        },
+        {
+          "id": 1909,
+          "name": "3.0",
+          "point": 3,
+          "description": "4-6 yrs (có từ 4 đến dưới 7 năm kinh nghiệm)",
+          "detail": null
+        },
+        {
+          "id": 1910,
+          "name": "4.0",
+          "point": 5,
+          "description": "7-8 yrs (có từ 7 đến dưới 8 năm kinh nghiệm)",
+          "detail": null
+        },
+        {
+          "id": 1911,
+          "name": "5.0",
+          "point": 8,
+          "description": "8+ (Có từ 8 năm kinh nghiệm trở lên)",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "id": 1576,
+      "name": "Cống hiến (5)",
+      "answerSelections": [
+        {
+          "id": 1912,
+          "name": "1.0",
+          "point": 5,
+          "description": "Có thực hiện/ tham gia",
+          "detail": null
+        },
+        {
+          "id": 1913,
+          "name": "0.0",
+          "point": 0,
+          "description": "Không thực hiện/ tham gia",
+          "detail": null
+        }
+      ]
+    },
+    {
+      "id": 1577,
+      "name": "Cống hiến (2)",
+      "answerSelections": [
+        {
+          "id": 1914,
+          "name": "1.0",
+          "point": 2,
+          "description": "Có thực hiện/ tham gia",
+          "detail": null
+        },
+        {
+          "id": 1915,
+          "name": "0.0",
+          "point": 0,
+          "description": "Không thực hiện/ tham gia",
+          "detail": null
+        }
+      ]
+    }
+  ]
+}

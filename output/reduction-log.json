@@ -1,0 +1,58 @@
+{
+ "log": [
+  {
+   "step": "ban dau",
+   "point": 95.47,
+   "rank": "SE03 (3.1)"
+  },
+  {
+   "step": "1. Fix bug khó -> 0",
+   "point": 87.6,
+   "rank": "SE03 (3.1)"
+  },
+  {
+   "step": "2. Tối ưu performance L2 -> L1",
+   "point": 84.97,
+   "rank": "SE03 (3.1)"
+  },
+  {
+   "step": "3. Automation test L3 -> L2",
+   "point": 84.3,
+   "rank": "SE03 (3.1)"
+  },
+  {
+   "step": "4. Technology/Methodology 3 -> 2 (mục ít bằng chứng)",
+   "point": 82.18,
+   "rank": "SE03 (3.1)"
+  },
+  {
+   "step": "5. Soft Skill: Developing Other 3 -> 2",
+   "point": 81.88,
+   "rank": "SE03 (3.1)"
+  }
+ ],
+ "writes": [
+  "POST {\"itemId\":2092,\"note\":\"Tối ưu performance của các task thống kê trong dự án Wakeatte\",\"type\":\"SELF\",\"answerSelectionId\":1865}",
+  "  -> 200",
+  "POST {\"itemId\":2091,\"note\":\"Tối ưu performance của các task thống kê trong dự án Wakeatte\",\"type\":\"SELF\",\"answerSelectionId\":1866}",
+  "  -> 200",
+  "POST {\"itemId\":2090,\"note\":\"Thực hiện test playwright-E2E cho dự án KIT_VersionUp Admin và Front\",\"type\":\"SELF\",\"answerSelectionId\":1867}",
+  "  -> 200",
+  "POST {\"itemId\":2115,\"note\":\"N/A\",\"type\":\"SELF\",\"answerSelectionId\":1891}",
+  "  -> 200",
+  "POST {\"itemId\":2117,\"note\":\"N/A\",\"type\":\"SELF\",\"answerSelectionId\":1891}",
+  "  -> 200",
+  "POST {\"itemId\":2159,\"note\":\"N/A\",\"type\":\"SELF\",\"answerSelectionId\":1891}",
+  "  -> 200",
+  "POST {\"itemId\":2161,\"note\":\"N/A\",\"type\":\"SELF\",\"answerSelectionId\":1891}",
+  "  -> 200",
+  "POST {\"itemId\":2157,\"note\":\"N/A\",\"type\":\"SELF\",\"answerSelectionId\":1891}",
+  "  -> 200",
+  "POST {\"itemId\":2158,\"note\":\"N/A\",\"type\":\"SELF\",\"answerSelectionId\":1891}",
+  "  -> 200",
+  "POST {\"itemId\":2139,\"note\":\"N/A\",\"type\":\"SELF\",\"answerSelectionId\":1891}",
+  "  -> 200",
+  "POST {\"itemId\":2170,\"note\":\"N/A\",\"type\":\"SELF\",\"answerSelectionId\":1891}",
+  "  -> 200"
+ ]
+}

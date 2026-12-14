@@ -1,0 +1,665 @@
+{
+ "type": "SELF",
+ "contents": [
+  {
+   "itemId": 2065,
+   "answerTypeId": 1566,
+   "answerSelectionId": 1857,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2066,
+   "answerTypeId": 1566,
+   "answerSelectionId": 1857,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2067,
+   "answerTypeId": 1566,
+   "answerSelectionId": 1857,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2068,
+   "answerTypeId": 1566,
+   "answerSelectionId": 1857,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2069,
+   "answerTypeId": 1566,
+   "answerSelectionId": 1857,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2070,
+   "answerTypeId": 1566,
+   "answerSelectionId": 1857,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2071,
+   "answerTypeId": 1566,
+   "answerSelectionId": 1857,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2072,
+   "answerTypeId": 1566,
+   "answerSelectionId": 1857,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2073,
+   "answerTypeId": 1568,
+   "answerSelectionId": 1865,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2074,
+   "answerTypeId": 1566,
+   "answerSelectionId": 1857,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2075,
+   "answerTypeId": 1568,
+   "answerSelectionId": 1865,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2076,
+   "answerTypeId": 1568,
+   "answerSelectionId": 1865,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2077,
+   "answerTypeId": 1566,
+   "answerSelectionId": 1857,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2078,
+   "answerTypeId": 1567,
+   "answerSelectionId": 1864,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2079,
+   "answerTypeId": 1566,
+   "answerSelectionId": 1857,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2080,
+   "answerTypeId": 1566,
+   "answerSelectionId": 1857,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2081,
+   "answerTypeId": 1568,
+   "answerSelectionId": 1867,
+   "note": "Estimate khối lượng công việc trong các dự án khác nhau thuộc CIPPO"
+  },
+  {
+   "itemId": 2082,
+   "answerTypeId": 1568,
+   "answerSelectionId": 1869,
+   "note": "Tích hợp hệ thống thanh toán Fincode vào dự án Wakeatte"
+  },
+  {
+   "itemId": 2083,
+   "answerTypeId": 1569,
+   "answerSelectionId": 1872,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2084,
+   "answerTypeId": 1568,
+   "answerSelectionId": 1865,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2085,
+   "answerTypeId": 1568,
+   "answerSelectionId": 1865,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2086,
+   "answerTypeId": 1568,
+   "answerSelectionId": 1865,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2087,
+   "answerTypeId": 1568,
+   "answerSelectionId": 1867,
+   "note": "Refactor code dự án Wakeatte"
+  },
+  {
+   "itemId": 2088,
+   "answerTypeId": 1566,
+   "answerSelectionId": 1857,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2089,
+   "answerTypeId": 1568,
+   "answerSelectionId": 1867,
+   "note": "Thực hiện Sanity Test và Integration Test trong dự án Cục Tiêu Dùng và Wakeatte thuộc CIPPO"
+  },
+  {
+   "itemId": 2090,
+   "answerTypeId": 1568,
+   "answerSelectionId": 1868,
+   "note": "Thực hiện test playwright-E2E cho dự án KIT_VersionUp Admin và Front"
+  },
+  {
+   "itemId": 2091,
+   "answerTypeId": 1568,
+   "answerSelectionId": 1867,
+   "note": "Tối ưu performance của các task thống kê trong dự án Wakeatte"
+  },
+  {
+   "itemId": 2092,
+   "answerTypeId": 1568,
+   "answerSelectionId": 1868,
+   "note": "Tối ưu performance của các task thống kê trong dự án Wakeatte"
+  },
+  {
+   "itemId": 2093,
+   "answerTypeId": 1566,
+   "answerSelectionId": 1857,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2094,
+   "answerTypeId": 1566,
+   "answerSelectionId": 1857,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2095,
+   "answerTypeId": 1566,
+   "answerSelectionId": 1857,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2096,
+   "answerTypeId": 1566,
+   "answerSelectionId": 1857,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2097,
+   "answerTypeId": 1566,
+   "answerSelectionId": 1857,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2098,
+   "answerTypeId": 1567,
+   "answerSelectionId": 1864,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2099,
+   "answerTypeId": 1571,
+   "answerSelectionId": 1883,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2100,
+   "answerTypeId": 1576,
+   "answerSelectionId": 1913,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2101,
+   "answerTypeId": 1577,
+   "answerSelectionId": 1915,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2102,
+   "answerTypeId": 1570,
+   "answerSelectionId": 1877,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2103,
+   "answerTypeId": 1576,
+   "answerSelectionId": 1913,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2104,
+   "answerTypeId": 1577,
+   "answerSelectionId": 1915,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2105,
+   "answerTypeId": 1577,
+   "answerSelectionId": 1915,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2106,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1892,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2107,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1891,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2108,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1890,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2109,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1890,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2110,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1889,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2111,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1889,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2112,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1889,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2113,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1889,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2114,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1892,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2115,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1892,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2116,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1892,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2117,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1892,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2118,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1891,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2119,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1891,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2120,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1892,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2121,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1891,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2122,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1892,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2123,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1892,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2124,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1892,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2125,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1891,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2126,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1891,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2127,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1891,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2128,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1892,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2129,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1892,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2130,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1891,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2131,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1891,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2132,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1892,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2133,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1892,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2134,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1892,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2135,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1891,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2136,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1892,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2137,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1892,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2138,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1892,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2139,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1892,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2140,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1892,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2141,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1892,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2142,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1892,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2143,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1891,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2144,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1890,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2145,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1890,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2146,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1891,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2147,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1891,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2148,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1891,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2149,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1891,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2150,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1891,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2151,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1889,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2152,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1890,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2153,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1891,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2154,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1892,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2155,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1891,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2156,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1891,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2157,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1892,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2158,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1892,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2159,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1892,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2160,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1891,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2161,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1892,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2162,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1891,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2163,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1891,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2164,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1891,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2165,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1890,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2166,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1892,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2167,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1892,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2168,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1892,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2169,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1892,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2170,
+   "answerTypeId": 1572,
+   "answerSelectionId": 1892,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2171,
+   "answerTypeId": 1574,
+   "answerSelectionId": 1903,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2172,
+   "answerTypeId": 1574,
+   "answerSelectionId": 1903,
+   "note": "N/A"
+  },
+  {
+   "itemId": 2173,
+   "answerTypeId": 1573,
+   "answerSelectionId": 1897,
+   "note": "https://www.credly.com/badges/e56ad8f6-7e7f-4337-b59d-1738bf1fd0f2/public_url"
+  },
+  {
+   "itemId": 2174,
+   "answerTypeId": 1575,
+   "answerSelectionId": 1907,
+   "note": "N/A"
+  }
+ ]
+}

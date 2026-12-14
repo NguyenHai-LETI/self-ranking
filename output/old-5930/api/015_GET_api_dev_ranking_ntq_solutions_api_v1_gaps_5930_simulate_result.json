@@ -1,0 +1,7 @@
+{
+  "url": "https://api-dev-ranking.ntq.solutions/api/v1/gaps/5930/simulate-result",
+  "method": "GET",
+  "status": 200,
+  "requestBody": null,
+  "data": false
+}

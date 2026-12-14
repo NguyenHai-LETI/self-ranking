@@ -1,0 +1,14 @@
+{
+  "url": "https://api-dev-ranking.ntq.solutions/api/v1/career-paths/user-period/5930",
+  "method": "GET",
+  "status": 200,
+  "requestBody": null,
+  "data": [
+    {
+      "id": 1515,
+      "name": "Developer",
+      "roleName": "Developer",
+      "uapId": null
+    }
+  ]
+}

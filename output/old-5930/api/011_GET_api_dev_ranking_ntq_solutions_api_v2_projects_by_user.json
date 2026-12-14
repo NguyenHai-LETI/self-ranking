@@ -1,0 +1,127 @@
+{
+  "url": "https://api-dev-ranking.ntq.solutions/api/v2/projects/by-user",
+  "method": "GET",
+  "status": 200,
+  "requestBody": null,
+  "data": {
+    "status": "M002",
+    "message": "Successful!",
+    "data": [
+      {
+        "projectName": "Cippo 2025",
+        "startDate": "2025-09-01T00:00:00.000+0000",
+        "endDate": "2025-12-31T00:00:00.000+0000",
+        "effort": 1.45,
+        "teamSize": 6.5,
+        "description": null,
+        "misc": "https://opms.ntq.solutions/project/1965/",
+        "departmentId": 10,
+        "department": "DUG / DU11 / DG2",
+        "customerId": 24565,
+        "customer": "Cippo",
+        "members": [
+          {
+            "opmsId": null,
+            "name": "Nguyễn Sỹ Hải",
+            "mail": "hai.nguyen12@ntq-solution.com.vn",
+            "startAt": "2025-09-01T00:00:00.000+0000",
+            "endAt": "2025-12-31T00:00:00.000+0000",
+            "effortMM": 1.45
+          }
+        ]
+      },
+      {
+        "projectName": "Cippo 2026",
+        "startDate": "2026-01-01T00:00:00.000+0000",
+        "endDate": "2026-03-31T00:00:00.000+0000",
+        "effort": 2.97,
+        "teamSize": 6.5,
+        "description": null,
+        "misc": "https://opms.ntq.solutions/project/2596/",
+        "departmentId": 10,
+        "department": "DUG / DU11 / DG2",
+        "customerId": 24565,
+        "customer": "Cippo",
+        "members": [
+          {
+            "opmsId": null,
+            "name": "Nguyễn Sỹ Hải",
+            "mail": "hai.nguyen12@ntq-solution.com.vn",
+            "startAt": "2026-01-01T00:00:00.000+0000",
+            "endAt": "2026-03-31T00:00:00.000+0000",
+            "effortMM": 2.97
+          }
+        ]
+      },
+      {
+        "projectName": "FP_KIT EC",
+        "startDate": "2026-08-01T00:00:00.000+0000",
+        "endDate": "2026-10-31T00:00:00.000+0000",
+        "effort": 2.95,
+        "teamSize": 2,
+        "description": null,
+        "misc": "https://opms.ntq.solutions/project/2829/",
+        "departmentId": 10,
+        "department": "DUG / DU11 / DG2",
+        "customerId": 26882,
+        "customer": "Fanplus",
+        "members": [
+          {
+            "opmsId": null,
+            "name": "Nguyễn Sỹ Hải",
+            "mail": "hai.nguyen12@ntq-solution.com.vn",
+            "startAt": "2026-08-01T00:00:00.000+0000",
+            "endAt": "2026-10-31T00:00:00.000+0000",
+            "effortMM": 2.95
+          }
+        ]
+      },
+      {
+        "projectName": "FP_Tixplus",
+        "startDate": "2026-07-16T00:00:00.000+0000",
+        "endDate": "2026-07-31T00:00:00.000+0000",
+        "effort": 0.52,
+        "teamSize": 4,
+        "description": null,
+        "misc": "https://opms.ntq.solutions/project/2836/",
+        "departmentId": 10,
+        "department": "DUG / DU11 / DG2",
+        "customerId": 29402,
+        "customer": "TicketPlus",
+        "members": [
+          {
+            "opmsId": null,
+            "name": "Nguyễn Sỹ Hải",
+            "mail": "hai.nguyen12@ntq-solution.com.vn",
+            "startAt": "2026-07-16T00:00:00.000+0000",
+            "endAt": "2026-07-31T00:00:00.000+0000",
+            "effortMM": 0.52
+          }
+        ]
+      },
+      {
+        "projectName": "FP_KIT_New",
+        "startDate": "2026-11-01T00:00:00.000+0000",
+        "endDate": "2027-03-31T00:00:00.000+0000",
+        "effort": 4.9,
+        "teamSize": 5,
+        "description": null,
+        "misc": "https://opms.ntq.solutions/project/3006/",
+        "departmentId": 10,
+        "department": "DUG / DU11 / DG2",
+        "customerId": 26882,
+        "customer": "Fanplus",
+        "members": [
+          {
+            "opmsId": null,
+            "name": "Nguyễn Sỹ Hải",
+            "mail": "hai.nguyen12@ntq-solution.com.vn",
+            "startAt": "2026-11-01T00:00:00.000+0000",
+            "endAt": "2027-03-31T00:00:00.000+0000",
+            "effortMM": 4.9
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "url": "https://api-dev-ranking.ntq.solutions/api/v1/appraisals/5930/careerPath",
+  "method": "GET",
+  "status": 200,
+  "requestBody": null,
+  "data": {
+    "id": 1515,
+    "name": "Developer",
+    "roleName": "Developer",
+    "uapId": null
+  }
+}

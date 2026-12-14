@@ -1,0 +1,34 @@
+{
+  "url": "https://api-dev-ranking.ntq.solutions/api/v2/employee/opms-roles?role=Developer",
+  "method": "GET",
+  "status": 200,
+  "requestBody": null,
+  "data": {
+    "status": "M002",
+    "message": "Successful!",
+    "data": {
+      "newsRole": [
+        {
+          "id": 24,
+          "name": "BrSE"
+        },
+        {
+          "id": 50,
+          "name": "Developer"
+        },
+        {
+          "id": 37,
+          "name": "SE"
+        },
+        {
+          "id": 45,
+          "name": "SE _ JP"
+        },
+        {
+          "id": 13,
+          "name": "Technical Leader"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+ "log": [
+  {
+   "step": "ban dau",
+   "point": 81.88,
+   "rank": "SE03 (3.1)"
+  },
+  {
+   "step": "6. Thực hiện code chức năng L4 -> L3",
+   "point": 74.98,
+   "rank": "SE03 (3.1)"
+  },
+  {
+   "step": "7. Estimate (giai đoạn code) L2 -> L1",
+   "point": 74.11,
+   "rank": "SE03 (3.1)"
+  }
+ ],
+ "writes": [
+  "POST {\"itemId\":2082,\"note\":\"Tích hợp hệ thống thanh toán Fincode vào dự án Wakeatte\",\"type\":\"SELF\",\"answerSelectionId\":1868}",
+  "  -> 200",
+  "POST {\"itemId\":2081,\"note\":\"Estimate khối lượng công việc trong các dự án khác nhau thuộc CIPPO\",\"type\":\"SELF\",\"answerSelectionId\":1866}",
+  "  -> 200"
+ ]
+}
