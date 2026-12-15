@@ -1,0 +1,882 @@
+[
+ {
+  "section": "1. Proposal",
+  "group": "Proposal / ",
+  "item": "Nắm bắt yêu cầu sơ bộ của khách hàng",
+  "answer": "Chưa thực hiện",
+  "evidence": "N/A",
+  "tooltip": "Tham gia chính vào quá trình nắm bắt và khái quát tất cả các yêu cầu về nghiệp vụ và mong muốn của Khách hàng về hệ thống mà họ muốn xây dựng"
+ },
+ {
+  "section": "1. Proposal",
+  "group": "",
+  "item": "Đưa ra giải pháp cho proposal",
+  "answer": "Chưa thực hiện",
+  "evidence": "N/A",
+  "tooltip": "Tham gia chính trong việc xây dựng, đưa ra giải pháp một cách nhanh chóng, hoàn thiện và đáp ứng được(tốt) các yêu cầu, mong muốn của Khách hàng về hệ thống sẽ triển khai"
+ },
+ {
+  "section": "1. Proposal",
+  "group": "",
+  "item": "Estimate khối lượng công việc (Giai đoạn proposal)",
+  "answer": "Chưa thực hiện",
+  "evidence": "N/A",
+  "tooltip": "Tham gia chính vào quá trình estimate khối lượng công việc cơ bản của dự án; nhanh chóng đưa ra danh sách các công việc cần phải làm(bao gồm các chức năng/cụm chức năng cơ bản, các chức năng nổi bật của hệ thống... và không đi sâu vào chi tiết) trong dự án(về mặt technical) và estimate sơ bộ cho các phần việc đó"
+ },
+ {
+  "section": "2. Specification",
+  "group": "Specification / ",
+  "item": "Tạo User Requirement",
+  "answer": "Chưa thực hiện",
+  "evidence": "N/A",
+  "tooltip": "Tham gia chính vào quá trình phân tích và hiểu User Requirement, output của task này là URD/ FRD/ user story/ product backlog. Bao gồm:\n- Dựa trên yêu cầu(tài liệu yêu cầu) từ phía Khách hàng có thể hiểu rõ được yêu cầu, mong muốn của họ cho chức năng/cụm chức năng đó; làm cơ sở cho các task tiếp theo (design, code, test)\n- Thực hiện Q&A để làm rõ những nội dung chưa rõ ràng với KH, giới hạn được scope trước khi phát triển.\n- Nếu là Technical leader của dự án thì cần phải nắm rõ các nghiệp vụ chính mà Khách hàng yêu cầu, có thể đưa ra được các suggestion trong trường hợp logic nghiệp vụ phía Khách hàng phức tạp không cần thiết hoặc có vấn đề trong quá trình xử lý."
+ },
+ {
+  "section": "2. Specification",
+  "group": "",
+  "item": "Tạo functional spec",
+  "answer": "Chưa thực hiện",
+  "evidence": "N/A",
+  "tooltip": ""
+ },
+ {
+  "section": "2. Specification",
+  "group": "",
+  "item": "Tạo non-functional spec",
+  "answer": "Chưa thực hiện",
+  "evidence": "N/A",
+  "tooltip": "Tham gia chính vào việc tạo tài liệu non-functional spec theo template đã được confirm (Khách hàng hoặc dự án confirm sử dụng tài liệu này).\nVề chuyên môn task này sẽ do BA dự án đảm nhiệm, nhưng trong một số dự án đặc thù, các developers có thể tham gia viết spec cho một vài chức năng/cụm chức năng chuyên biệt cũng được tính là đã từng tạo non-functional spec"
+ },
+ {
+  "section": "3. Design",
+  "group": "Design / ",
+  "item": "Tạo Architecture Design cho project",
+  "answer": "Chưa thực hiện",
+  "evidence": "N/A",
+  "tooltip": "Tham gia chính vào việc tạo tài liệu Architecture design cho một dự án (không phải là supporter 1 phần nào đó trong cả tài liệu SAD)"
+ },
+ {
+  "section": "3. Design",
+  "group": "",
+  "item": "Kiểm thử kiến trúc (Architecture Evaluation) cho project",
+  "answer": "Chưa thực hiện",
+  "evidence": "N/A",
+  "tooltip": "Tham gia chính vào việc triển khai xây dựng toàn bộ / 1 phần của project architecture để tiến hành thử nghiệm, đánh giá theo nhu cầu: tính khả thi, hiệu năng, tính ổn định, so sánh sánh các giải pháp...\nNote: Thường áp dụng trong trường hợp kiến trúc sử dụng new technology mà NTQ chưa có kinh nghiệm và dự án đánh giá là có rủi ro/cần kiểm chứng.\nEvidence: phải có tài liệu report đã làm hoặc Task ID/ Project Plan"
+ },
+ {
+  "section": "3. Design",
+  "group": "",
+  "item": "Tạo Basic Design cho function",
+  "answer": "0. Chưa thực hiện",
+  "evidence": "N/A",
+  "tooltip": "Tham gia chính vào việc tạo tài liệu Basic design dựa trên một template đã được confirm (Khách hàng hoặc dự án đề xuất template)"
+ },
+ {
+  "section": "3. Design",
+  "group": "",
+  "item": "Design UI/UX cho project",
+  "answer": "Chưa thực hiện",
+  "evidence": "N/A",
+  "tooltip": "Tham gia chính vào việc design UI/UX cho dự án, không bao gồm việc chỉ design thêm một vài màn hình như popup, dialog... dựa trên các màn hình đã có của hệ thống.\nNếu design UI/UX cho khoảng ít nhất 30% số lượng màn hình trở lên(bao gồm cả popup, dialog...) trong ứng dụng thì cũng được tính là đã làm UI/UX cho dự án này"
+ },
+ {
+  "section": "3. Design",
+  "group": "",
+  "item": "Tạo Detail Design cho function",
+  "answer": "0. Chưa thực hiện",
+  "evidence": "N/A",
+  "tooltip": "Tham gia chính vào việc tạo Detail design dựa trên một template đã được confirm(Khách hàng hoặc dự án confirm sử dụng tài liệu này)\nVới các dự án không tạo Detail design thì chưa được tính đã thực hiện task này"
+ },
+ {
+  "section": "3. Design",
+  "group": "",
+  "item": "Tạo API design cho function",
+  "answer": "0. Chưa thực hiện",
+  "evidence": "N/A",
+  "tooltip": "Tham gia chính vào việc tạo API design dựa trên một template đã được confirm(Khách hàng hoặc dự án confirm sử dụng tài liệu này), cần bao gồm đầy đủ thông tin validation, logic... để có thể dựa vào tài liệu này thực hiện việc coding được(không phải là API spec chỉ mô tả mỗi request, response)"
+ },
+ {
+  "section": "3. Design",
+  "group": "",
+  "item": "Tạo Database design cho project/ cho container",
+  "answer": "Chưa thực hiện",
+  "evidence": "N/A",
+  "tooltip": "Tham gia chính vào việc design database cho 1 cụm chức năng lớn (là một service riêng) hoặc cho cả một project (không phải là tạo thêm một vài tables dựa trên database mà hệ thống đang có sẵn)"
+ },
+ {
+  "section": "4. Code",
+  "group": "Code / ",
+  "item": "Xây dựng Coding Standard",
+  "answer": "Không thực hiện",
+  "evidence": "N/A",
+  "tooltip": "Tham gia chính vào việc tạo tài liệu coding standard phù hợp cho dự án, dựa vào các tài liệu coding process, coding convention"
+ },
+ {
+  "section": "4. Code",
+  "group": "",
+  "item": "Xây dựng chiến lược implement dự án (sắp xếp thứ tự thực hiện chức năng, sắp xếp nhân sự phù hợp,...)",
+  "answer": "Chưa thực hiện",
+  "evidence": "N/A",
+  "tooltip": "Thực hiện lên chiếc lược thực hiện dự án (sắp xếp thứ tự thực hiện, sắp xếp nhân sự phù hợp với từng giai đoạn của dự án,...) cho cả dự án hoặc theo pharse (thời gian 1 phrase tối thiểu 2 tháng)\nNếu chỉ thực hiện điều chỉnh mức độ nhỏ chiến lược thực hiện do người khác đã tạo ra thì không tính"
+ },
+ {
+  "section": "4. Code",
+  "group": "",
+  "item": "Dựng khung (cấu trúc) soure code",
+  "answer": "Chưa thực hiện",
+  "evidence": "N/A",
+  "tooltip": "Tham gia chính vào việc dựng khung source code trong giai đoạn bắt đầu thực hiện dự án. Thực hiện chia tách package, lớp một cách phù hợp.\nTài liệu hóa để các member tiếp cận dự án sau này có thể thực hiện task một cách nhanh chóng. \""
+ },
+ {
+  "section": "4. Code",
+  "group": "",
+  "item": "Estimate khối lượng công việc (Giai đoạn code)",
+  "answer": "L1. CRUD (Tạo, Đọc, Cập nhật, Xóa)",
+  "evidence": "Estimate khối lượng công việc trong các dự án khác nhau thuộc CIPPO",
+  "tooltip": "Thực hiện đưa ra được danh sách các công việc cần phải làm một cách đầy đủ, bao gồm cả các chi tiết kĩ thuật quan trọng của dự án.\nThực hiện estimation danh sách công việc này"
+ },
+ {
+  "section": "4. Code",
+  "group": "",
+  "item": "Thực hiện code chức năng",
+  "answer": "L2. Các Task liên kết với nhau",
+  "evidence": "Tích hợp hệ thống thanh toán Fincode vào dự án Wakeatte",
+  "tooltip": "Thực hiện code chức năng, chạy được môi trường trên máy local"
+ },
+ {
+  "section": "4. Code",
+  "group": "",
+  "item": "Thực hiện cắt giao diện",
+  "answer": "0. Chưa thực hiện",
+  "evidence": "N/A",
+  "tooltip": "Thực hiện cắt giao diện theo tài liệu UI Design/ Mockup màn hình."
+ },
+ {
+  "section": "4. Code",
+  "group": "",
+  "item": "Unit test (White box test)",
+  "answer": "0. Chưa thực hiện",
+  "evidence": "N/A",
+  "tooltip": "Thực hiện viết unit test (có viết checklist hoặc test case) để đảm bảo chất lượng code và thực hiện unit test\nEvidence: tài liệu/ test script"
+ },
+ {
+  "section": "4. Code",
+  "group": "",
+  "item": "Test API (Black box test)/ Tích hợp API (đối với FE)",
+  "answer": "L2. Các Task liên kết với nhau",
+  "evidence": "N/A",
+  "tooltip": "Thực hiện test api sử dụng postman hoặc công cụ tương đương"
+ },
+ {
+  "section": "4. Code",
+  "group": "",
+  "item": "Review code (cho level dưới hoặc tương đương)",
+  "answer": "L1. CRUD (Tạo, Đọc, Cập nhật, Xóa)",
+  "evidence": "N/A",
+  "tooltip": "Thực hiện review code của member khác theo Coding standard, Review checklist và kinh nghiệm.\nViết comment nhận xét, review lại code sau khi sửa và tiến hành merge code."
+ },
+ {
+  "section": "4. Code",
+  "group": "",
+  "item": "Thực hiện refactor code theo Engineering Process",
+  "answer": "L2. Các Task liên kết với nhau",
+  "evidence": "Refactor code dự án Wakeatte",
+  "tooltip": "Thực hiện refactor code theo Engineering Process (https://docs.google.com/spreadsheets/d/1hFRrU7MVcRvycwGb2NUs0R9ODoin6fYD/edit#gid=2054668907)\nTrong trường hợp chưa áp dụng theo Engineering Process, việc refactor code cần làm group review và dudowwjc PM/ Khách hàng approve thực hiện refactor"
+ },
+ {
+  "section": "5. Test",
+  "group": "Test / ",
+  "item": "Thực hiện Non functional tests (load test, security test, stress test, ...)",
+  "answer": "Chưa thực hiện",
+  "evidence": "N/A",
+  "tooltip": "Viết test case và thực hiện nonfunctional tests hệ thống với một trong các kiểu non-functional test như : load test, security test, stress test.."
+ },
+ {
+  "section": "5. Test",
+  "group": "",
+  "item": "Thực hiện Functional tests (smoke test, sanity test, integration test, regression test,...)",
+  "answer": "L2. Các Task liên kết với nhau",
+  "evidence": "Thực hiện Sanity Test và Integration Test trong dự án Cục Tiêu Dùng và Wakeatte thuộc CIPPO",
+  "tooltip": "Viết test case hoặc test scenario và thực hiện functional test"
+ },
+ {
+  "section": "5. Test",
+  "group": "",
+  "item": "Automation test",
+  "answer": "L2. Các Task liên kết với nhau",
+  "evidence": "Thực hiện test playwright-E2E cho dự án KIT_VersionUp Admin và Front",
+  "tooltip": "Thực hiện viết test case theo kịch bản và sử dụng tool như jmeter, selenium,... để test chức năng"
+ },
+ {
+  "section": "6. Technical issue",
+  "group": "Technical issue / ",
+  "item": "Tối ưu performance",
+  "answer": "0. Chưa thực hiện",
+  "evidence": "Tối ưu performance của các task thống kê trong dự án Wakeatte",
+  "tooltip": "Thực hiện tối ưu performance, cải thiện một cách rõ rệt vấn đề về hiệu năng, ví dụ như tốc độ xử lí api, tốc độ load màn hình...\nHiệu năng cải tiến cần đo đạc được để đánh giá mức độ cải thiện."
+ },
+ {
+  "section": "6. Technical issue",
+  "group": "",
+  "item": "Fix bug khó",
+  "answer": "0. Chưa thực hiện",
+  "evidence": "Tối ưu performance của các task thống kê trong dự án Wakeatte",
+  "tooltip": "Xử lý/ đưa ra giải pháp cho các bug khó/ vấn đề kĩ thuật của dự án. Bug khó được tính theo level của bug trong dự án (độ complexity của bug). Trong trường hợp trong dự án không ghi nhận complexity của bug, member mô tả rõ bug để chứng mình độ khó.\nMột số vấn đề có thể xác định là khó:\n- Vấn đề liên quan tới công nghệ mới của ngành/ NTQ chưa từng làm và có rất ít nguồn để tham khảo, hỏi kinh nghiệm (cả trong nội bộ NTQ và bên ngoài)\n- Xử lý nhiều dữ liệu, yêu cầu performance cao\nCác bug thiếu tài liệu kĩ thuật..."
+ },
+ {
+  "section": "7. Setup Environment",
+  "group": "Setup Environment / ",
+  "item": "Setup Development Environment",
+  "answer": "Chưa thực hiện",
+  "evidence": "N/A",
+  "tooltip": "Tham gia chính trong việc cài đặt môi trường phát triển (môi trường riêng, không phải trên máy tính cá nhân), chạy lên được ứng dụng và sử dụng môi trường này cho việc phát triển task, debugging."
+ },
+ {
+  "section": "7. Setup Environment",
+  "group": "",
+  "item": "Setup Testing Environment",
+  "answer": "Chưa thực hiện",
+  "evidence": "N/A",
+  "tooltip": "Tham gia chính trong việc cài đặt môi trường testing phục vụ cho việc test chức năng, giúp tester truy cập hệ thống (app, web..) một cách dễ dàng. Có cơ chế phân biệt giữa các môi trường với nhau tránh sự nhầm lẫn."
+ },
+ {
+  "section": "7. Setup Environment",
+  "group": "",
+  "item": "Setup Staging Environment",
+  "answer": "Chưa thực hiện",
+  "evidence": "N/A",
+  "tooltip": "Tham gia chính trong việc cài đặt môi trường staging (giống nhất có thể với prod), phục vụ cho việc test của khách hàng, giúp khách hàng kiểm định chất lượng sản phẩm và tester, dev verify trạng thái hệ thống ..."
+ },
+ {
+  "section": "7. Setup Environment",
+  "group": "",
+  "item": "Setup Production Environment",
+  "answer": "Chưa thực hiện",
+  "evidence": "N/A",
+  "tooltip": "Đối với mobile: đẩy app lên store, nếu bị reject thì cần xem tại sao bị reject và tìm phương pháp đối ứng.\nĐối với backend, web:\n- Cài đặt môi trường prod giống với bản thiết kế triển khai hệ thống, cập nhật hoặc tài liệu hóa lại thiết kế nếu có sự thay đổi.\n- Cài đặt các dependency application như db, nginx, apache... đảm bảo application chạy lên thành công. Đảm bảo được bảo mật đối với user name/password nhạy cảm."
+ },
+ {
+  "section": "7. Setup Environment",
+  "group": "",
+  "item": "Dựng CI/CD",
+  "answer": "Chưa thực hiện",
+  "evidence": "N/A",
+  "tooltip": "Tham gia chính trong việc cài đặt, test luồng CI/CD với yêu cầu tối thiểu là áp dụng được CD."
+ },
+ {
+  "section": "8. Other Tasks",
+  "group": "Training (tài liệu, quy chuẩn và engineering process của dự án) / ",
+  "item": "Training (tài liệu, quy chuẩn và engineering process của dự án)",
+  "answer": "Không thực hiện",
+  "evidence": "N/A",
+  "tooltip": "Thực hiện tạo và training cho member trong dự án các tài liệu, quy chuẩn và engineering process của dự án"
+ },
+ {
+  "section": "8. Other Tasks",
+  "group": "Đào tạo level up cho developer level N-2 / ",
+  "item": "Đào tạo level up cho developer level N-2",
+  "answer": "Chưa đào tạo",
+  "evidence": "N/A",
+  "tooltip": ""
+ },
+ {
+  "section": "8. Other Tasks",
+  "group": "Tham gia đào tạo/seminar với vai trò là người phụ trách chính (PIC) / ",
+  "item": "Tham gia các sự kiện công nghệ cấp công ty",
+  "answer": "Không thực hiện/ tham gia",
+  "evidence": "N/A",
+  "tooltip": ""
+ },
+ {
+  "section": "8. Other Tasks",
+  "group": "",
+  "item": "Tham gia các Seminar/ Webinar về công nghệ mới",
+  "answer": "Không thực hiện/ tham gia",
+  "evidence": "N/A",
+  "tooltip": ""
+ },
+ {
+  "section": "8. Other Tasks",
+  "group": "",
+  "item": "Là giảng viên đứng lớp các khóa đào tạo trong công ty",
+  "answer": "Chưa đào tạo",
+  "evidence": "N/A",
+  "tooltip": ""
+ },
+ {
+  "section": "8. Other Tasks",
+  "group": "Tham gia xây dựng process, xây dựng giáo trình training / ",
+  "item": "Xây dựng 1 bộ giáo trình cho đối tượng từ senior trở lên",
+  "answer": "Không thực hiện/ tham gia",
+  "evidence": "N/A",
+  "tooltip": ""
+ },
+ {
+  "section": "8. Other Tasks",
+  "group": "",
+  "item": "Xây dựng 1 bộ giáo trình cho đối tượng từ Intern/Fresher tới Middle",
+  "answer": "Không thực hiện/ tham gia",
+  "evidence": "N/A",
+  "tooltip": ""
+ },
+ {
+  "section": "8. Other Tasks",
+  "group": "",
+  "item": "Xây dựng 1 bộ quy trình",
+  "answer": "Không thực hiện/ tham gia",
+  "evidence": "N/A",
+  "tooltip": ""
+ },
+ {
+  "section": "1. Methodology",
+  "group": "Software Design Methods / ",
+  "item": "Design Methods (Object Oriented Design)",
+  "answer": "3. Intermediate",
+  "evidence": "N/A",
+  "tooltip": "Có thể đánh giá dựa trên các mục sau:\n- Object oriented concepts (object/class, inheritance, interface, encapsulation, polymorphism)\n- Object oriented design principles (Single-responsiblity, open-closed, Liskov substitution, Interface segregation, Dependency Inversion)"
+ },
+ {
+  "section": "1. Methodology",
+  "group": "",
+  "item": "High Level Design (Architecture Design 1)",
+  "answer": "2. Limited Experience",
+  "evidence": "N/A",
+  "tooltip": "Ứng dụng các mục sau để Design Architecture:\n- Application architecture view\n- DB Schemas\n- Mối liên hệ giữa application package, database\n- Business flow\n- Data Model Design\n- Data Flow (giữa screens & DB/Files, Process & DBFile)"
+ },
+ {
+  "section": "1. Methodology",
+  "group": "",
+  "item": "High Level Design (Architecture Design 2)",
+  "answer": "1. Fundamental awareness",
+  "evidence": "N/A",
+  "tooltip": "Hiểu và áp dụng C4 Model để mô hình hoá kiến trúc dự án:\n- Context\n- Container\n- Component\n- Code"
+ },
+ {
+  "section": "1. Methodology",
+  "group": "",
+  "item": "Patterns (Architecture Pattern 1)",
+  "answer": "1. Fundamental awareness",
+  "evidence": "N/A",
+  "tooltip": "Có thể thiết kế, phát triển ứng dụng sử dụng một trong các loại Design Patterns phổ biến sau: Layered Architecture, N-Tier / 3-Tier, Clean Architecture, Component-Based Architecture, Domain Driven Design, Message Bus, Service-oriented Architecture (SoA), CQRS+Event sourcing..."
+ },
+ {
+  "section": "1. Methodology",
+  "group": "",
+  "item": "Patterns (Architecture Pattern 2)",
+  "answer": "0. No knowledge",
+  "evidence": "N/A",
+  "tooltip": "Thiết kế, phát triển ứng dụng bằng cách sử dụng Microservices Architeture:\n- API Gateway\n- Service Discovery\n- Distributed transaction\n- Communication between service\n- Logging"
+ },
+ {
+  "section": "1. Methodology",
+  "group": "",
+  "item": "Patterns (Design Pattern 1)",
+  "answer": "0. No knowledge",
+  "evidence": "N/A",
+  "tooltip": "Thực hiên thiết kế, phát triển application/component sử dụng ít nhất 1/2 các GoF Creational Pattern sau: Builder, Factory Method, Abstract Factory, Prototype, Singleton"
+ },
+ {
+  "section": "1. Methodology",
+  "group": "",
+  "item": "Patterns (Design Pattern 2)",
+  "answer": "0. No knowledge",
+  "evidence": "N/A",
+  "tooltip": "Thực hiên thiết kế, phát triển application/component sử dụng ít nhất 1/2 các GoF Structural Design Pattern sau: Adapter, Bridge, Composite, Decorator, Facade, Flyweight, Proxy"
+ },
+ {
+  "section": "1. Methodology",
+  "group": "",
+  "item": "Patterns (Design Pattern 3)",
+  "answer": "0. No knowledge",
+  "evidence": "N/A",
+  "tooltip": "Thực hiên thiết kế, phát triển application/component sử dụng ít nhất 1/2 các GoF Behavioral Design Pattern sau: Chain of responsibility, Command, Interpreter, Iterator, Mediator, Memento, Observer, State, Strategy, Template, Visitor"
+ },
+ {
+  "section": "1. Methodology",
+  "group": "",
+  "item": "Security (Security fundamentals)",
+  "answer": "3. Intermediate",
+  "evidence": "N/A",
+  "tooltip": "Có thể đánh giá dựa trên các mục sau:\n- Thuật toán: hashing, encrytion (SHA, RSA, AES,...)\n- OWASP Top Ten"
+ },
+ {
+  "section": "1. Methodology",
+  "group": "",
+  "item": "Security (Network, protocol)",
+  "answer": "2. Limited Experience",
+  "evidence": "N/A",
+  "tooltip": "Có thể đánh giá dựa trên các mục sau:\n- SSL\n- Firewall"
+ },
+ {
+  "section": "1. Methodology",
+  "group": "",
+  "item": "Security (Application)",
+  "answer": "3. Intermediate",
+  "evidence": "N/A",
+  "tooltip": "Có thể đánh giá dựa trên các mục sau:\n- Authen/ Author: JWT, oAuth, SAML, openID, LDAP,...\n- XSS, CORS"
+ },
+ {
+  "section": "1. Methodology",
+  "group": "",
+  "item": "Security (DB)",
+  "answer": "2. Limited Experience",
+  "evidence": "N/A",
+  "tooltip": "SQL injection"
+ },
+ {
+  "section": "1. Methodology",
+  "group": "",
+  "item": "Object oriented Development (Object oriented Analysis and Design process)",
+  "answer": "2. Limited Experience",
+  "evidence": "N/A",
+  "tooltip": "Có thể đánh giá dựa trên các mục sau:\n- Object oriented analysis process: Find the objects, organize the objects, Describe how the objects interact, Define the behavior of the objects, Define the internals of the objects.\n- Object-oriented design process: Defining object life cycles, Defining class relationships, Defining service logic, Completing class definitions."
+ },
+ {
+  "section": "1. Methodology",
+  "group": "",
+  "item": "Object oriented Development (UML basics)",
+  "answer": "2. Limited Experience",
+  "evidence": "N/A",
+  "tooltip": "Có thể đánh giá dựa trên các mục sau:\n- Object oriented analysis process: Find the objects, organize the objects, Describe how the objects interact, Define the behavior of the objects, Define the internals of the objects.\n- Object-oriented design process: Defining object life cycles, Defining class relationships, Defining service logic, Completing class definitions."
+ },
+ {
+  "section": "1. Methodology",
+  "group": "Software Development Methods / ",
+  "item": "Software Development Process (Software Development Process 1)",
+  "answer": "3. Intermediate",
+  "evidence": "N/A",
+  "tooltip": "Hiểu các đặc trưng, cách sử dụng; phân tích được ưu, nhược điểm của một trong các mô hình phát triển phần mềm sau: Waterfall, Agile/Scrum, Water-Scrum-Fall..."
+ },
+ {
+  "section": "1. Methodology",
+  "group": "",
+  "item": "Software Development Process (Software Development Process 2)",
+  "answer": "2. Limited Experience",
+  "evidence": "N/A",
+  "tooltip": "Hiểu và lựa chọn được mô hình phát triển phần mềm phù hợp với dự án"
+ },
+ {
+  "section": "1. Methodology",
+  "group": "Software Programming Methods / ",
+  "item": "Coding",
+  "answer": "3. Intermediate",
+  "evidence": "N/A",
+  "tooltip": "Phát triển một chương trình bằng cách:\n- Sử dụng một ngôn ngữ lập trình cụ thể\n- Bám sát với thiết kế\n- Bám sát với Coding Standard, Coding Convention\ntừ đó đảm bảo chương trình/ ứng dụng chạy đúng theo thiết kế, có hiệu năng tốt và dễ dàng bảo trì"
+ },
+ {
+  "section": "1. Methodology",
+  "group": "",
+  "item": "Debugging Methods",
+  "answer": "3. Intermediate",
+  "evidence": "N/A",
+  "tooltip": "Ứng dụng các phương pháp Debugging, kĩ thuật Debugging và công cụ Debugging để phân tích và loại bỏ lỗi"
+ },
+ {
+  "section": "1. Methodology",
+  "group": "",
+  "item": "Refactoring methods (Code optimization Technique 1)",
+  "answer": "3. Intermediate",
+  "evidence": "N/A",
+  "tooltip": "Các level khác nhau của tối ưu hóa: tối ưu hóa thuật toán và cấu trúc dữ liệu, tối đa hóa source code (language feature, code logic,...)"
+ },
+ {
+  "section": "1. Methodology",
+  "group": "",
+  "item": "Refactoring methods (Build optimization Technique)",
+  "answer": "2. Limited Experience",
+  "evidence": "N/A",
+  "tooltip": "Tối ưu hiệu suất (devevelopment, runtime) bằng các kỹ thuật, config về Build level, Compile level"
+ },
+ {
+  "section": "1. Methodology",
+  "group": "",
+  "item": "Optimization methods (Platform optimization Technique)",
+  "answer": "2. Limited Experience",
+  "evidence": "N/A",
+  "tooltip": "Tối ưu hiệu suất code trên từng Platform (tận dụng các điểm mạnh của platform đó)"
+ },
+ {
+  "section": "1. Methodology",
+  "group": "",
+  "item": "Optimization methods (Database Access optimization Techniques)",
+  "answer": "2. Limited Experience",
+  "evidence": "N/A",
+  "tooltip": "Thực hiện tối ưu hóa để cải thiện hiệu năng của đường truyền dữ liệu, sử dụng các công nghệ khác nhau như:\n- Optimize Database queries (bắt buộc)\n- Change Indexing strategy (bắt buộc)\n- Change schema\n- Use external cache\n- Database configuration"
+ },
+ {
+  "section": "1. Methodology",
+  "group": "Software Requirement Analysis / ",
+  "item": "Requirements Analysis (Software Requirement Specifications Development\n(Funtioncal Spec))",
+  "answer": "3. Intermediate",
+  "evidence": "N/A",
+  "tooltip": "Có thể đánh giá dựa trên các mục sau:\n- Làm rõ user requirements, project scope and objectives\n- Xác định scenarious và use cases\n- Phân tích Functional Requirement\n- Tạo Soflware Speccifications dựa trên requirements"
+ },
+ {
+  "section": "1. Methodology",
+  "group": "",
+  "item": "Requirements Analysis (Software Requirement Specifications Development\n(Non Funtioncal Spec))",
+  "answer": "3. Intermediate",
+  "evidence": "N/A",
+  "tooltip": "Có thể đánh giá dựa trên các mục sau:\n- Làm rõ user requirements, project scope and objectives\n- Phân tích Non-functional Requirement\n- Tạo Soflware Speccifications dựa trên requirements"
+ },
+ {
+  "section": "1. Methodology",
+  "group": "",
+  "item": "Estimation (Work Breakdown Structure)",
+  "answer": "2. Limited Experience",
+  "evidence": "N/A",
+  "tooltip": "Hiểu và sử dụng được các phương pháp và công nghệ sau để tạo Work Breakdown Structure:\n- Expert Judgement\n- Analogy\n- Top down (bắt buộc)\n- Bottom up (bắt buộc)"
+ },
+ {
+  "section": "1. Methodology",
+  "group": "",
+  "item": "Estimation (Estimation Methods)",
+  "answer": "2. Limited Experience",
+  "evidence": "N/A",
+  "tooltip": "Hiểu và sử dụng được 1,2 phương pháp và kỹ thuật sau để ước lượng effort:\n1. Top-Down Estimate\n2. Bottom-Up Estimate\n3. Analogous Estimate\n4. Parametric Estimate\n5. Three-point Estimate\n6. What-If Analysis"
+ },
+ {
+  "section": "1. Methodology",
+  "group": "Software Quality Inspection / ",
+  "item": "Testing (Testing Techniques)",
+  "answer": "3. Intermediate",
+  "evidence": "N/A",
+  "tooltip": "Có thể đánh giá dựa trên các mục sau:\n- Thiết kế Test Case\n- Xác định Spec\n- Setup Testing environment\n- Chuẩn bị dữ liệu test\n- Công cụ tối ưu hóa test"
+ },
+ {
+  "section": "1. Methodology",
+  "group": "",
+  "item": "Coding (Unit Testing)",
+  "answer": "3. Intermediate",
+  "evidence": "N/A",
+  "tooltip": "Bao gồm tạo Test case và Test data; tạo test script (nếu ứng dụng), thực hiện các test cases và fix bug"
+ },
+ {
+  "section": "1. Methodology",
+  "group": "",
+  "item": "Non-functional Testing (Performance Testing)",
+  "answer": "3. Intermediate",
+  "evidence": "N/A",
+  "tooltip": "Hiểu các phương pháp, kĩ thuật và công cụ để thực hiện ít nhất một trong các loại performance tests sau: load test, Stress test, Spike test, Volume test, Endurance test"
+ },
+ {
+  "section": "1. Methodology",
+  "group": "",
+  "item": "Non-functional Testing (Security testing)",
+  "answer": "2. Limited Experience",
+  "evidence": "N/A",
+  "tooltip": "Có hiểu biết và sử dụng các công cụ để thực hiện ít nhất một trong các loại security test sau: Vulnerability Scanning, Security Scanning, Penetration"
+ },
+ {
+  "section": "1. Methodology",
+  "group": "",
+  "item": "Automation testing",
+  "answer": "3. Intermediate",
+  "evidence": "N/A",
+  "tooltip": "Có hiểu biết và sử dụng các công cụ thực hiện automation test: Cucumber, Catalon, Selenium..."
+ },
+ {
+  "section": "2. Technology",
+  "group": "Software Technology / ",
+  "item": "Database Technology (Database Design)",
+  "answer": "3. Intermediate",
+  "evidence": "N/A",
+  "tooltip": "Có thể đánh giá dựa trên các mục sau:\n- Context, logical, physical\n- Chuyển đổi entity relationship thành relational tables\n- Thực hiện chuẩn hóa dữ liệu\n- Chọn Database Management System\n- Chuyển đổi logical data model thành Tables/Collections (data element, data type, foreign keys, primary keys, constraints, indexes, partitions)\n- 1NF, 2NF, 3NF, BCNF"
+ },
+ {
+  "section": "2. Technology",
+  "group": "",
+  "item": "Database Technology (Database Languages)",
+  "answer": "3. Intermediate",
+  "evidence": "N/A",
+  "tooltip": "Có thể đánh giá dựa trên các mục sau:\n- Data Definition Language (Create, Change, Delete database, schema, table, ... )\n- Data Manipulation Language (Add, Change, Delete, Query data)\n- Transaction Control Language (Commit, Savepoint, rollback, Set transaction)"
+ },
+ {
+  "section": "2. Technology",
+  "group": "",
+  "item": "Database Technology (Database Administration)",
+  "answer": "2. Limited Experience",
+  "evidence": "N/A",
+  "tooltip": "Có thể đánh giá dựa trên các mục sau:\n- Các công việc admin như: tạo schema objects\n- Quản lý user security, database memory và storage\n- Data control leanguage (Grant, Revoke)\n- Backing up và Recover database\n- Import và Export data\n(Level 3: biết 3/5 mục; Level 5: biết 5/5 mục)"
+ },
+ {
+  "section": "2. Technology",
+  "group": "",
+  "item": "Low Level Design (API Design)",
+  "answer": "3. Intermediate",
+  "evidence": "N/A",
+  "tooltip": "REST/RESTful, GraphQL, gRPC, SOAP..."
+ },
+ {
+  "section": "2. Technology",
+  "group": "",
+  "item": "Programming Technology (Programming Languages)",
+  "answer": "3. Intermediate",
+  "evidence": "N/A",
+  "tooltip": "Có thể đánh giá dựa trên các mục sau:\n- Hiểu đặc tính, cách sử dụng của ít nhất một trong các ngôn ngữ lập trình sau: C#, Java, Javascripts, PHP, Python,...\n- Sử dụng ngôn ngữ lập trình đó để phát triển phần mềm"
+ },
+ {
+  "section": "2. Technology",
+  "group": "",
+  "item": "Programming Technology (Programming Framework)",
+  "answer": "3. Intermediate",
+  "evidence": "N/A",
+  "tooltip": "Có thể đánh giá dựa trên các mục sau:\n- Hiểu biết về ít nhất một trong các framework: Laravel, .NET, Spring, Django, ReactJS, Swiff, Kotlin,...\n- Có thể sử dụng các framework trong việc phát triển phần mềm"
+ },
+ {
+  "section": "2. Technology",
+  "group": "",
+  "item": "Front-end Technology (Markup Languages (UI - HTML))",
+  "answer": "2. Limited Experience",
+  "evidence": "N/A",
+  "tooltip": "Hiểu đặc tính, cách sử dụng của ít nhất một trong các Markup Language sau: HTML, XAML, Markdown..."
+ },
+ {
+  "section": "2. Technology",
+  "group": "",
+  "item": "Front-end Technology (UI Framework/Front-end Pattern)",
+  "answer": "1. Fundamental awareness",
+  "evidence": "N/A",
+  "tooltip": "Sử dụng một trong các UI Framework sau: Material Design, Ant Design, Flat UI, Micro Frontend, Mono repos, Atomic Design..."
+ },
+ {
+  "section": "2. Technology",
+  "group": "",
+  "item": "Front-end Technology (State management)",
+  "answer": "1. Fundamental awareness",
+  "evidence": "N/A",
+  "tooltip": "Sử dụng một trong các thư viện sau: Redux, Vueux, Zustant, React-query,...\nSingle Store/Multi Store"
+ },
+ {
+  "section": "2. Technology",
+  "group": "",
+  "item": "Front-end Technology (CSS)",
+  "answer": "2. Limited Experience",
+  "evidence": "N/A",
+  "tooltip": "Đánh giá dựa trên các mục sau:\n- Hiểu biết về CSS Selector, properties, values,..\n- Hiểu và biết cách áp dụng CSS layout, CSS animation,...\n- Hiểu và biết các áp dụng SASS, SCSS, LESS,..\n- Hiểu về cách trình duyệt parse CSS"
+ },
+ {
+  "section": "2. Technology",
+  "group": "",
+  "item": "Front-end Technology (Build tool)",
+  "answer": "2. Limited Experience",
+  "evidence": "N/A",
+  "tooltip": "- Hiểu và sử dụng được các build tool, biết cách các build tools hoạt động từ đó tối ưu hiệu năng trang web\n- Sử dụng được Gulp, Grunt cho các automation task"
+ },
+ {
+  "section": "2. Technology",
+  "group": "",
+  "item": "Front-end Technology (Testing)",
+  "answer": "2. Limited Experience",
+  "evidence": "N/A",
+  "tooltip": "- Unit test, module test, end-to-end test\n- Hiểu và sử dụng được các testing libraries (Jest, Mocha, Cypress,Nightwatch..), mock api,..."
+ },
+ {
+  "section": "2. Technology",
+  "group": "",
+  "item": "Front-end Technology (Performance Optimization)",
+  "answer": "2. Limited Experience",
+  "evidence": "N/A",
+  "tooltip": "- Hiểu sâu cách trình duyệt hoạt động, cách trình duyệt parse HTML, CSS, JS cũng như cách các framework render HTM, CSS, JS\n- Nắm được các concept như code splitting, lazy load, web best practice\n- Hiểu và sử dụng các tool như Lighthouse, Webpage test,..."
+ },
+ {
+  "section": "2. Technology",
+  "group": "",
+  "item": "Front-end Technology (Web Accessibility)",
+  "answer": "2. Limited Experience",
+  "evidence": "N/A",
+  "tooltip": "- Có hiểu biết về Web Accessibility (Screen reader, keyboard,...)"
+ },
+ {
+  "section": "2. Technology",
+  "group": "",
+  "item": "Front-end Technology (SEO)",
+  "answer": "0. No knowledge",
+  "evidence": "N/A",
+  "tooltip": "- Hiểu biết về SEO\n- Phân biệt được CSR, SSR, SSG, có hiểu biết về các framework như Next, nuxt, angular universal, gatsby, astro,..."
+ },
+ {
+  "section": "2. Technology",
+  "group": "",
+  "item": "Front-end Technology (Documentation)",
+  "answer": "1. Fundamental awareness",
+  "evidence": "N/A",
+  "tooltip": "- Biết cách viết documentation, guideline, version,..."
+ },
+ {
+  "section": "2. Technology",
+  "group": "",
+  "item": "Front-end Technology (Debugging and DevTools)",
+  "answer": "2. Limited Experience",
+  "evidence": "N/A",
+  "tooltip": "- Biết cách debug trên các trình duyệt khác nhau\n- Hiểu về sự khác nhau giữa các trình duyệt Chrome, Firefox, Safari,.."
+ },
+ {
+  "section": "2. Technology",
+  "group": "",
+  "item": "Development Tools (Integrated Development Environment)",
+  "answer": "3. Intermediate",
+  "evidence": "N/A",
+  "tooltip": "Sử dụng các IDE phổ biến"
+ },
+ {
+  "section": "2. Technology",
+  "group": "",
+  "item": "Deployment Tools (Deployment)",
+  "answer": "2. Limited Experience",
+  "evidence": "N/A",
+  "tooltip": "Sử dụng VM, container technologies: Vagrant, docker, K8s, AWS ECS/EKS, Azure AKS..."
+ },
+ {
+  "section": "2. Technology",
+  "group": "",
+  "item": "Development Tools (Configuration management tools)",
+  "answer": "2. Limited Experience",
+  "evidence": "N/A",
+  "tooltip": "Sử dụng các configuration management tool phổ biến: Ansible, Terraform, CloudFormation..."
+ },
+ {
+  "section": "2. Technology",
+  "group": "",
+  "item": "Computer Fundamentals (Data Structure)",
+  "answer": "2. Limited Experience",
+  "evidence": "N/A",
+  "tooltip": "Hiểu và sử dụng cấu trúc dữ liệu: Array, Lists, Stacks, Queue, Heap, BinaryTrees, Graphs..."
+ },
+ {
+  "section": "2. Technology",
+  "group": "",
+  "item": "Computer Fundamentals (Algorithm)",
+  "answer": "2. Limited Experience",
+  "evidence": "N/A",
+  "tooltip": "Hiểu và sử dụng các thuật toán sau: Search (sequential search, binary search, tree), Search Revisited (Red-black trees, AVL tree, Hash table), Complexity, Sorting (Bubble, Heap, Quick, Bin..), Graph (BFS, DFS, Dijkstra) ..."
+ },
+ {
+  "section": "2. Technology",
+  "group": "",
+  "item": "Cloud Computing Technology (Cloud Foundation)",
+  "answer": "2. Limited Experience",
+  "evidence": "N/A",
+  "tooltip": "Có thể đánh giá dựa trên các mục sau:\n- Cách thiết kế một cloud services\n- Database concepts\n- Planning & Design\n- Architectural trade-off decisions\n- File Storage, Messaging\n- Scalability"
+ },
+ {
+  "section": "2. Technology",
+  "group": "",
+  "item": "Cloud Computing Technology (Cloud Designing and Developing)",
+  "answer": "0. No knowledge",
+  "evidence": "N/A",
+  "tooltip": "Có thể đánh giá dựa trên các mục sau:\n- Cloud Designing và Developing (AWS hoặc tương đương)\n- Xác định kĩ thuật phù hợp để code một cloud solution\n- Configure một Amazon Machine Image (AMI) ,\n- Programming với APIs"
+ },
+ {
+  "section": "2. Technology",
+  "group": "",
+  "item": "Cloud Computing Technology (Cloud Deployment and Security)",
+  "answer": "2. Limited Experience",
+  "evidence": "N/A",
+  "tooltip": "Có thể đánh giá dựa trên các mục sau:\nCloud Deployment:\n- Nhận biết và thực hiện các quy trình an toàn để tối ưu hóa cloud deployment và maintenance\n- Cloud Security best practices\n- Shared Security Responsibility Model\n- AWS Platform Compliance\n- AWS Security Attributes (customer workloads down to physical layer),\nSecurity Services:\n-AWS Identity và ccess Management (IAM),\n- Amazon Virtual Private Cloud (VPC), các mô hình CIA và AAA, ingress filtering, egress filtering"
+ },
+ {
+  "section": "2. Technology",
+  "group": "",
+  "item": "Cloud Computing Technology (Debugging Methods)",
+  "answer": "0. No knowledge",
+  "evidence": "N/A",
+  "tooltip": "Có thể đánh giá dựa trên các mục sau:\n- Cách khắc phục các sự cố thông tin thông thường\n- Các best practices của debugging"
+ },
+ {
+  "section": "2. Technology",
+  "group": "",
+  "item": "Operating System (server)",
+  "answer": "0. No knowledge",
+  "evidence": "N/A",
+  "tooltip": "Có thể đánh giá dựa trên các mục sau:\n- Linux, Windows: basic commands, package manager tool"
+ },
+ {
+  "section": "2. Technology",
+  "group": "",
+  "item": "Middleware",
+  "answer": "1. Fundamental awareness",
+  "evidence": "N/A",
+  "tooltip": "Biết các kiến thức về middlewares: Web Server (Nginx, Apache, IIS, Express...)\n- Setup\n- Config\n- Monitoring\n- Troubleshooting"
+ },
+ {
+  "section": "3. Soft Skill",
+  "group": "Personal Skills / ",
+  "item": "Leadership",
+  "answer": "1. Fundamental awareness",
+  "evidence": "N/A",
+  "tooltip": "- Thiết lập mục tiêu cho team/ dự án\n- Nâng cao tinh thần teamwork, giao tiếp và hợp tác giữa các thành viên trong team\n- Tạo sự tin tưởng với các thành viên trong team\n- Tạo động lực cho các thành viên trong team, tạo sự khuyến khích cho các thành viên\n- Quản lý được team phân tán"
+ },
+ {
+  "section": "3. Soft Skill",
+  "group": "",
+  "item": "Communication (Effective communication)",
+  "answer": "3. Intermediate",
+  "evidence": "N/A",
+  "tooltip": "- Viết Status Reqort, Issue Report,...\n- Hiểu và áp dụng các kĩ thuật để viết các tài liệu kĩ thuật như: user manual, SRS, design document, test cases,...\nHiểu và sử dụng được các kĩ thuật thuyết trình\nHiểu và sử dụng các kĩ thuật giao tiếp, lắng nghe và truyền đạt thông tin hiệu quả"
+ },
+ {
+  "section": "3. Soft Skill",
+  "group": "",
+  "item": "Management (Task & Time management)",
+  "answer": "3. Intermediate",
+  "evidence": "N/A",
+  "tooltip": "Quản lý thời gian và task hiệu quả; sắp xếp độ ưu tiên, sắp xếp task để tối ưu thời gian"
+ },
+ {
+  "section": "3. Soft Skill",
+  "group": "",
+  "item": "Problem solving",
+  "answer": "3. Intermediate",
+  "evidence": "N/A",
+  "tooltip": "Sẵn sàng tham gia xử lý vấn đề.\nÁp dụng các phương pháp xử lý vấn đề."
+ },
+ {
+  "section": "3. Soft Skill",
+  "group": "",
+  "item": "Teamwork",
+  "answer": "3. Intermediate",
+  "evidence": "N/A",
+  "tooltip": "Hợp tác với một team để cùng nhau hoàn thành một mục tiêu chung bằng cách hợp tác, sử dụng các kĩ năng của bản thân và đưa ra các góp ý/ nhận xét có tính xây dựng"
+ },
+ {
+  "section": "3. Soft Skill",
+  "group": "",
+  "item": "Developing Other",
+  "answer": "2. Limited Experience",
+  "evidence": "N/A",
+  "tooltip": "Thúc đẩy sự phát triển của các thành viên khác bằng cách tạo ra môi trường mở, lắng nghe, tôn trọng, hỗ trợ cho việc nâng cao hiệu suất và phát triển sự nghiệp chuyên môn (open mindset team)"
+ },
+ {
+  "section": "3. Soft Skill",
+  "group": "Language Skill / ",
+  "item": "Foreign Language (Reading, Writing)",
+  "answer": "3. General Professional Proficiency",
+  "evidence": "N/A",
+  "tooltip": "- Đọc email, tài liệu, báo,... bằng ngoại ngữ\n- Viết email, tài liệu, spec bằng ngoại ngữ"
+ },
+ {
+  "section": "3. Soft Skill",
+  "group": "",
+  "item": "Foreign Language (Listening, Speaking)",
+  "answer": "3. General Professional Proficiency",
+  "evidence": "N/A",
+  "tooltip": "- Nghe hiểu các cuộc hội thoại bằng ngôn ngữ nước ngoài\n- Trao đổi và thể hiện ý tưởng bằng ngôn ngữ nước ngoài"
+ },
+ {
+  "section": "4. Cetification",
+  "group": "Cetification / ",
+  "item": "Cetification",
+  "answer": "Có 1 chứng chỉ level 2",
+  "evidence": "https://www.credly.com/badges/e56ad8f6-7e7f-4337-b59d-1738bf1fd0f2/public_url",
+  "tooltip": "Level của các chứng chỉ được định nghĩa tại JD: https://docs.google.com/spreadsheets/d/1nk1oG4W5H29pOUvULOeUuT-JIUuQtYa0qpmgYv7jJ3U/edit#gid=2004310658"
+ },
+ {
+  "section": "5. Year of Experiences",
+  "group": "Year of Experiences / ",
+  "item": "Year of Experiences",
+  "answer": "~1 yr (có từ 1 đến dưới 2 năm kinh nghiệm)",
+  "evidence": "N/A",
+  "tooltip": "Số năm kinh nghiệm làm việc với vai trò Developer (bao gồm cả thời gian làm Technical Leader nếu có)"
+ }
+]

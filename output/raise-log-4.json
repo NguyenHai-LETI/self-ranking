@@ -1,0 +1,18 @@
+{
+ "log": [
+  {
+   "step": "ban dau",
+   "point": 73.1,
+   "rank": "SE03 (3.1)"
+  },
+  {
+   "step": "I. Tối ưu performance L1 -> chưa thực hiện",
+   "point": 70.47,
+   "rank": "SE02 (2.2)"
+  }
+ ],
+ "writes": [
+  "POST {\"itemId\":2091,\"note\":\"Tối ưu performance của các task thống kê trong dự án Wakeatte\",\"type\":\"SELF\",\"answerSelectionId\":1865}",
+  "  -> 200"
+ ]
+}

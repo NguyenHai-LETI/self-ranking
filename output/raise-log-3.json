@@ -1,0 +1,39 @@
+{
+ "log": [
+  {
+   "step": "ban dau",
+   "point": 74.11,
+   "rank": "SE03 (3.1)"
+  },
+  {
+   "step": "E. Middleware 2 -> 1",
+   "point": 74.02,
+   "rank": "SE03 (3.1)"
+  },
+  {
+   "step": "F. Cloud Designing and Developing 2 -> 0",
+   "point": 73.65,
+   "rank": "SE03 (3.1)"
+  },
+  {
+   "step": "G. Cloud Debugging Methods 2 -> 0",
+   "point": 73.28,
+   "rank": "SE03 (3.1)"
+  },
+  {
+   "step": "H. Operating System (server) 2 -> 0",
+   "point": 73.1,
+   "rank": "SE03 (3.1)"
+  }
+ ],
+ "writes": [
+  "POST {\"itemId\":2164,\"note\":\"N/A\",\"type\":\"SELF\",\"answerSelectionId\":1890}",
+  "  -> 200",
+  "POST {\"itemId\":2160,\"note\":\"N/A\",\"type\":\"SELF\",\"answerSelectionId\":1889}",
+  "  -> 200",
+  "POST {\"itemId\":2162,\"note\":\"N/A\",\"type\":\"SELF\",\"answerSelectionId\":1889}",
+  "  -> 200",
+  "POST {\"itemId\":2163,\"note\":\"N/A\",\"type\":\"SELF\",\"answerSelectionId\":1889}",
+  "  -> 200"
+ ]
+}

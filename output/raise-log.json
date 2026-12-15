@@ -1,0 +1,32 @@
+{
+ "log": [
+  {
+   "step": "ban dau",
+   "point": 70.66,
+   "rank": "SE02 (2.2)"
+  },
+  {
+   "step": "A. Review code 0 -> L1",
+   "point": 72.39,
+   "rank": "SE03 (3.1)"
+  },
+  {
+   "step": "B. Thực hiện code chức năng L2 -> L3",
+   "point": 75.84,
+   "rank": "SE03 (3.1)"
+  },
+  {
+   "step": "C. Test API / tích hợp API 0 -> L2",
+   "point": 77.56,
+   "rank": "SE03 (3.1)"
+  }
+ ],
+ "writes": [
+  "POST {\"itemId\":2086,\"note\":\"N/A\",\"type\":\"SELF\",\"answerSelectionId\":1866}",
+  "  -> 200",
+  "POST {\"itemId\":2082,\"note\":\"Tích hợp hệ thống thanh toán Fincode vào dự án Wakeatte\",\"type\":\"SELF\",\"answerSelectionId\":1868}",
+  "  -> 200",
+  "POST {\"itemId\":2085,\"note\":\"N/A\",\"type\":\"SELF\",\"answerSelectionId\":1867}",
+  "  -> 200"
+ ]
+}
