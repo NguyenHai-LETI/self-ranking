@@ -1,0 +1,533 @@
+{
+ "appraisalId": 5930,
+ "note": "Điền \"evidence\" và/hoặc \"newAnswer\" (tiền tố đáp án mới, vd \"0.\" hoặc \"2.\") rồi chạy: node fill-evidence.js (thêm --dry để xem trước). Mục không có evidence và không có newAnswer sẽ bị bỏ qua. Đổi đáp án được thực hiện trước, rồi mới điền evidence. Mục no=63 (Task \"Unit test\") là mục thêm ngoài danh sách 62 mục N/A.",
+ "items": [
+  {
+   "no": 1,
+   "section": "4. Code",
+   "item": "Test API (Black box test)/ Tích hợp API (đối với FE)",
+   "answer": "L2. Các Task liên kết với nhau",
+   "tooltip": "Thực hiện test api sử dụng postman hoặc công cụ tương đương",
+   "evidence": "Test API bằng Postman cho các chức năng thanh toán, đặt hàng/ mua hàng qua locker và tạo sản phẩm trong dự án Cippo Wakeatte."
+  },
+  {
+   "no": 2,
+   "section": "4. Code",
+   "item": "Review code (cho level dưới hoặc tương đương)",
+   "answer": "L1. CRUD (Tạo, Đọc, Cập nhật, Xóa)",
+   "tooltip": "Thực hiện review code của member khác theo Coding standard, Review checklist và kinh nghiệm. Viết comment nhận xét, review lại code sau khi sửa và tiến hành merge code.",
+   "evidence": "",
+   "newAnswer": "0."
+  },
+  {
+   "no": 3,
+   "section": "1. Methodology",
+   "item": "Design Methods (Object Oriented Design)",
+   "answer": "3. Intermediate",
+   "tooltip": "Có thể đánh giá dựa trên các mục sau: - Object oriented concepts (object/class, inheritance, interface, encapsulation, polymorphism) - Object oriented design principles (Single-responsiblity, open-closed, Liskov substitution, Interface segregation, Dependency Inversion)",
+   "evidence": "Áp dụng các khái niệm hướng đối tượng (class, kế thừa, interface, đóng gói, đa hình) và các nguyên tắc thiết kế OOP/SOLID khi thiết kế, phát triển các module trong dự án Cippo Wakeatte và Locker."
+  },
+  {
+   "no": 4,
+   "section": "1. Methodology",
+   "item": "High Level Design (Architecture Design 1)",
+   "answer": "2. Limited Experience",
+   "tooltip": "Ứng dụng các mục sau để Design Architecture: - Application architecture view - DB Schemas - Mối liên hệ giữa application package, database - Business flow - Data Model Design - Data Flow (giữa screens & DB/Files, Process & DBFile)",
+   "evidence": "Tham gia thiết kế kiến trúc ứng dụng cho dự án Cippo Wakeatte và Locker: kiến trúc ứng dụng, business flow, thiết kế DB schema/data model và data flow giữa màn hình và DB."
+  },
+  {
+   "no": 5,
+   "section": "1. Methodology",
+   "item": "High Level Design (Architecture Design 2)",
+   "answer": "1. Fundamental awareness",
+   "tooltip": "Hiểu và áp dụng C4 Model để mô hình hoá kiến trúc dự án: - Context - Container - Component - Code",
+   "evidence": "",
+   "newAnswer": "0."
+  },
+  {
+   "no": 6,
+   "section": "1. Methodology",
+   "item": "Patterns (Architecture Pattern 1)",
+   "answer": "1. Fundamental awareness",
+   "tooltip": "Có thể thiết kế, phát triển ứng dụng sử dụng một trong các loại Design Patterns phổ biến sau: Layered Architecture, N-Tier / 3-Tier, Clean Architecture, Component-Based Architecture, Domain Driven Design, Message Bus, Service-oriented Architecture (SoA), CQRS+Event sourcing...",
+   "evidence": "",
+   "newAnswer": "0."
+  },
+  {
+   "no": 7,
+   "section": "1. Methodology",
+   "item": "Security (Security fundamentals)",
+   "answer": "3. Intermediate",
+   "tooltip": "Có thể đánh giá dựa trên các mục sau: - Thuật toán: hashing, encrytion (SHA, RSA, AES,...) - OWASP Top Ten",
+   "evidence": "Sử dụng thuật toán hashing và mã hoá AES để bảo vệ dữ liệu nhạy cảm trong dự án Cippo Wakeatte.",
+   "newAnswer": "2."
+  },
+  {
+   "no": 8,
+   "section": "1. Methodology",
+   "item": "Security (Network, protocol)",
+   "answer": "2. Limited Experience",
+   "tooltip": "Có thể đánh giá dựa trên các mục sau: - SSL - Firewall",
+   "evidence": "Dự án Cippo Wakeatte và Locker triển khai trên AWS, có cấu hình firewall để kiểm soát truy cập."
+  },
+  {
+   "no": 9,
+   "section": "1. Methodology",
+   "item": "Security (Application)",
+   "answer": "3. Intermediate",
+   "tooltip": "Có thể đánh giá dựa trên các mục sau: - Authen/ Author: JWT, oAuth, SAML, openID, LDAP,... - XSS, CORS",
+   "evidence": "Xây dựng xác thực/ phân quyền (authen/ author) cho ứng dụng trong dự án Cippo Wakeatte, đồng thời xử lý các vấn đề bảo mật ứng dụng web như XSS và CORS."
+  },
+  {
+   "no": 10,
+   "section": "1. Methodology",
+   "item": "Security (DB)",
+   "answer": "2. Limited Experience",
+   "tooltip": "SQL injection",
+   "evidence": "Áp dụng biện pháp phòng chống SQL injection khi truy vấn dữ liệu trong dự án Cippo Wakeatte."
+  },
+  {
+   "no": 11,
+   "section": "1. Methodology",
+   "item": "Object oriented Development (Object oriented Analysis and Design process)",
+   "answer": "2. Limited Experience",
+   "tooltip": "Có thể đánh giá dựa trên các mục sau: - Object oriented analysis process: Find the objects, organize the objects, Describe how the objects interact, Define the behavior of the objects, Define the internals of the objects. - Object-oriented design process: Defining object life cycles, Defining class relationships, Defining service logic, Completing class definitions.",
+   "evidence": "Thiết kế hướng đối tượng cho dự án Cippo Wakeatte: xác định các đối tượng (đơn hàng, sản phẩm, thanh toán) và quan hệ giữa các lớp."
+  },
+  {
+   "no": 12,
+   "section": "1. Methodology",
+   "item": "Object oriented Development (UML basics)",
+   "answer": "2. Limited Experience",
+   "tooltip": "Có thể đánh giá dựa trên các mục sau: - Object oriented analysis process: Find the objects, organize the objects, Describe how the objects interact, Define the behavior of the objects, Define the internals of the objects. - Object-oriented design process: Defining object life cycles, Defining class relationships, Defining service logic, Completing class definitions.",
+   "evidence": "Dùng UML cơ bản (class, sequence diagram) mô tả thiết kế và luồng xử lý thanh toán, đặt hàng, quản lý sản phẩm của Cippo Wakeatte."
+  },
+  {
+   "no": 13,
+   "section": "1. Methodology",
+   "item": "Software Development Process (Software Development Process 1)",
+   "answer": "3. Intermediate",
+   "tooltip": "Hiểu các đặc trưng, cách sử dụng; phân tích được ưu, nhược điểm của một trong các mô hình phát triển phần mềm sau: Waterfall, Agile/Scrum, Water-Scrum-Fall...",
+   "evidence": "Làm việc theo mô hình Agile/Scrum trong dự án Cippo Wakeatte; hiểu ưu, nhược điểm so với mô hình Waterfall.",
+   "newAnswer": "2."
+  },
+  {
+   "no": 14,
+   "section": "1. Methodology",
+   "item": "Software Development Process (Software Development Process 2)",
+   "answer": "2. Limited Experience",
+   "tooltip": "Hiểu và lựa chọn được mô hình phát triển phần mềm phù hợp với dự án",
+   "evidence": "Hiểu khái niệm cơ bản về các mô hình phát triển phần mềm (Waterfall, Agile/Scrum) thông qua việc tham gia dự án Cippo Wakeatte.",
+   "newAnswer": "1."
+  },
+  {
+   "no": 15,
+   "section": "1. Methodology",
+   "item": "Coding",
+   "answer": "3. Intermediate",
+   "tooltip": "Phát triển một chương trình bằng cách: - Sử dụng một ngôn ngữ lập trình cụ thể - Bám sát với thiết kế - Bám sát với Coding Standard, Coding Convention từ đó đảm bảo chương trình/ ứng dụng chạy đúng theo thiết kế, có hiệu năng tốt và dễ dàng bảo trì",
+   "evidence": "Phát triển backend dự án Cippo Wakeatte bằng Python/FastAPI, bám sát thiết kế và Coding Standard: tuân thủ PEP 8, PEP 257 (docstring), PEP 484 (type hints); dùng Pydantic validate schema; tách module router/schema/service để dễ bảo trì."
+  },
+  {
+   "no": 16,
+   "section": "1. Methodology",
+   "item": "Debugging Methods",
+   "answer": "3. Intermediate",
+   "tooltip": "Ứng dụng các phương pháp Debugging, kĩ thuật Debugging và công cụ Debugging để phân tích và loại bỏ lỗi",
+   "evidence": "Debug và xử lý lỗi trong dự án Cippo Wakeatte: phân tích log, dùng debugger/ breakpoint, tái hiện lỗi qua API bằng Postman để xác định nguyên nhân và sửa lỗi."
+  },
+  {
+   "no": 17,
+   "section": "1. Methodology",
+   "item": "Refactoring methods (Code optimization Technique 1)",
+   "answer": "3. Intermediate",
+   "tooltip": "Các level khác nhau của tối ưu hóa: tối ưu hóa thuật toán và cấu trúc dữ liệu, tối đa hóa source code (language feature, code logic,...)",
+   "evidence": "Tối ưu source code trong dự án Cippo Wakeatte: refactor logic xử lý, loại bỏ code lặp, chọn cấu trúc dữ liệu/ cách xử lý phù hợp để code gọn và hiệu quả hơn.",
+   "newAnswer": "2."
+  },
+  {
+   "no": 18,
+   "section": "1. Methodology",
+   "item": "Refactoring methods (Build optimization Technique)",
+   "answer": "2. Limited Experience",
+   "tooltip": "Tối ưu hiệu suất (devevelopment, runtime) bằng các kỹ thuật, config về Build level, Compile level",
+   "evidence": "Hiểu khái niệm tối ưu ở mức build (quản lý dependency, cấu hình build/ đóng gói) và đã thực hiện cấu hình cơ bản khi build, triển khai dự án Cippo Wakeatte lên AWS.",
+   "newAnswer": "1."
+  },
+  {
+   "no": 19,
+   "section": "1. Methodology",
+   "item": "Optimization methods (Platform optimization Technique)",
+   "answer": "2. Limited Experience",
+   "tooltip": "Tối ưu hiệu suất code trên từng Platform (tận dụng các điểm mạnh của platform đó)",
+   "evidence": "Hiểu khái niệm tối ưu theo từng platform; áp dụng cấu hình cơ bản phù hợp với môi trường chạy AWS cho dự án Cippo Wakeatte.",
+   "newAnswer": "1."
+  },
+  {
+   "no": 20,
+   "section": "1. Methodology",
+   "item": "Optimization methods (Database Access optimization Techniques)",
+   "answer": "2. Limited Experience",
+   "tooltip": "Thực hiện tối ưu hóa để cải thiện hiệu năng của đường truyền dữ liệu, sử dụng các công nghệ khác nhau như: - Optimize Database queries (bắt buộc) - Change Indexing strategy (bắt buộc) - Change schema - Use external cache - Database configuration",
+   "evidence": "Tối ưu truy vấn database cơ bản trong dự án Cippo Wakeatte: tối ưu câu query và thêm index cho bảng đơn hàng, sản phẩm.",
+   "newAnswer": "1."
+  },
+  {
+   "no": 21,
+   "section": "1. Methodology",
+   "item": "Requirements Analysis (Software Requirement Specifications Development (Funtioncal Spec))",
+   "answer": "3. Intermediate",
+   "tooltip": "Có thể đánh giá dựa trên các mục sau: - Làm rõ user requirements, project scope and objectives - Xác định scenarious và use cases - Phân tích Functional Requirement - Tạo Soflware Speccifications dựa trên requirements",
+   "evidence": "Nhận specs từ khách hàng, làm rõ user requirements, project scope and objectives và truyền đạt lại cho team trong dự án Cippo Wakeatte.",
+   "newAnswer": "2."
+  },
+  {
+   "no": 22,
+   "section": "1. Methodology",
+   "item": "Requirements Analysis (Software Requirement Specifications Development (Non Funtioncal Spec))",
+   "answer": "3. Intermediate",
+   "tooltip": "Có thể đánh giá dựa trên các mục sau: - Làm rõ user requirements, project scope and objectives - Phân tích Non-functional Requirement - Tạo Soflware Speccifications dựa trên requirements",
+   "evidence": "Tham gia làm rõ các yêu cầu phi chức năng (hiệu năng, bảo mật) và đưa vào tài liệu đặc tả trong dự án Cippo Wakeatte.",
+   "newAnswer": "2."
+  },
+  {
+   "no": 23,
+   "section": "1. Methodology",
+   "item": "Estimation (Work Breakdown Structure)",
+   "answer": "2. Limited Experience",
+   "tooltip": "Hiểu và sử dụng được các phương pháp và công nghệ sau để tạo Work Breakdown Structure: - Expert Judgement - Analogy - Top down (bắt buộc) - Bottom up (bắt buộc)",
+   "evidence": "Chia nhỏ công việc theo hướng top-down thành các task khi estimate khối lượng công việc trong dự án Cippo Wakeatte.",
+   "newAnswer": "1."
+  },
+  {
+   "no": 24,
+   "section": "1. Methodology",
+   "item": "Estimation (Estimation Methods)",
+   "answer": "2. Limited Experience",
+   "tooltip": "Hiểu và sử dụng được 1,2 phương pháp và kỹ thuật sau để ước lượng effort: 1. Top-Down Estimate 2. Bottom-Up Estimate 3. Analogous Estimate 4. Parametric Estimate 5. Three-point Estimate 6. What-If Analysis",
+   "evidence": "Estimate effort cho các task trong các dự án thuộc CIPPO và KIT_VersionUp bằng phương pháp bottom-up (cộng dồn estimate của từng task).",
+   "newAnswer": "1."
+  },
+  {
+   "no": 25,
+   "section": "1. Methodology",
+   "item": "Testing (Testing Techniques)",
+   "answer": "3. Intermediate",
+   "tooltip": "Có thể đánh giá dựa trên các mục sau: - Thiết kế Test Case - Xác định Spec - Setup Testing environment - Chuẩn bị dữ liệu test - Công cụ tối ưu hóa test",
+   "evidence": "Thiết kế test case, chuẩn bị dữ liệu test và setup môi trường test cho các chức năng thanh toán, đặt hàng, tạo sản phẩm trong dự án Cippo Wakeatte; viết test case E2E cho dự án KIT_VersionUp (Admin và Front).",
+   "newAnswer": "2."
+  },
+  {
+   "no": 26,
+   "section": "1. Methodology",
+   "item": "Coding (Unit Testing)",
+   "answer": "3. Intermediate",
+   "tooltip": "Bao gồm tạo Test case và Test data; tạo test script (nếu ứng dụng), thực hiện các test cases và fix bug",
+   "evidence": "Viết test case và test data, thực hiện unit test và fix bug cho các module backend (Python/FastAPI) trong dự án Cippo Wakeatte."
+  },
+  {
+   "no": 27,
+   "section": "1. Methodology",
+   "item": "Non-functional Testing (Performance Testing)",
+   "answer": "3. Intermediate",
+   "tooltip": "Hiểu các phương pháp, kĩ thuật và công cụ để thực hiện ít nhất một trong các loại performance tests sau: load test, Stress test, Spike test, Volume test, Endurance test",
+   "evidence": "Hiểu khái niệm và mục đích của các loại performance test (load test, stress test) khi tham gia dự án Cippo Wakeatte.",
+   "newAnswer": "1."
+  },
+  {
+   "no": 28,
+   "section": "1. Methodology",
+   "item": "Non-functional Testing (Security testing)",
+   "answer": "2. Limited Experience",
+   "tooltip": "Có hiểu biết và sử dụng các công cụ để thực hiện ít nhất một trong các loại security test sau: Vulnerability Scanning, Security Scanning, Penetration",
+   "evidence": "Hiểu khái niệm cơ bản về security testing (vulnerability scanning, penetration test) và các rủi ro bảo mật phổ biến (OWASP Top 10) khi phát triển dự án Cippo Wakeatte.",
+   "newAnswer": "1."
+  },
+  {
+   "no": 29,
+   "section": "1. Methodology",
+   "item": "Automation testing",
+   "answer": "3. Intermediate",
+   "tooltip": "Có hiểu biết và sử dụng các công cụ thực hiện automation test: Cucumber, Catalon, Selenium...",
+   "evidence": "Viết test automation E2E bằng Playwright cho dự án KIT_VersionUp (Admin và Front)."
+  },
+  {
+   "no": 30,
+   "section": "2. Technology",
+   "item": "Database Technology (Database Design)",
+   "answer": "3. Intermediate",
+   "tooltip": "Có thể đánh giá dựa trên các mục sau: - Context, logical, physical - Chuyển đổi entity relationship thành relational tables - Thực hiện chuẩn hóa dữ liệu - Chọn Database Management System - Chuyển đổi logical data model thành Tables/Collections (data element, data type, foreign keys, primary keys, constraints, indexes, partitions) - 1NF, 2NF, 3NF, BCNF",
+   "evidence": "Thiết kế database cho dự án Cippo Wakeatte: xác định bảng, khóa chính/ khóa ngoại, ràng buộc và chuẩn hóa dữ liệu.",
+   "newAnswer": "2."
+  },
+  {
+   "no": 31,
+   "section": "2. Technology",
+   "item": "Database Technology (Database Languages)",
+   "answer": "3. Intermediate",
+   "tooltip": "Có thể đánh giá dựa trên các mục sau: - Data Definition Language (Create, Change, Delete database, schema, table, ... ) - Data Manipulation Language (Add, Change, Delete, Query data) - Transaction Control Language (Commit, Savepoint, rollback, Set transaction)",
+   "evidence": "Viết và chạy các câu lệnh DDL (tạo, sửa bảng), DML (thêm, sửa, xóa, truy vấn dữ liệu) và dùng transaction (commit, rollback) trên database của dự án Cippo Wakeatte.",
+   "newAnswer": "2."
+  },
+  {
+   "no": 32,
+   "section": "2. Technology",
+   "item": "Database Technology (Database Administration)",
+   "answer": "2. Limited Experience",
+   "tooltip": "Có thể đánh giá dựa trên các mục sau: - Các công việc admin như: tạo schema objects - Quản lý user security, database memory và storage - Data control leanguage (Grant, Revoke) - Backing up và Recover database - Import và Export data (Level 3: biết 3/5 mục; Level 5: biết 5/5 mục)",
+   "evidence": "Hiểu khái niệm cơ bản về quản trị database (tạo schema, phân quyền user, backup/ restore, import/ export dữ liệu) khi làm việc với database của dự án Cippo Wakeatte.",
+   "newAnswer": "1."
+  },
+  {
+   "no": 33,
+   "section": "2. Technology",
+   "item": "Low Level Design (API Design)",
+   "answer": "3. Intermediate",
+   "tooltip": "REST/RESTful, GraphQL, gRPC, SOAP...",
+   "evidence": "Thiết kế và xây dựng REST/RESTful API bằng FastAPI cho dự án Cippo Wakeatte (HTTP method, status code, request/response schema).",
+   "newAnswer": "2."
+  },
+  {
+   "no": 34,
+   "section": "2. Technology",
+   "item": "Programming Technology (Programming Languages)",
+   "answer": "3. Intermediate",
+   "tooltip": "Có thể đánh giá dựa trên các mục sau: - Hiểu đặc tính, cách sử dụng của ít nhất một trong các ngôn ngữ lập trình sau: C#, Java, Javascripts, PHP, Python,... - Sử dụng ngôn ngữ lập trình đó để phát triển phần mềm",
+   "evidence": "Sử dụng Python và Java để phát triển phần mềm backend; hiểu đặc tính và cách sử dụng của hai ngôn ngữ (dự án Cippo Wakeatte dùng Python)."
+  },
+  {
+   "no": 35,
+   "section": "2. Technology",
+   "item": "Programming Technology (Programming Framework)",
+   "answer": "3. Intermediate",
+   "tooltip": "Có thể đánh giá dựa trên các mục sau: - Hiểu biết về ít nhất một trong các framework: Laravel, .NET, Spring, Django, ReactJS, Swiff, Kotlin,... - Có thể sử dụng các framework trong việc phát triển phần mềm",
+   "evidence": "Sử dụng các framework Django, FastAPI và Spring Boot để phát triển backend; FastAPI được dùng trong dự án Cippo Wakeatte."
+  },
+  {
+   "no": 36,
+   "section": "2. Technology",
+   "item": "Front-end Technology (Markup Languages (UI - HTML))",
+   "answer": "2. Limited Experience",
+   "tooltip": "Hiểu đặc tính, cách sử dụng của ít nhất một trong các Markup Language sau: HTML, XAML, Markdown...",
+   "evidence": "Hiểu cấu trúc và cách sử dụng HTML, dùng HTML để dựng và chỉnh sửa giao diện cơ bản khi phối hợp với team FE trong dự án Cippo Wakeatte.",
+   "newAnswer": "3."
+  },
+  {
+   "no": 37,
+   "section": "2. Technology",
+   "item": "Front-end Technology (UI Framework/Front-end Pattern)",
+   "answer": "1. Fundamental awareness",
+   "tooltip": "Sử dụng một trong các UI Framework sau: Material Design, Ant Design, Flat UI, Micro Frontend, Mono repos, Atomic Design...",
+   "evidence": "Là backend developer, nắm khái niệm cơ bản về UI Framework/ front-end pattern khi phối hợp với team FE."
+  },
+  {
+   "no": 38,
+   "section": "2. Technology",
+   "item": "Front-end Technology (State management)",
+   "answer": "1. Fundamental awareness",
+   "tooltip": "Sử dụng một trong các thư viện sau: Redux, Vueux, Zustant, React-query,... Single Store/Multi Store",
+   "evidence": "Là backend developer, nắm khái niệm cơ bản về state management khi phối hợp với team FE."
+  },
+  {
+   "no": 39,
+   "section": "2. Technology",
+   "item": "Front-end Technology (CSS)",
+   "answer": "2. Limited Experience",
+   "tooltip": "Đánh giá dựa trên các mục sau: - Hiểu biết về CSS Selector, properties, values,.. - Hiểu và biết cách áp dụng CSS layout, CSS animation,... - Hiểu và biết các áp dụng SASS, SCSS, LESS,.. - Hiểu về cách trình duyệt parse CSS",
+   "evidence": "Là backend developer, biết CSS cơ bản (selector, layout) để chỉnh sửa giao diện đơn giản khi cần."
+  },
+  {
+   "no": 40,
+   "section": "2. Technology",
+   "item": "Front-end Technology (Build tool)",
+   "answer": "2. Limited Experience",
+   "tooltip": "- Hiểu và sử dụng được các build tool, biết cách các build tools hoạt động từ đó tối ưu hiệu năng trang web - Sử dụng được Gulp, Grunt cho các automation task",
+   "evidence": "Là backend developer, biết khái niệm và cách dùng cơ bản của build tool khi build giao diện cùng team FE."
+  },
+  {
+   "no": 41,
+   "section": "2. Technology",
+   "item": "Front-end Technology (Testing)",
+   "answer": "2. Limited Experience",
+   "tooltip": "- Unit test, module test, end-to-end test - Hiểu và sử dụng được các testing libraries (Jest, Mocha, Cypress,Nightwatch..), mock api,...",
+   "evidence": ""
+  },
+  {
+   "no": 42,
+   "section": "2. Technology",
+   "item": "Front-end Technology (Performance Optimization)",
+   "answer": "2. Limited Experience",
+   "tooltip": "- Hiểu sâu cách trình duyệt hoạt động, cách trình duyệt parse HTML, CSS, JS cũng như cách các framework render HTM, CSS, JS - Nắm được các concept như code splitting, lazy load, web best practice - Hiểu và sử dụng các tool như Lighthouse, Webpage test,...",
+   "evidence": ""
+  },
+  {
+   "no": 43,
+   "section": "2. Technology",
+   "item": "Front-end Technology (Web Accessibility)",
+   "answer": "2. Limited Experience",
+   "tooltip": "- Có hiểu biết về Web Accessibility (Screen reader, keyboard,...)",
+   "evidence": ""
+  },
+  {
+   "no": 44,
+   "section": "2. Technology",
+   "item": "Front-end Technology (Documentation)",
+   "answer": "1. Fundamental awareness",
+   "tooltip": "- Biết cách viết documentation, guideline, version,...",
+   "evidence": ""
+  },
+  {
+   "no": 45,
+   "section": "2. Technology",
+   "item": "Front-end Technology (Debugging and DevTools)",
+   "answer": "2. Limited Experience",
+   "tooltip": "- Biết cách debug trên các trình duyệt khác nhau - Hiểu về sự khác nhau giữa các trình duyệt Chrome, Firefox, Safari,..",
+   "evidence": ""
+  },
+  {
+   "no": 46,
+   "section": "2. Technology",
+   "item": "Development Tools (Integrated Development Environment)",
+   "answer": "3. Intermediate",
+   "tooltip": "Sử dụng các IDE phổ biến",
+   "evidence": ""
+  },
+  {
+   "no": 47,
+   "section": "2. Technology",
+   "item": "Deployment Tools (Deployment)",
+   "answer": "2. Limited Experience",
+   "tooltip": "Sử dụng VM, container technologies: Vagrant, docker, K8s, AWS ECS/EKS, Azure AKS...",
+   "evidence": ""
+  },
+  {
+   "no": 48,
+   "section": "2. Technology",
+   "item": "Development Tools (Configuration management tools)",
+   "answer": "2. Limited Experience",
+   "tooltip": "Sử dụng các configuration management tool phổ biến: Ansible, Terraform, CloudFormation...",
+   "evidence": ""
+  },
+  {
+   "no": 49,
+   "section": "2. Technology",
+   "item": "Computer Fundamentals (Data Structure)",
+   "answer": "2. Limited Experience",
+   "tooltip": "Hiểu và sử dụng cấu trúc dữ liệu: Array, Lists, Stacks, Queue, Heap, BinaryTrees, Graphs...",
+   "evidence": ""
+  },
+  {
+   "no": 50,
+   "section": "2. Technology",
+   "item": "Computer Fundamentals (Algorithm)",
+   "answer": "2. Limited Experience",
+   "tooltip": "Hiểu và sử dụng các thuật toán sau: Search (sequential search, binary search, tree), Search Revisited (Red-black trees, AVL tree, Hash table), Complexity, Sorting (Bubble, Heap, Quick, Bin..), Graph (BFS, DFS, Dijkstra) ...",
+   "evidence": ""
+  },
+  {
+   "no": 51,
+   "section": "2. Technology",
+   "item": "Cloud Computing Technology (Cloud Foundation)",
+   "answer": "2. Limited Experience",
+   "tooltip": "Có thể đánh giá dựa trên các mục sau: - Cách thiết kế một cloud services - Database concepts - Planning & Design - Architectural trade-off decisions - File Storage, Messaging - Scalability",
+   "evidence": ""
+  },
+  {
+   "no": 52,
+   "section": "2. Technology",
+   "item": "Cloud Computing Technology (Cloud Deployment and Security)",
+   "answer": "2. Limited Experience",
+   "tooltip": "Có thể đánh giá dựa trên các mục sau: Cloud Deployment: - Nhận biết và thực hiện các quy trình an toàn để tối ưu hóa cloud deployment và maintenance - Cloud Security best practices - Shared Security Responsibility Model - AWS Platform Compliance - AWS Security Attributes (customer workloads down to physical layer), Security Services: -AWS Identity và ccess Management (IAM), - Amazon Virtual Private Cloud (VPC), các mô hình CIA và AAA, ingress filtering, egress filtering",
+   "evidence": ""
+  },
+  {
+   "no": 53,
+   "section": "2. Technology",
+   "item": "Middleware",
+   "answer": "1. Fundamental awareness",
+   "tooltip": "Biết các kiến thức về middlewares: Web Server (Nginx, Apache, IIS, Express...) - Setup - Config - Monitoring - Troubleshooting",
+   "evidence": ""
+  },
+  {
+   "no": 54,
+   "section": "3. Soft Skill",
+   "item": "Leadership",
+   "answer": "1. Fundamental awareness",
+   "tooltip": "- Thiết lập mục tiêu cho team/ dự án - Nâng cao tinh thần teamwork, giao tiếp và hợp tác giữa các thành viên trong team - Tạo sự tin tưởng với các thành viên trong team - Tạo động lực cho các thành viên trong team, tạo sự khuyến khích cho các thành viên - Quản lý được team phân tán",
+   "evidence": ""
+  },
+  {
+   "no": 55,
+   "section": "3. Soft Skill",
+   "item": "Communication (Effective communication)",
+   "answer": "3. Intermediate",
+   "tooltip": "- Viết Status Reqort, Issue Report,... - Hiểu và áp dụng các kĩ thuật để viết các tài liệu kĩ thuật như: user manual, SRS, design document, test cases,... Hiểu và sử dụng được các kĩ thuật thuyết trình Hiểu và sử dụng các kĩ thuật giao tiếp, lắng nghe và truyền đạt thông tin hiệu quả",
+   "evidence": ""
+  },
+  {
+   "no": 56,
+   "section": "3. Soft Skill",
+   "item": "Management (Task & Time management)",
+   "answer": "3. Intermediate",
+   "tooltip": "Quản lý thời gian và task hiệu quả; sắp xếp độ ưu tiên, sắp xếp task để tối ưu thời gian",
+   "evidence": ""
+  },
+  {
+   "no": 57,
+   "section": "3. Soft Skill",
+   "item": "Problem solving",
+   "answer": "3. Intermediate",
+   "tooltip": "Sẵn sàng tham gia xử lý vấn đề. Áp dụng các phương pháp xử lý vấn đề.",
+   "evidence": ""
+  },
+  {
+   "no": 58,
+   "section": "3. Soft Skill",
+   "item": "Teamwork",
+   "answer": "3. Intermediate",
+   "tooltip": "Hợp tác với một team để cùng nhau hoàn thành một mục tiêu chung bằng cách hợp tác, sử dụng các kĩ năng của bản thân và đưa ra các góp ý/ nhận xét có tính xây dựng",
+   "evidence": ""
+  },
+  {
+   "no": 59,
+   "section": "3. Soft Skill",
+   "item": "Developing Other",
+   "answer": "2. Limited Experience",
+   "tooltip": "Thúc đẩy sự phát triển của các thành viên khác bằng cách tạo ra môi trường mở, lắng nghe, tôn trọng, hỗ trợ cho việc nâng cao hiệu suất và phát triển sự nghiệp chuyên môn (open mindset team)",
+   "evidence": ""
+  },
+  {
+   "no": 60,
+   "section": "3. Soft Skill",
+   "item": "Foreign Language (Reading, Writing)",
+   "answer": "3. General Professional Proficiency",
+   "tooltip": "- Đọc email, tài liệu, báo,... bằng ngoại ngữ - Viết email, tài liệu, spec bằng ngoại ngữ",
+   "evidence": ""
+  },
+  {
+   "no": 61,
+   "section": "3. Soft Skill",
+   "item": "Foreign Language (Listening, Speaking)",
+   "answer": "3. General Professional Proficiency",
+   "tooltip": "- Nghe hiểu các cuộc hội thoại bằng ngôn ngữ nước ngoài - Trao đổi và thể hiện ý tưởng bằng ngôn ngữ nước ngoài",
+   "evidence": ""
+  },
+  {
+   "no": 62,
+   "section": "5. Year of Experiences",
+   "item": "Year of Experiences",
+   "answer": "~1 yr (có từ 1 đến dưới 2 năm kinh nghiệm)",
+   "tooltip": "Số năm kinh nghiệm làm việc với vai trò Developer (bao gồm cả thời gian làm Technical Leader nếu có)",
+   "evidence": ""
+  },
+  {
+   "no": 63,
+   "section": "4. Code",
+   "item": "Unit test (White box test)",
+   "answer": "0. Chưa thực hiện",
+   "tooltip": "Thực hiện viết unit test (có viết checklist hoặc test case) để đảm bảo chất lượng code và thực hiện unit test Evidence: tài liệu/ test script",
+   "newAnswer": "L2.",
+   "evidence": "Viết unit test (test case/ checklist) và thực hiện unit test cho các module backend (Python/FastAPI) trong dự án Cippo Wakeatte để đảm bảo chất lượng code."
+  }
+ ]
+}
